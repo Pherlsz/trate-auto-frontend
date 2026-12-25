@@ -1,0 +1,77 @@
+@layer theme, base, components, utilities, design;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities) source(none);
+@import 'tw-animate-css';
+@import './boardui/theme.css';
+@import './boardui/typography.css';
+@import './design-v6.css';
+@import './app.css' layer(base);
+@import './ux-v5.css' layer(base);
+@source "./**/*.tsx";
+:root {
+  color-scheme:light;
+  /* Box Instrumental: neutral work surfaces, graphite navigation in shell-v9,
+     petrol reserved for action, focus and selected states. Public brand.css remains separate. */
+  --canvas:#F4F5F6; --background:var(--canvas); --card:#FFFFFF; --foreground:#20262B;
+  --primary:#17665E; --primary-foreground:#FFFFFF;
+  --muted-foreground:#50616A; --border:#D8DEE1; --input:#63747C;
+  --ring:var(--primary); --sidebar:#20282A; --sidebar-active:#E3E8EA;
+  --lane:#E9ECEF; --soft:#EDF0F1; --pale:#E3E8EA;
+  --warning:#fff1d9; --warning-foreground:#7d490c;
+  --success:#e1f0e9; --success-foreground:#246744;
+  --danger:#fceae6; --danger-foreground:#9b2822;
+  --info:#e5eff3; --info-foreground:#24586a;
+  --ink:var(--foreground); --action:var(--primary); --action-hover:var(--brand-dark,#16574F);
+  --muted:var(--muted-foreground); --line:var(--border); --blue:var(--action);
+  --rust:var(--danger-foreground); --green:var(--success-foreground); --radius:.5rem;
+  /* BoardUI upstream semantic tokens mapped to the workshop's own palette. */
+  --color-accent-50:var(--pale); --color-accent-100:var(--pale); --color-accent-200:var(--sidebar-active);
+  --color-accent-300:#9DC3B4; --color-accent-400:#478F80; --color-accent-500:var(--primary);
+  --color-accent-600:var(--primary); --color-accent-700:var(--action-hover); --color-accent-800:#12433D;
+  --color-accent-900:#183C36; --color-accent-950:#112D29;
+  --color-status-cyan-background:var(--pale); --color-status-cyan-text:var(--primary);
+  --color-text-primary:var(--ink); --color-text-secondary:var(--muted); --color-text-tertiary:var(--muted);
+  --color-text-placeholder:var(--muted); --color-text-white:var(--primary-foreground); --color-text-error-primary:var(--danger-foreground);
+  --color-background-full:var(--card); --color-background-primary-default:var(--card);
+  --color-background-inner-default:var(--card); --color-background-primary-hover:var(--soft); --color-background-primary-active:var(--sidebar-active);
+  --color-background-primary-disabled:var(--soft); --color-background-secondary-default:var(--soft);
+  --color-background-secondary-hover:var(--pale); --color-background-tertiary-default:var(--soft); --color-background-tertiary-hover:var(--sidebar-active);
+  --color-input-disabled-background:var(--soft); --color-input-disabled-text:var(--muted);
+  --color-border-button-default:var(--line); --color-border-button-hover:var(--input); --color-border-button-active:var(--primary);
+  --color-border-focus-ring:var(--ring); --color-border-error-default:var(--danger-foreground); --color-separator-border:var(--line);
+  --color-foreground-icon-primary:var(--ink); --color-foreground-icon-secondary:var(--muted);
+  --color-dropdown-item-hover-background:var(--pale); --color-segmented-control-background:var(--soft); --color-segmented-control-selected-background:var(--primary);
+  --color-pill-tab-blue-selected-background:var(--pale); --color-pill-tab-blue-hover-background:var(--soft);
+  --color-button-ghost-background:var(--pale); --color-button-ghost-hover:var(--sidebar-active); --color-button-ghost-active:var(--sidebar-active); --color-button-ghost-foreground:var(--ink);
+  /* Match BoardUI's separate hover overlay to the brand and accessible action colors. */
+  --gradient-button-primary-default:linear-gradient(var(--primary),var(--primary));
+  --gradient-button-primary-hover:linear-gradient(var(--action-hover),var(--action-hover));
+  --gradient-button-primary-active:linear-gradient(#12433d,#12433d);
+  --gradient-button-danger-default:linear-gradient(var(--danger-foreground),var(--danger-foreground));
+  --gradient-button-danger-hover:linear-gradient(#80221d,#80221d);
+  --gradient-button-danger-active:linear-gradient(#701c18,#701c18);
+  --gradient-button-danger-disabled:linear-gradient(var(--danger),var(--danger));
+  --shadow-dropdown:var(--ds-popover-shadow);
+
+}
+@theme inline {
+  --font-sans:var(--brand-body);
+  --color-background:var(--background); --color-foreground:var(--foreground);
+  --color-card:var(--card); --color-card-foreground:var(--foreground);
+  --color-primary:var(--primary); --color-primary-foreground:var(--primary-foreground);
+  --color-secondary:var(--soft); --color-secondary-foreground:var(--foreground);
+  --color-muted:var(--soft); --color-muted-foreground:var(--muted-foreground);
+  --color-accent:var(--soft); --color-accent-foreground:var(--foreground);
+  --color-popover:var(--card); --color-popover-foreground:var(--foreground); --color-input:var(--input); --color-border:var(--border); --color-ring:var(--ring); --color-destructive:var(--danger-foreground);
+  --radius-sm:calc(var(--radius) - 2px); --radius-md:var(--radius); --radius-lg:calc(var(--radius) + 2px);
+}
+
+
+
+/* Native committed autofill uses the same input surface across the product.
+   This does not alter the browser's private pre-selection preview or popup. */
+input:not([type=hidden]):is(:autofill, :-webkit-autofill){
+  box-shadow:0 0 0 1000px var(--card) inset !important;
+  -webkit-text-fill-color:var(--ink);
+  caret-color:var(--ink);
+}

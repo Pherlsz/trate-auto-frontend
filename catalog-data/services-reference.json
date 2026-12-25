@@ -1,0 +1,721 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "categories": [
+    {
+      "id": "manutencao",
+      "label": "Manutenção preventiva e filtros"
+    },
+    {
+      "id": "motor-diagnostico",
+      "label": "Motor, ignição e diagnóstico"
+    },
+    {
+      "id": "freios",
+      "label": "Freios"
+    },
+    {
+      "id": "rodagem",
+      "label": "Pneus, suspensão e direção"
+    },
+    {
+      "id": "climatizacao-arrefecimento",
+      "label": "Climatização e arrefecimento"
+    },
+    {
+      "id": "eletrica",
+      "label": "Elétrica e iluminação"
+    },
+    {
+      "id": "transmissao-correias",
+      "label": "Transmissão e correias"
+    },
+    {
+      "id": "escapamento",
+      "label": "Escapamento e emissões"
+    }
+  ],
+  "services": [
+    {
+      "id": "revisao-preventiva",
+      "categoryId": "manutencao",
+      "name": "Revisão preventiva",
+      "description": "Avaliação dos itens de manutenção e desgaste definidos para o veículo, com registro dos pontos que precisam de atenção. Peças e serviços adicionais são orçados separadamente.",
+      "illustrationKey": "inspection",
+      "sourceIds": [
+        "bosch-manutencao",
+        "bosch-servicos"
+      ]
+    },
+    {
+      "id": "inspecao-geral",
+      "categoryId": "manutencao",
+      "name": "Inspeção geral do veículo",
+      "description": "Verificação do estado aparente e das condições de funcionamento dos sistemas abrangidos pelo atendimento, com registro de achados. Não equivale a vistoria legal ou certificação.",
+      "illustrationKey": "inspection",
+      "sourceIds": [
+        "bosch-checklist"
+      ]
+    },
+    {
+      "id": "troca-oleo-filtro",
+      "categoryId": "manutencao",
+      "name": "Troca de óleo e filtro",
+      "description": "Substituição do óleo lubrificante do motor e do filtro correspondente, conforme a especificação aplicável ao veículo.",
+      "illustrationKey": "oil-change",
+      "sourceIds": [
+        "bosch-oleo",
+        "mann-filtros"
+      ]
+    },
+    {
+      "id": "troca-filtro-ar",
+      "categoryId": "manutencao",
+      "name": "Troca do filtro de ar do motor",
+      "description": "Substituição do elemento que retém partículas do ar admitido pelo motor, conforme a aplicação definida pelo fabricante.",
+      "illustrationKey": "air-filter",
+      "sourceIds": [
+        "mann-filtros"
+      ]
+    },
+    {
+      "id": "troca-filtro-cabine",
+      "categoryId": "manutencao",
+      "name": "Troca do filtro de cabine",
+      "description": "Substituição do elemento filtrante da ventilação do habitáculo, quando aplicável ao veículo.",
+      "illustrationKey": "cabin-filter",
+      "sourceIds": [
+        "mann-cabine"
+      ]
+    },
+    {
+      "id": "troca-filtro-combustivel",
+      "categoryId": "manutencao",
+      "name": "Troca do filtro de combustível",
+      "description": "Substituição do elemento filtrante do sistema de alimentação de combustível, quando previsto na configuração do veículo.",
+      "illustrationKey": "fuel-filter",
+      "sourceIds": [
+        "mann-filtros",
+        "bosch-combustivel"
+      ]
+    },
+    {
+      "id": "troca-palhetas",
+      "categoryId": "manutencao",
+      "name": "Troca de palhetas do limpador",
+      "description": "Substituição das palhetas responsáveis pela limpeza dos vidros equipados com limpadores, conforme a aplicação do veículo.",
+      "illustrationKey": "service-generic",
+      "sourceIds": [
+        "bosch-manutencao",
+        "bosch-palhetas"
+      ]
+    },
+    {
+      "id": "diagnostico-eletronico",
+      "categoryId": "motor-diagnostico",
+      "name": "Diagnóstico eletrônico",
+      "description": "Leitura e interpretação das informações e falhas registradas pelos sistemas eletrônicos, associadas aos sintomas relatados para orientar o diagnóstico. Não inclui reparo automático.",
+      "illustrationKey": "diagnostics",
+      "sourceIds": [
+        "bosch-diagnostico"
+      ]
+    },
+    {
+      "id": "diagnostico-ignicao",
+      "categoryId": "motor-diagnostico",
+      "name": "Diagnóstico do sistema de ignição",
+      "description": "Avaliação de falhas relacionadas à geração e entrega da centelha nos motores que utilizam esse sistema, para identificar componentes que precisam de serviço.",
+      "illustrationKey": "diagnostics",
+      "sourceIds": [
+        "ngk-ignicao",
+        "bosch-injecao"
+      ]
+    },
+    {
+      "id": "troca-velas",
+      "categoryId": "motor-diagnostico",
+      "name": "Troca de velas de ignição",
+      "description": "Substituição das velas que produzem a centelha nos motores de ignição por centelha, conforme especificação do motor.",
+      "illustrationKey": "spark-plugs",
+      "sourceIds": [
+        "ngk-ignicao"
+      ]
+    },
+    {
+      "id": "troca-bobinas",
+      "categoryId": "motor-diagnostico",
+      "name": "Troca de bobinas de ignição",
+      "description": "Substituição da bobina ou conjunto de bobinas indicadas pelo diagnóstico, quando o veículo utiliza esses componentes.",
+      "illustrationKey": "service-generic",
+      "sourceIds": [
+        "ngk-bobinas",
+        "bosch-injecao"
+      ]
+    },
+    {
+      "id": "diagnostico-injecao",
+      "categoryId": "motor-diagnostico",
+      "name": "Diagnóstico do sistema de injeção",
+      "description": "Avaliação do funcionamento do sistema que controla o fornecimento de combustível ao motor e dos componentes associados, de acordo com sua configuração.",
+      "illustrationKey": "injection-diagnostics",
+      "sourceIds": [
+        "bosch-diagnostico",
+        "bosch-injecao"
+      ]
+    },
+    {
+      "id": "diagnostico-alimentacao",
+      "categoryId": "motor-diagnostico",
+      "name": "Diagnóstico da alimentação de combustível",
+      "description": "Investigação de falhas de fornecimento de combustível ao motor, considerando bomba, filtragem e componentes relacionados.",
+      "illustrationKey": "diagnostics",
+      "sourceIds": [
+        "bosch-combustivel"
+      ]
+    },
+    {
+      "id": "troca-bomba-combustivel",
+      "categoryId": "motor-diagnostico",
+      "name": "Troca da bomba de combustível",
+      "description": "Substituição da bomba ou conjunto de alimentação identificado como necessário no diagnóstico, conforme a configuração do veículo.",
+      "illustrationKey": "fuel-pump-module",
+      "sourceIds": [
+        "bosch-combustivel"
+      ]
+    },
+    {
+      "id": "revisao-freios",
+      "categoryId": "freios",
+      "name": "Revisão de freios",
+      "description": "Avaliação dos componentes de frenagem presentes no veículo e identificação de desgaste, falhas ou necessidade de manutenção.",
+      "illustrationKey": "brakes",
+      "sourceIds": [
+        "bosch-freios",
+        "frasle-freios"
+      ]
+    },
+    {
+      "id": "troca-pastilhas",
+      "categoryId": "freios",
+      "name": "Troca de pastilhas de freio",
+      "description": "Substituição dos elementos de atrito do freio a disco que atuam sobre o disco de frenagem.",
+      "illustrationKey": "brake-pads",
+      "sourceIds": [
+        "bosch-freios",
+        "frasle-freios"
+      ]
+    },
+    {
+      "id": "troca-discos",
+      "categoryId": "freios",
+      "name": "Troca de discos de freio",
+      "description": "Substituição dos discos do sistema de freio a disco, de acordo com a avaliação de suas condições.",
+      "illustrationKey": "brake-rotor",
+      "sourceIds": [
+        "bosch-freios",
+        "frasle-freios"
+      ]
+    },
+    {
+      "id": "troca-sapatas",
+      "categoryId": "freios",
+      "name": "Troca de sapatas de freio",
+      "description": "Substituição dos conjuntos de sapatas que sustentam o material de atrito nos freios a tambor, quando aplicável.",
+      "illustrationKey": "brake-shoes",
+      "sourceIds": [
+        "frasle-sapatas",
+        "frasle-freios"
+      ]
+    },
+    {
+      "id": "troca-tambores",
+      "categoryId": "freios",
+      "name": "Troca de tambores de freio",
+      "description": "Substituição dos tambores que formam a superfície de atrito do sistema de freios a tambor, quando aplicável.",
+      "illustrationKey": "brake-drum",
+      "sourceIds": [
+        "frasle-freios"
+      ]
+    },
+    {
+      "id": "troca-fluido-freio",
+      "categoryId": "freios",
+      "name": "Troca de fluido de freio",
+      "description": "Substituição do fluido do circuito de frenagem hidráulica, conforme necessidade e especificação do veículo.",
+      "illustrationKey": "service-generic",
+      "sourceIds": [
+        "bosch-freios",
+        "frasle-freios"
+      ]
+    },
+    {
+      "id": "alinhamento",
+      "categoryId": "rodagem",
+      "name": "Alinhamento",
+      "description": "Avaliação e correção, quando prevista, da geometria das rodas e da direção conforme os parâmetros do veículo.",
+      "illustrationKey": "alignment",
+      "sourceIds": [
+        "bosch-pneus",
+        "bosch-manutencao"
+      ]
+    },
+    {
+      "id": "balanceamento",
+      "categoryId": "rodagem",
+      "name": "Balanceamento",
+      "description": "Correção do desequilíbrio de massa do conjunto roda e pneu para reduzir vibrações associadas à rotação.",
+      "illustrationKey": "wheel-balancing",
+      "sourceIds": [
+        "continental-balanceamento",
+        "bosch-pneus"
+      ]
+    },
+    {
+      "id": "troca-pneus",
+      "categoryId": "rodagem",
+      "name": "Troca de pneus",
+      "description": "Substituição e montagem dos pneus identificados para troca, com conferência da aplicação pertinente ao veículo.",
+      "illustrationKey": "tire-change",
+      "sourceIds": [
+        "bosch-pneus"
+      ]
+    },
+    {
+      "id": "rodizio-pneus",
+      "categoryId": "rodagem",
+      "name": "Rodízio de pneus",
+      "description": "Alteração da posição dos pneus conforme as possibilidades previstas para a configuração do veículo, a fim de distribuir o desgaste.",
+      "illustrationKey": "wheel",
+      "sourceIds": [
+        "michelin-rodizio"
+      ]
+    },
+    {
+      "id": "reparo-pneu",
+      "categoryId": "rodagem",
+      "name": "Reparo de pneu",
+      "description": "Avaliação de um pneu danificado e execução de reparo apenas quando ele for considerado reparável por profissional qualificado.",
+      "illustrationKey": "wheel",
+      "sourceIds": [
+        "michelin-reparo"
+      ]
+    },
+    {
+      "id": "revisao-suspensao-direcao",
+      "categoryId": "rodagem",
+      "name": "Revisão de suspensão e direção",
+      "description": "Avaliação dos componentes que participam do suporte, estabilidade e direcionamento do veículo, para identificar desgaste ou folgas.",
+      "illustrationKey": "suspension-service",
+      "sourceIds": [
+        "bosch-manutencao",
+        "nakata-suspensao"
+      ]
+    },
+    {
+      "id": "troca-amortecedores",
+      "categoryId": "rodagem",
+      "name": "Troca de amortecedores",
+      "description": "Substituição dos amortecedores que controlam os movimentos da suspensão, conforme a configuração e a avaliação do veículo.",
+      "illustrationKey": "service-generic",
+      "sourceIds": [
+        "bosch-manutencao",
+        "monroe-amortecedores"
+      ]
+    },
+    {
+      "id": "troca-pivos",
+      "categoryId": "rodagem",
+      "name": "Troca de pivôs de suspensão",
+      "description": "Substituição dos pivôs que participam da articulação entre os elementos da suspensão e o conjunto da roda.",
+      "illustrationKey": "service-generic",
+      "sourceIds": [
+        "nakata-suspensao"
+      ]
+    },
+    {
+      "id": "troca-terminais-direcao",
+      "categoryId": "rodagem",
+      "name": "Troca de terminais de direção",
+      "description": "Substituição dos terminais que fazem parte da transmissão do movimento de direção às rodas.",
+      "illustrationKey": "service-generic",
+      "sourceIds": [
+        "nakata-suspensao"
+      ]
+    },
+    {
+      "id": "diagnostico-ar-condicionado",
+      "categoryId": "climatizacao-arrefecimento",
+      "name": "Diagnóstico do ar-condicionado",
+      "description": "Avaliação do desempenho e das falhas do sistema de climatização, com indicação das intervenções necessárias.",
+      "illustrationKey": "air-conditioning",
+      "sourceIds": [
+        "bosch-ar",
+        "denso-clima"
+      ]
+    },
+    {
+      "id": "manutencao-ar-condicionado",
+      "categoryId": "climatizacao-arrefecimento",
+      "name": "Manutenção do ar-condicionado",
+      "description": "Atendimento ao circuito de climatização após avaliação profissional, com os serviços aplicáveis definidos no orçamento.",
+      "illustrationKey": "air-conditioning",
+      "sourceIds": [
+        "bosch-ar",
+        "denso-clima"
+      ]
+    },
+    {
+      "id": "troca-compressor-ar",
+      "categoryId": "climatizacao-arrefecimento",
+      "name": "Troca de compressor do ar-condicionado",
+      "description": "Substituição do compressor do circuito de climatização quando indicada pelo diagnóstico, por profissional habilitado para esse sistema.",
+      "illustrationKey": "ac-compressor",
+      "sourceIds": [
+        "denso-compressor",
+        "bosch-ar"
+      ]
+    },
+    {
+      "id": "troca-condensador-ar",
+      "categoryId": "climatizacao-arrefecimento",
+      "name": "Troca de condensador do ar-condicionado",
+      "description": "Substituição do condensador, componente relacionado à transferência de calor do circuito de climatização.",
+      "illustrationKey": "ac-condenser",
+      "sourceIds": [
+        "denso-condensador",
+        "bosch-ar"
+      ]
+    },
+    {
+      "id": "diagnostico-arrefecimento",
+      "categoryId": "climatizacao-arrefecimento",
+      "name": "Diagnóstico do sistema de arrefecimento",
+      "description": "Investigação de falhas no controle de temperatura do motor e nos componentes que participam da circulação e dissipação de calor.",
+      "illustrationKey": "cooling-service",
+      "sourceIds": [
+        "gates-arrefecimento",
+        "denso-clima"
+      ]
+    },
+    {
+      "id": "troca-fluido-arrefecimento",
+      "categoryId": "climatizacao-arrefecimento",
+      "name": "Troca do líquido de arrefecimento",
+      "description": "Substituição do líquido utilizado pelo circuito de arrefecimento, observando a especificação do veículo.",
+      "illustrationKey": "cooling-service",
+      "sourceIds": [
+        "bosch-manutencao",
+        "gates-arrefecimento"
+      ]
+    },
+    {
+      "id": "troca-mangueiras-arrefecimento",
+      "categoryId": "climatizacao-arrefecimento",
+      "name": "Troca de mangueiras de arrefecimento",
+      "description": "Substituição das mangueiras do circuito de arrefecimento cuja troca foi indicada na avaliação.",
+      "illustrationKey": "coolant-hose",
+      "sourceIds": [
+        "gates-arrefecimento"
+      ]
+    },
+    {
+      "id": "diagnostico-eletrico",
+      "categoryId": "eletrica",
+      "name": "Diagnóstico do sistema elétrico",
+      "description": "Investigação de falhas dos circuitos elétricos e componentes de alimentação e comando, conforme os sintomas e sistemas envolvidos.",
+      "illustrationKey": "electrical",
+      "sourceIds": [
+        "bosch-eletrica"
+      ]
+    },
+    {
+      "id": "teste-bateria",
+      "categoryId": "eletrica",
+      "name": "Teste de bateria",
+      "description": "Avaliação das condições da bateria auxiliar automotiva e da capacidade de atender às demandas elétricas para orientar a necessidade de troca.",
+      "illustrationKey": "electrical",
+      "sourceIds": [
+        "bosch-bateria"
+      ]
+    },
+    {
+      "id": "troca-bateria",
+      "categoryId": "eletrica",
+      "name": "Troca de bateria auxiliar",
+      "description": "Substituição da bateria auxiliar ou de partida identificada na avaliação, conforme a configuração do veículo. Não se refere à bateria de tração de veículo elétrico.",
+      "illustrationKey": "battery",
+      "sourceIds": [
+        "bosch-bateria"
+      ]
+    },
+    {
+      "id": "diagnostico-carga-partida",
+      "categoryId": "eletrica",
+      "name": "Diagnóstico de carga e partida",
+      "description": "Avaliação de ocorrências relacionadas ao carregamento da bateria e ao acionamento de partida nos veículos com esses sistemas.",
+      "illustrationKey": "electrical",
+      "sourceIds": [
+        "bosch-bateria",
+        "bosch-eletrica"
+      ]
+    },
+    {
+      "id": "servico-iluminacao",
+      "categoryId": "eletrica",
+      "name": "Revisão e troca de lâmpadas",
+      "description": "Verificação dos dispositivos de iluminação e substituição das lâmpadas identificadas quando a configuração permite troca individual.",
+      "illustrationKey": "service-generic",
+      "sourceIds": [
+        "bosch-iluminacao"
+      ]
+    },
+    {
+      "id": "troca-correia-dentada",
+      "categoryId": "transmissao-correias",
+      "name": "Troca de correia dentada",
+      "description": "Substituição da correia de sincronismo e dos componentes associados previstos para o motor que utiliza esse sistema, conforme escopo autorizado.",
+      "illustrationKey": "service-generic",
+      "sourceIds": [
+        "gates-dentada"
+      ]
+    },
+    {
+      "id": "troca-correia-acessorios",
+      "categoryId": "transmissao-correias",
+      "name": "Troca de correia de acessórios",
+      "description": "Substituição da correia responsável pelo acionamento dos acessórios do motor, de acordo com a configuração do veículo.",
+      "illustrationKey": "accessory-belt",
+      "sourceIds": [
+        "gates-acessorios"
+      ]
+    },
+    {
+      "id": "troca-conjunto-embreagem",
+      "categoryId": "transmissao-correias",
+      "name": "Troca do conjunto de embreagem",
+      "description": "Substituição do conjunto de embreagem aplicável ao veículo quando indicada pela avaliação de desgaste ou falha de funcionamento.",
+      "illustrationKey": "service-generic",
+      "sourceIds": [
+        "zf-embreagem"
+      ]
+    },
+    {
+      "id": "troca-fluido-transmissao",
+      "categoryId": "transmissao-correias",
+      "name": "Troca de fluido de transmissão",
+      "description": "Substituição do fluido de lubrificação ou operação da transmissão, conforme o tipo e as especificações definidos pelo fabricante.",
+      "illustrationKey": "service-generic",
+      "sourceIds": [
+        "zf-transmissao"
+      ]
+    },
+    {
+      "id": "revisao-escapamento",
+      "categoryId": "escapamento",
+      "name": "Revisão do escapamento",
+      "description": "Avaliação das condições do circuito de gases de escape e de seus pontos de ligação e sustentação, identificando falhas ou danos.",
+      "illustrationKey": "inspection",
+      "sourceIds": [
+        "walker-escape"
+      ]
+    },
+    {
+      "id": "troca-silencioso",
+      "categoryId": "escapamento",
+      "name": "Troca do silencioso do escapamento",
+      "description": "Substituição do silencioso cuja falha ou dano foi identificado na avaliação do sistema de escapamento.",
+      "illustrationKey": "muffler",
+      "sourceIds": [
+        "walker-escape"
+      ]
+    },
+    {
+      "id": "troca-catalisador",
+      "categoryId": "escapamento",
+      "name": "Troca de catalisador",
+      "description": "Substituição do componente de tratamento dos gases de escape quando indicada por diagnóstico e conforme a aplicação regulamentar do veículo.",
+      "illustrationKey": "catalytic-converter",
+      "sourceIds": [
+        "walker-escape",
+        "walker-catalisador"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bosch-servicos",
+      "title": "Bosch Car Service Brasil — Serviços de oficina",
+      "url": "https://am.boschcarservice.com/br/pt/nossos-servicos/"
+    },
+    {
+      "id": "bosch-manutencao",
+      "title": "Bosch Car Service — Manutenção do veículo",
+      "url": "https://www.boschcarservice.com/pt/pt/servi%C3%A7os/inspe%C3%A7%C3%B5es-e-verifica%C3%A7%C3%B5es/manuten%C3%A7%C3%A3o-do-ve%C3%ADculo/"
+    },
+    {
+      "id": "bosch-checklist",
+      "title": "Bosch Car Service Brasil — Inspeção e checagem",
+      "url": "https://am.boschcarservice.com/br/pt/nossos-servicos/inspecao-e-checagem/"
+    },
+    {
+      "id": "bosch-oleo",
+      "title": "Bosch Car Service Brasil — Troca de óleo e filtro",
+      "url": "https://am.boschcarservice.com/br/pt/nossos-servicos/motor/troca-de-oleo-e-filtro/"
+    },
+    {
+      "id": "mann-filtros",
+      "title": "MANN-FILTER Brasil — Famílias de filtros",
+      "url": "https://www.mann-filter.com/br-pt/produtos.html"
+    },
+    {
+      "id": "mann-cabine",
+      "title": "MANN-FILTER Brasil — Filtros de cabine",
+      "url": "https://www.mann-filter.com/br-pt/produtos/filtros-de-cabine.html"
+    },
+    {
+      "id": "bosch-diagnostico",
+      "title": "Bosch Car Service Brasil — Testes e diagnósticos",
+      "url": "https://am.boschcarservice.com/br/pt/nossos-servicos/motor/testes-e-diagnosticos/"
+    },
+    {
+      "id": "ngk-ignicao",
+      "title": "NGK Automotivo — Revisão de cabos e velas",
+      "url": "https://automotivo.ngkntk.com.br/revisao-de-cabos-e-velas-diminui-risco-de-pane-na-estrada/"
+    },
+    {
+      "id": "ngk-bobinas",
+      "title": "NGK Automotivo — Informações técnicas de bobinas de ignição",
+      "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/11/MANUAL-TECNICO-BOBINAS.pdf"
+    },
+    {
+      "id": "bosch-combustivel",
+      "title": "Bosch Mobility Aftermarket — Alimentação de combustível",
+      "url": "https://www.boschaftermarket.com/gb/en/parts/products/fuel-supply/"
+    },
+    {
+      "id": "bosch-injecao",
+      "title": "Bosch Mobility Aftermarket — Sistema de injeção a gasolina",
+      "url": "https://ap.boschaftermarket.com/my/en/parts/gasoline-system/"
+    },
+    {
+      "id": "bosch-freios",
+      "title": "Bosch Car Service Brasil — Manutenção dos freios",
+      "url": "https://am.boschcarservice.com/br/pt/nossos-servicos/sistema-de-freio/manutencao-dos-freios/"
+    },
+    {
+      "id": "frasle-freios",
+      "title": "Fras-le — Revisão dos componentes do sistema de freio",
+      "url": "https://www.fras-le.com/pt/noticias/revis%C3%A3o-de-freio-garante-bom-desempenho-da-frenagem-do-ve%C3%ADculo/"
+    },
+    {
+      "id": "frasle-sapatas",
+      "title": "Fras-le — Sapatas de freio",
+      "url": "https://www.fras-le.com/pt/produtos/sapata-de-freio/"
+    },
+    {
+      "id": "bosch-pneus",
+      "title": "Bosch Car Service Brasil — Manutenção dos pneus",
+      "url": "https://am.boschcarservice.com/br/pt/nossos-servicos/pneus/"
+    },
+    {
+      "id": "continental-balanceamento",
+      "title": "Continental — Balanceamento de pneus",
+      "url": "https://www.continental-tires.com/pt/pt/tire-knowledge/balancing-tires/"
+    },
+    {
+      "id": "michelin-rodizio",
+      "title": "Michelin Brasil — Rodízio de pneus",
+      "url": "https://www.michelin.com.br/auto/conselhos/auto/conselhos/cuidados-com-pneus/rodizio-de-pneus"
+    },
+    {
+      "id": "michelin-reparo",
+      "title": "Michelin Brasil — Avaliação de reparabilidade de pneus",
+      "url": "https://www.michelin.com.br/auto/conselhos/troca-de-pneus/conserto-de-pneus"
+    },
+    {
+      "id": "nakata-suspensao",
+      "title": "Nakata — Avaliação e substituição de pivôs e terminais",
+      "url": "https://www.nakata.com.br/sala-de-imprensa/pivos-e-terminais-de-direcao-requerem-cuidados-na-hora-da-avaliacao-e-substituicao-dos-componentes"
+    },
+    {
+      "id": "bosch-ar",
+      "title": "Bosch Car Service Brasil — Ar-condicionado",
+      "url": "https://am.boschcarservice.com/br/pt/nossos-servicos/ar-condicionado/"
+    },
+    {
+      "id": "denso-clima",
+      "title": "DENSO Aftermarket — Componentes de climatização e arrefecimento",
+      "url": "https://www.denso-am.eu/products/ac-engine-cooling"
+    },
+    {
+      "id": "denso-compressor",
+      "title": "DENSO Aftermarket — Compressor de ar-condicionado",
+      "url": "https://www.denso-am.eu/products/ac-engine-cooling/ac-compressor"
+    },
+    {
+      "id": "denso-condensador",
+      "title": "DENSO Aftermarket — Condensadores",
+      "url": "https://www.denso-am.eu/products/ac-engine-cooling/condensers"
+    },
+    {
+      "id": "gates-arrefecimento",
+      "title": "Gates — Sistemas de arrefecimento e mangueiras",
+      "url": "https://www.gates.com/us/en/innovations-and-solutions/automotive-and-on-highway-solutions/protect-the-ride.html"
+    },
+    {
+      "id": "bosch-eletrica",
+      "title": "Bosch Car Service Brasil — Sistemas elétricos e eletrônicos",
+      "url": "https://am.boschcarservice.com/br/pt/nossos-servicos/eletrica-e-eletronica/sistemas-eletricos/"
+    },
+    {
+      "id": "bosch-bateria",
+      "title": "Bosch Car Service Brasil — Bateria automotiva",
+      "url": "https://am.boschcarservice.com/br/pt/nossos-servicos/eletrica-e-eletronica/bateria/"
+    },
+    {
+      "id": "bosch-iluminacao",
+      "title": "Bosch Car Service Brasil — Iluminação",
+      "url": "https://am.boschcarservice.com/br/pt/nossos-servicos/iluminacao/"
+    },
+    {
+      "id": "gates-dentada",
+      "title": "Gates — Sistemas de correia dentada",
+      "url": "https://www.gates.com/us/en/innovations-and-solutions/automotive-and-on-highway-solutions/timing-belt-drive-systems.html"
+    },
+    {
+      "id": "gates-acessorios",
+      "title": "Gates — Sistemas de correia de acessórios",
+      "url": "https://www.gates.com/us/en/innovations-and-solutions/automotive-and-on-highway-solutions/micro-v-belt-drive-systems.html"
+    },
+    {
+      "id": "zf-embreagem",
+      "title": "SACHS / ZF Aftermarket Brasil — Cuidados na manutenção de embreagem",
+      "url": "https://aftermarket.zf.com/media/brazil/downloads/certificate/09_-_sachs_-_embreagem_-_cuidados_durante_manuteno_-_cliente.pdf"
+    },
+    {
+      "id": "zf-transmissao",
+      "title": "ZF Aftermarket Brasil — Óleos de transmissão",
+      "url": "https://aftermarket.zf.com/br/portal-do-aftermarket/perguntas-frequentes/perguntas-frequentes-oleos/"
+    },
+    {
+      "id": "walker-escape",
+      "title": "Walker Exhaust — Inspeção do sistema de escapamento",
+      "url": "https://www.walkerexhaust.com/support/tech-tips/how-to-perform-exhaust-system-inspection.html"
+    },
+    {
+      "id": "walker-catalisador",
+      "title": "Walker Exhaust — Diagnóstico de falhas no catalisador",
+      "url": "https://www.walkerexhaust.com/support/tech-tips/diagnosing-catalytic-converter-issues.html"
+    },
+    {
+      "id": "monroe-amortecedores",
+      "title": "Monroe Brasil — Catálogo de amortecedores",
+      "url": "https://www.monroe.com.br/upload/5259-cat-logo-monroe-2.013.pdf#page=3"
+    },
+    {
+      "id": "bosch-palhetas",
+      "title": "Bosch Mobility Aftermarket — Escovas limpa-para-brisas",
+      "url": "https://www.boschaftermarket.com/pt/pt/pe%C3%A7as/produtos/escovas-limpa-para-brisas/"
+    }
+  ]
+}

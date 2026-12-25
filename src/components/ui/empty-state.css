@@ -1,0 +1,8 @@
+/* Low-specificity defaults so feature classes retain their own sizing and layout. */
+:where(.empty-state){display:grid;justify-items:center;text-align:center;gap:8px;padding:22px 14px;border:1px dashed var(--line);border-radius:12px;background:var(--card);min-width:0}
+:where(.empty-state)>svg{color:var(--muted);width:25px;height:25px}
+:where(.empty-state) :is(h2,h3,p){margin:0;overflow-wrap:anywhere}
+:where(.empty-state) p{color:var(--muted);font-size:13px;line-height:1.45}
+:where(.empty-state) .empty-state-actions{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px}
+:where(.empty-state) .empty-state-actions:empty{display:none}
+:where(.empty-state) button{min-height:44px}

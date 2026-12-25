@@ -1,0 +1,23 @@
+
+/* Trate Auto — shared identity tokens. Keep semantic status colors separate. */
+@font-face{font-family:Trate Auto Geist;src:url('/brand/fonts/geist-latin.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:Trate Auto Condensed;src:url('/brand/fonts/barlow-condensed-600.woff2') format('woff2');font-style:normal;font-weight:600;font-display:swap;}
+:root{
+ --brand-base:#247B70;
+ --brand-primary:#1B665D;--brand-dark:#16574F;--brand-ink:#24282D;--brand-muted:#53645F;
+ --brand-canvas:#F5F7F6;--brand-card:#FFFFFF;--brand-soft:#E6EFEA;--brand-border:#D6DFDA;
+ --brand-focus:var(--brand-primary);
+ --brand-body:'Trate Auto Geist','Segoe UI',Arial,sans-serif;
+ --brand-utility:'Trate Auto Condensed','Arial Narrow','Segoe UI',sans-serif;
+ /* Display is inspired by workshop identification, not used for dense copy or money. */
+ --brand-heading:var(--brand-utility);
+ --brand-page-size:clamp(32px,3vw,40px);
+ --brand-section-size:clamp(23px,2vw,28px);
+ --brand-heading-leading:1.08;
+ --brand-meta-size:13px;
+ --brand-space-1:4px;--brand-space-2:8px;--brand-space-3:12px;--brand-space-4:16px;
+ --brand-space-6:24px;--brand-space-8:32px;--brand-space-12:48px;--brand-space-16:64px;
+ --brand-icon-nav:20px;--brand-icon-action:18px;--brand-icon-stroke:1.85;
+ --brand-radius:14px;--brand-control-radius:10px;
+}
+

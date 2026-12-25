@@ -1,0 +1,34 @@
+/* Read-only financial detail on the customer, never on the current vehicle owner. */
+.client-financial-action{display:flex;justify-content:flex-end;gap:8px;padding:10px 12px;border-bottom:1px solid var(--line);background:var(--card)}
+.client-financial-action button{min-height:44px;white-space:normal}
+.client-financial-heading{display:flex;align-items:flex-start;gap:10px}
+.client-financial-heading>svg{color:var(--brand-accent,var(--primary));flex:none;margin-top:3px}
+.client-financial-heading>div{display:grid;gap:4px;min-width:0;overflow-wrap:anywhere}
+.client-financial-heading h2,.client-financial-open h3{margin:0}
+.client-financial-overview small{font-size:13px;color:var(--muted);line-height:1.4;overflow-wrap:anywhere}
+.client-financial-totals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);border-radius:10px;overflow:clip;margin:0;background:var(--card)}
+.client-financial-totals>div{padding:12px;display:grid;gap:4px;min-width:0;overflow-wrap:anywhere}
+.client-financial-totals>div:first-child{grid-column:1/-1;border-bottom:1px solid var(--line);background:var(--soft)}
+.client-financial-totals>div:nth-child(2){border-inline-end:1px solid var(--line)}
+.client-financial-totals dt{font-size:13px;font-weight:600}
+.client-financial-totals dd{display:grid;gap:4px;margin:0;font-size:21px;font-variant-numeric:tabular-nums}
+.client-financial-totals dd>strong{font-weight:650}
+.client-financial-totals dd>small{font-weight:400}
+.client-financial-totals>div:first-child dd{font-size:28px}
+.client-financial-open{display:grid;gap:8px}
+.client-financial-orders{list-style:none;padding:0;margin:0;border:1px solid var(--line);border-radius:10px}
+.client-financial-orders>li{display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,.8fr);gap:12px;padding:12px;align-items:start;min-width:0}
+.client-financial-orders>li+li{border-top:1px solid var(--line)}
+.client-financial-orders>li>a{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:44px;min-width:0;color:var(--brand-accent,var(--primary));text-decoration:none}
+.client-financial-orders>li>a:focus-visible,.client-financial-orders>li>a:hover{text-decoration:underline}
+.client-financial-orders>li>a>span,.client-financial-orders>li>div{display:grid;gap:4px;min-width:0;overflow-wrap:anywhere}
+.client-financial-orders>li>a>svg{flex:none}
+.client-financial-orders>li>div{text-align:right;font-variant-numeric:tabular-nums}
+.client-financial-orders>li>div>strong{font-size:17px}
+@media(max-width:480px){
+ .client-financial-action button{width:100%}
+ .client-financial-totals>div{padding:10px}
+ .client-financial-totals dd{font-size:18px}
+ .client-financial-orders>li{grid-template-columns:minmax(0,1fr);gap:4px}
+ .client-financial-orders>li>div{text-align:left}
+}

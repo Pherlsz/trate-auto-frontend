@@ -1,0 +1,101 @@
+/* BoardUI MIT components, composed with the Oficina visual system and mobile target size.
+   Keep selectors local so native controls and upstream styles stay independent. */
+.ds-form-field,.ds-board-date,.ds-board-combo{display:flex;flex-direction:column;gap:6px;min-width:0;align-self:stretch}
+.ds-form-field label[data-label]{font-size:13px;font-weight:600;color:var(--ink);line-height:1.4}
+.ds-board-field{min-width:0;width:100%;min-height:var(--ds-control-min,44px);border:1px solid var(--ds-control-border,var(--input));border-radius:var(--ds-radius-control,10px);background:var(--card);padding:3px 10px;box-shadow:none;color:var(--muted)}
+.ds-board-field:focus-within{border-color:var(--ring);outline:2px solid var(--ring);outline-offset:1px;box-shadow:none}
+.ds-board-field[data-disabled],.ds-board-field:has(input:disabled){background:var(--soft);opacity:.7}
+.ds-board-field[data-invalid]{border-color:var(--danger-foreground)}
+.ds-board-field input:not([type=hidden]){min-width:0;width:100%;padding:4px;min-height:32px;border:none;background:transparent;border-radius:inherit;box-shadow:none;outline:none;font:inherit;font-size:14px;color:var(--ink)}
+.ds-board-field input:focus-visible,.ds-board-field input:focus{outline:none;box-shadow:none;border:0}
+.ds-board-field button,.ds-calendar-dialog button{border:none;box-shadow:none;color:var(--ink);background:transparent;border-radius:8px;min-width:34px;min-height:34px;padding:4px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;font-size:13px}
+.ds-board-field button:hover,.ds-calendar-dialog button:hover{background:var(--soft)}
+.ds-board-field button:focus-visible,.ds-calendar-dialog button:focus-visible{outline:3px solid var(--ring);outline-offset:1px}
+.ds-board-field button:disabled,.ds-calendar-dialog button:disabled{opacity:.45;cursor:not-allowed}
+.ds-board-choice-panel,.ds-board-calendar-popover{z-index:120;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--ds-radius-surface,14px);box-shadow:var(--ds-popover-shadow,0 8px 28px #18252724);overflow:hidden}
+.ds-board-choice-panel{padding:4px;max-width:calc(100vw - 32px);box-sizing:border-box}
+/* React Aria limits the popover to available space above/below its trigger.
+   The list, not the rounded surface, must shrink and remain scrollable. */
+.ds-board-choice-panel > div{min-height:0;flex:1 1 auto}
+.ds-board-choice-panel [role=listbox]{flex:1 1 auto;min-height:0;max-height:min(320px,calc(100dvh - 24px));overflow-y:auto;overscroll-behavior:contain;padding:3px;outline:none;scrollbar-width:thin;scrollbar-color:var(--muted) transparent;scroll-padding-block:8px}
+.ds-board-choice-panel [role=listbox]::-webkit-scrollbar{width:8px}
+.ds-board-choice-panel [role=listbox]::-webkit-scrollbar-thumb{border:2px solid var(--card);border-radius:10px;background:var(--muted)}
+.ds-board-choice-panel [role=option]{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:8px 10px;border-radius:8px;cursor:pointer;font-size:14px;line-height:1.4;overflow-wrap:anywhere;color:var(--ink)}
+.ds-board-choice-panel [role=option][data-hovered],.ds-board-choice-panel [role=option][data-focused]{background:var(--soft);outline:none}
+.ds-board-choice-panel [role=option][aria-selected=true]{color:var(--primary);background:var(--pale);font-weight:650}
+.ds-board-choice-panel [role=option][aria-selected=true][data-focused]{box-shadow:inset 0 0 0 1px var(--primary)}
+.ds-board-choice-panel [role=option][aria-disabled=true]{opacity:.55;cursor:not-allowed}
+.ds-board-choice-panel [role=group] [slot=header]{color:var(--muted);font-size:12px;font-weight:650;padding:8px 10px 3px}
+.ds-board-calendar-popover{width:min(328px,calc(100vw - 36px));box-sizing:border-box;max-height:min(440px,85dvh);overflow:auto;padding:8px}
+.ds-calendar-dialog{outline:none;width:100%;min-width:0}
+.ds-calendar-dialog table{width:100%;min-width:0;table-layout:fixed;border:0}
+.ds-calendar-dialog th,.ds-calendar-dialog td{padding:0;text-align:center;border:0;vertical-align:middle}
+.ds-calendar-dialog [role=gridcell]{min-width:0;padding:0}
+.ds-calendar-dialog [role=button][data-focus-visible]{outline:3px solid var(--ring);outline-offset:1px;border-radius:8px}
+.ds-calendar-dialog [role=button]{font-weight:500}
+.ds-calendar-dialog [role=button][data-selected]{background:var(--pale);border-radius:8px;color:var(--primary)}
+.ds-time-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:8px;margin:4px 4px 10px}
+.ds-board-time{padding:10px 8px 10px 34px;min-height:44px}
+.ds-time-row>.ds-calendar-apply{background:var(--primary);color:var(--primary-foreground);padding:8px 14px;min-height:44px}
+.ds-time-row>.ds-calendar-apply:hover{background:var(--action-hover)}
+.ds-calendar-footer{display:flex;align-items:center;justify-content:space-between;gap:5px;border-top:1px solid var(--line);padding:5px 4px 0}
+.ds-calendar-footer>button{color:var(--primary)}
+@media(max-width:767px){.ds-board-field input:not([type=hidden]){font-size:16px}}
+.ds-board-select{min-width:0;width:100%;gap:6px}
+.ds-board-select-trigger{min-height:var(--ds-control-min,44px);border-radius:var(--ds-radius-control,10px);min-width:0;background:var(--card);border:1px solid var(--ds-control-border,var(--input));color:var(--ink);font-size:14px;font-weight:500;padding:8px 12px;box-shadow:none;text-align:left;justify-content:space-between}
+.ds-board-select-trigger:focus-visible{outline:3px solid var(--ring);outline-offset:2px;box-shadow:none}
+.ds-board-select-trigger[data-disabled]{opacity:.65;cursor:not-allowed;background:var(--soft)}
+.ds-board-select-trigger [data-placeholder]{color:var(--muted)}
+/* Fixed portal host stays in the native top layer, outside the dialog scroll clip. */
+.ds-dialog-overlay-root{position:fixed;inset:0;z-index:200;pointer-events:none;overflow:visible;width:100vw;height:100dvh}
+.ds-dialog-overlay-root>*{pointer-events:auto}
+.ds-form-field label[data-label]{display:flex;flex-direction:row;justify-content:flex-start;align-items:center;gap:4px;text-align:left}
+.ds-form-field label[data-label] svg{flex:none;color:var(--danger-foreground)}
+.ds-board-choice-panel,.ds-board-calendar-popover{opacity:1;filter:none;background:var(--card);box-shadow:var(--ds-popover-shadow,0 8px 28px #18252724)}
+.ds-board-calendar-popover{overscroll-behavior:contain;overflow:auto;max-height:min(440px,calc(100dvh - 20px))}
+.ds-select-group [slot=header],.ds-select-group [role=heading]{padding:8px 10px 3px;color:var(--muted);font-size:12px;font-weight:650}
+/* Outgoing overlays cannot capture a new interaction or cover another popup. */
+.ds-board-choice-panel[data-exiting],.ds-board-calendar-popover[data-exiting]{visibility:hidden;pointer-events:none;opacity:0}
+
+/* Form overlays must be actionable the moment React Aria opens them. Scaling
+   an entering popover moves the option under the pointer while the list is
+   being scrolled/repositioned; on a busy page the click can hit the content
+   behind it and dismiss the menu. Keep focus/selection animation in the rows,
+   not geometry on the popup surface. */
+.ds-board-choice-panel,.ds-board-calendar-popover{scale:1;transition:none;animation:none}
+
+/* Calendar controls are discrete 44px hit areas. Day cells are a seven-column
+   React Aria grid, so keep their responsive 36px cells instead of forcing
+   seven 44px widths into a 320px viewport. */
+.ds-board-date .ds-board-field { padding-block: 0; padding-inline-end: 4px; }
+.ds-board-field .ds-date-trigger { flex: none; width: 44px; min-width: 44px; height: 44px; min-height: 44px; padding: 8px; }
+.ds-date-calendar button:is([slot=previous],[slot=next]) { width: 44px; min-width: 44px; height: 44px; min-height: 44px; padding: 8px; }
+.ds-calendar-footer { flex-wrap: wrap; }
+.ds-calendar-footer > button { min-width: 44px; min-height: 44px; padding: 8px 10px; }
+.ds-time-row > .ds-calendar-apply { min-width: 44px; min-height: 44px; }
+.ds-time-row > .ds-calendar-apply:disabled { background: var(--soft); color: var(--muted); }
+
+/* The month panel is already inside the popover surface. Remove its nested
+   card/padding and trim vertical gaps, not the selectable day hit areas. */
+.ds-date-calendar > div { padding: 7px; box-shadow: none; }
+.ds-date-calendar > div > div { gap: 8px; }
+.ds-date-calendar table { border-spacing: 0 4px !important; margin-block: 0; }
+.ds-date-calendar [role=gridcell] [role=button] { min-height: 32px; }
+
+/* A 320x568 viewport cannot fit the full calendar above OR below a mid-screen
+   field. Only there, center the same React Aria popover in the native dialog's
+   viewport host; keep the portal, keyboard dismissal and focus restoration. */
+@media (max-width: 480px) and (max-height: 700px) {
+  .ds-board-calendar-popover {
+    position: fixed !important;
+    inset: auto !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    max-height: calc(100dvh - 24px) !important;
+    overflow: auto;
+  }
+}
+
+/* Shared search uses BoardUI shell; neutralize historical absolute search-icon/input styles. */
+.ds-search .ds-search-field{min-height:44px;padding:3px 10px;}.ds-search .ds-search-field svg{position:static;transform:none;width:18px;height:18px;color:var(--muted);flex:none;}.ds-search .ds-search-field input:not([type=hidden]){padding:4px 4px 4px 7px;height:auto;min-width:0;min-height:32px;border:0;background:transparent;outline:none;box-shadow:none;}.ds-search .ds-search-field input:focus-visible{outline:none;box-shadow:none;}@media(max-width:767px){.ds-search .ds-search-field input:not([type=hidden]){font-size:16px;}}

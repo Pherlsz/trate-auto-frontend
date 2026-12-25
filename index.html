@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#202b29" />
+    <title>Trate Auto | Sistema de gestão para oficinas mecânicas</title>
+    <meta
+      name="description"
+      content="Sistema para oficinas mecânicas: pátio, cadastro de veículos, vistorias, orçamentos, ordens de serviço, estoque e caixa."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Trate Auto" />
+    <meta property="og:title" content="Trate Auto | Sistema de gestão para oficinas mecânicas" />
+    <meta
+      property="og:description"
+      content="Consulte os carros no pátio, os orçamentos pendentes, os serviços e o caixa da oficina."
+    />
+    <meta property="og:image" content="/marketing/patio-hero.png?rev=be43eedb75" />
+    <meta property="og:image:width" content="1440" />
+    <meta property="og:image:height" content="1046" />
+    <meta
+      property="og:image:alt"
+      content="Tela real de demonstração do pátio com veículos e etapas de atendimento"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/brand/trate-auto-favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="/brand/trate-auto-favicon-64.png" type="image/png" sizes="64x64" />
+    <link rel="apple-touch-icon" href="/brand/trate-auto-favicon-180.png" />
+    <link rel="preload" href="/brand/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/brand/fonts/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/brand.css" />
+    <!-- React Aria press handling is defined in this external sheet under our self-only CSP. -->
+    <link id="react-aria-pressable-style" rel="stylesheet" href="/landing.css" />
+    <script defer src="/legacy-route.js"></script>
+    <script type="module" src="/src/marketing/main.tsx"></script>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+    <header class="site-header">
+      <div class="wrap mast">
+        <a class="brand" href="/" aria-label="Trate Auto, início" translate="no"
+          ><img
+            src="/brand/trate-auto-favicon-64.png"
+            srcset="
+              /brand/trate-auto-favicon-32.png   32w,
+              /brand/trate-auto-favicon-64.png   64w,
+              /brand/trate-auto-favicon-180.png 180w
+            "
+            sizes="40px"
+            alt=""
+            width="40"
+            height="40"
+          />Trate Auto</a
+        >
+        <nav aria-label="Principal">
+          <a href="#recursos">Demonstração</a>
+          <a href="#funcionalidades">Funcionalidades</a><a href="#como-funciona">Como funciona</a>
+          <a href="#duvidas">Dúvidas</a>
+        </nav>
+        <div class="access">
+          <span data-cta="secondary"><a class="enter" href="/app/">Entrar</a></span>
+          <div id="mobile-nav">
+            <noscript>
+              <details class="noscript-nav">
+                <summary>Menu</summary>
+                <nav aria-label="Navegação móvel">
+                  <a href="#recursos">Demonstração</a>
+                  <a href="#funcionalidades">Funcionalidades</a>
+                  <a href="#como-funciona">Como funciona</a>
+                  <a href="#duvidas">Dúvidas</a>
+                </nav>
+              </details>
+            </noscript>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main id="conteudo">
+      <div class="hero-stage">
+        <section class="intro wrap" aria-labelledby="title">
+          <div class="intro-heading">
+            <p class="intro-label">Sistema de gestão para oficinas mecânicas</p>
+            <h1 id="title">Controle o pátio, os serviços e o caixa da sua oficina.</h1>
+            <p class="intro-summary">Abra a ficha pela placa, compartilhe o orçamento e acompanhe a execução e o recebimento.</p>
+            <div class="hero-action">
+              <span data-cta><a class="enter" href="#recursos">Ver demonstração</a></span>
+              <small>Explore sem cadastro</small>
+            </div>
+          </div>
+          <figure class="hero-scene">
+            <picture>
+              <source media="(max-width: 735px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" />
+              <source type="image/webp" srcset="/brand/login-service-480.webp?rev=867cd52181 480w, /brand/login-service.webp?rev=867cd52181 720w" sizes="(max-width: 1100px) 40vw, 480px" />
+              <img src="/brand/login-service.png?rev=867cd52181" srcset="/brand/login-service-480.png?rev=867cd52181 480w, /brand/login-service.png?rev=867cd52181 720w" sizes="(max-width: 1100px) 40vw, 480px" width="720" height="900" alt="" loading="eager" fetchpriority="high" decoding="async" />
+            </picture>
+            <figcaption>Ilustração de uso na oficina</figcaption>
+          </figure>
+        </section>
+        <section class="showcase wrap" id="recursos" aria-label="Demonstração do sistema" tabindex="-1">
+          <div id="demo">
+            <figure class="fallback tablet-device">
+              <div class="tablet-screen fallback-screen">
+                <picture>
+                  <source
+                    type="image/webp"
+                    media="(max-width: 735px)"
+                    srcset="/marketing/workflow-service.webp?rev=3ef0456f7b"
+                    width="390"
+                    height="677"
+                  />
+                  <source
+                    media="(max-width: 735px)"
+                    srcset="/marketing/workflow-service.png?rev=3ef0456f7b"
+                    width="390"
+                    height="677"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="
+                      /marketing/patio-hero-480.webp?rev=be43eedb75  480w,
+                      /marketing/patio-hero-768.webp?rev=be43eedb75  768w,
+                      /marketing/patio-hero.webp?rev=be43eedb75     1440w
+                    "
+                    sizes="(max-width: 1140px) calc(92vw - 34px), 1020px"
+                    width="1440"
+                    height="1046"
+                  />
+                  <img
+                    src="/marketing/patio-hero.png?rev=be43eedb75"
+                    srcset="
+                      /marketing/patio-hero-480.png?rev=be43eedb75  480w,
+                      /marketing/patio-hero-768.png?rev=be43eedb75  768w,
+                      /marketing/patio-hero.png?rev=be43eedb75     1440w
+                    "
+                    sizes="(max-width: 1140px) calc(92vw - 34px), 1020px"
+                    width="1440"
+                    height="1046"
+                    alt="Pátio com veículos organizados por etapa, responsável e prazo"
+                    decoding="async"
+                    fetchpriority="auto"
+                  />
+                </picture>
+                <figcaption>Pátio da oficina · Demonstração com dados fictícios</figcaption>
+              </div>
+            </figure>
+          </div>
+        </section>
+      </div>
+      <section class="module-index" id="funcionalidades" aria-labelledby="modules-title">
+        <div class="wrap">
+          <header class="module-heading" data-reveal>
+            <div><p class="section-label">Funcionalidades</p><h2 id="modules-title">Cada rotina no mesmo sistema.</h2></div>
+            <p>Consulte os módulos e veja como eles se conectam à ordem de serviço.</p>
+          </header>
+          <nav class="module-grid" aria-label="Funcionalidades da oficina" data-reveal>
+              <a class="module-link" href="#recursos">
+                <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M5 17v2M19 17v2M3 10l2-5h14l2 5M3 10h18v7H3z"/><path d="M6 14h2m8 0h2"/></svg>
+                <span><strong>Pátio</strong><small>Etapas, responsáveis, prazos e próxima ação.</small></span>
+                <svg class="module-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </a>
+              <a class="module-link" href="#como-funciona">
+                <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 12l2 2 4-4M9 17h6"/></svg>
+                <span><strong>Vistoria</strong><small>Quilometragem, avarias, fotos e checklist.</small></span>
+                <svg class="module-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </a>
+              <a class="module-link" href="#orcamentos">
+                <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l3 3v15H6zM14 3v4h4M9 11h6M9 15h6M9 18h4"/></svg>
+                <span><strong>Orçamentos</strong><small>Peças, serviços e autorização por link.</small></span>
+                <svg class="module-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </a>
+              <a class="module-link" href="#estoque">
+                <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10M7.5 5l9 4"/></svg>
+                <span><strong>Estoque</strong><small>Saldo, localização e pedidos de compra.</small></span>
+                <svg class="module-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </a>
+              <a class="module-link" href="#financeiro">
+                <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 8V5l14-2v3m4 5h-5a2 2 0 0 0 0 4h5"/></svg>
+                <span><strong>Financeiro</strong><small>Recebimentos, parcelas, contas a pagar e caixa.</small></span>
+                <svg class="module-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </a>
+              <a class="module-link" href="#agenda-e-historico">
+                <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-14 5h3m4 0h3"/></svg>
+                <span><strong>Agenda e histórico</strong><small>Próximas visitas e serviços anteriores.</small></span>
+                <svg class="module-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </a>
+          </nav>
+        </div>
+      </section>
+      <section id="como-funciona" class="journey" aria-labelledby="journey-title">
+        <div class="wrap">
+          <div class="journey-heading" data-reveal>
+            <div>
+              <p class="section-label journey-label">Como funciona</p>
+              <h2 id="journey-title">A ficha acompanha o carro.</h2>
+              <p class="journey-lead">Da entrada à retirada, escolha uma etapa para ver uma tela do sistema.</p>
+            </div>
+          <div class="connection-route" data-step="0" aria-hidden="true">
+            <div class="route-line"><span></span></div>
+            <div class="route-stops"><i></i><i></i><i></i><i></i></div>
+            <div class="route-car-track">
+              <picture class="transport-picture">
+                <source
+                  type="image/webp"
+                  srcset="
+                    /brand/trate-auto-coupe-vector-192.webp?rev=f4a2ad8145 192w,
+                    /brand/trate-auto-coupe-vector-384.webp?rev=4f491c1dc7 384w
+                  "
+                  sizes="(max-width: 780px) 78px, (max-width: 1320px) 10vw, 132px"
+                />
+                <img
+                  src="/brand/trate-auto-coupe-vector-192.png?rev=c204733247"
+                  srcset="
+                    /brand/trate-auto-coupe-vector-192.png?rev=c204733247 192w,
+                    /brand/trate-auto-coupe-vector-384.png?rev=d3d422e97f 384w
+                  "
+                  sizes="(max-width: 780px) 78px, (max-width: 1320px) 10vw, 132px"
+                  width="384"
+                  height="192"
+                  alt=""
+                  loading="lazy"
+                  fetchpriority="low"
+                />
+              </picture>
+            </div>
+          </div>
+          </div>
+          <div id="workflow">
+            <article>
+              <h3>Entrada</h3>
+              <h4>Confira e registre as condições de entrada.</h4>
+              <p>
+                Anote o km e, se observado, o nível de combustível. Avalie 56 pontos em 8 áreas e
+                marque avarias no mapa. Fotos e notas ficam na oficina; compartilhe apenas o resumo autorizado.
+              </p>
+              <figure class="shot inspection">
+                <picture>
+                  <source
+                    type="image/webp"
+                    srcset="
+                      /marketing/inspecao-480.webp?rev=4250a8e4c1  480w,
+                      /marketing/inspecao-768.webp?rev=4250a8e4c1  768w,
+                      /marketing/inspecao.webp?rev=4250a8e4c1     1554w
+                    "
+                    sizes="(max-width: 320px) calc(100vw - 52px), 320px"
+                    width="1554"
+                    height="972"
+                  />
+                  <img
+                    src="/marketing/inspecao.png?rev=4250a8e4c1"
+                    srcset="
+                      /marketing/inspecao-480.png?rev=4250a8e4c1  480w,
+                      /marketing/inspecao-768.png?rev=4250a8e4c1  768w,
+                      /marketing/inspecao.png?rev=4250a8e4c1     1554w
+                    "
+                    sizes="(max-width: 320px) calc(100vw - 52px), 320px"
+                    loading="lazy"
+                    fetchpriority="low"
+                    alt="Imagem exemplar de uma vistoria: vista superior do veículo com os danos registrados em vermelho"
+                    width="1554"
+                    height="972"
+                  />
+                </picture>
+              </figure>
+              <figure class="shot checklist-proof">
+                <picture>
+                  <source
+                    type="image/webp"
+                    media="(max-width: 735px)"
+                    srcset="/marketing/checklist-mobile.webp?rev=1ab87cd28f"
+                    width="390"
+                    height="575"
+                  />
+                  <source
+                    media="(max-width: 735px)"
+                    srcset="/marketing/checklist-mobile.png?rev=1ab87cd28f"
+                    width="390"
+                    height="575"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="
+                      /marketing/checklist-480.webp?rev=52d10ca225  480w,
+                      /marketing/checklist-768.webp?rev=52d10ca225  768w,
+                      /marketing/checklist.webp?rev=52d10ca225     1180w
+                    "
+                    sizes="(max-width: 900px) calc(92vw - 32px), (max-width: 1080px) calc(56vw - 36px), 600px"
+                    width="1180"
+                    height="908"
+                  />
+                  <img
+                    src="/marketing/checklist.png?rev=52d10ca225"
+                    srcset="
+                      /marketing/checklist-480.png?rev=52d10ca225  480w,
+                      /marketing/checklist-768.png?rev=52d10ca225  768w,
+                      /marketing/checklist.png?rev=52d10ca225     1180w
+                    "
+                    sizes="(max-width: 900px) calc(92vw - 32px), (max-width: 1080px) calc(56vw - 36px), 600px"
+                    width="1180"
+                    height="908"
+                    loading="lazy"
+                    fetchpriority="low"
+                    alt="Checklist real de vistoria com 14 de 56 pontos avaliados, áreas do veículo e estados Pendente, OK, Atenção e N/A"
+                  />
+                </picture>
+                <figcaption>Checklist da vistoria · 14 de 56 pontos avaliados no exemplo</figcaption>
+              </figure>
+            </article>
+            <article>
+              <h3>Orçamento</h3>
+              <h4>Envie a proposta para aprovação.</h4>
+              <p>
+                Adicione as peças e a mão de obra, gere o link da proposta e envie ao cliente. A resposta
+                fica registrada na ficha.
+              </p>
+              <figure class="shot portal">
+                <img
+                  src="/marketing/orcamento-cliente-mobile.png?rev=f78b021923"
+                  loading="lazy"
+                  fetchpriority="low"
+                  alt="Proposta do Fiat Argo com o total e as opções de aprovar ou recusar"
+                  width="390"
+                  height="705"
+                />
+              </figure>
+            </article>
+            <article>
+              <h3>Serviço</h3>
+              <h4>Acompanhe o serviço no box.</h4>
+              <p>
+                Consulte as ordens autorizadas, os responsáveis e as peças que faltam. Feito o serviço,
+                registre a vistoria de saída e a entrega.
+              </p>
+
+              <figure class="shot service-proof">
+                <picture>
+                  <source
+                    type="image/webp"
+                    media="(max-width: 735px)"
+                    srcset="/marketing/workflow-service.webp?rev=3ef0456f7b"
+                    width="390"
+                    height="677"
+                  />
+                  <source
+                    media="(max-width: 735px)"
+                    srcset="/marketing/workflow-service.png?rev=3ef0456f7b"
+                    width="390"
+                    height="677"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="
+                      /marketing/patio-hero-480.webp?rev=be43eedb75  480w,
+                      /marketing/patio-hero-768.webp?rev=be43eedb75  768w,
+                      /marketing/patio-hero.webp?rev=be43eedb75     1440w
+                    "
+                    sizes="(max-width: 1080px) calc(92vw - 32px), 980px"
+                    width="1440"
+                    height="1046"
+                  />
+                  <img
+                    src="/marketing/patio-hero.png?rev=be43eedb75"
+                    srcset="
+                      /marketing/patio-hero-480.png?rev=be43eedb75  480w,
+                      /marketing/patio-hero-768.png?rev=be43eedb75  768w,
+                      /marketing/patio-hero.png?rev=be43eedb75     1440w
+                    "
+                    sizes="(max-width: 1080px) calc(92vw - 32px), 980px"
+                    width="1440"
+                    height="1046"
+                    loading="lazy"
+                    fetchpriority="low"
+                    alt="Pátio real com os atendimentos em avaliação, orçamento, aprovados, em execução e prontos; no celular, lista de serviços e próximas ações"
+                  />
+                </picture>
+                <figcaption>Quadro ou lista de atendimento · dados fictícios</figcaption>
+              </figure>
+            </article>
+            <article>
+              <h3>Caixa</h3>
+              <h4>Consulte as ordens a receber.</h4>
+              <p>
+                Confira o valor aprovado, o que já foi pago e o saldo de cada OS. Registre o recebimento
+                e exporte a seleção em CSV.
+              </p>
+
+              <figure class="shot receivables-proof">
+                <picture>
+                  <source
+                    type="image/webp"
+                    media="(max-width: 735px)"
+                    srcset="/marketing/recebiveis-mobile.webp?rev=5bbbc804c4"
+                    width="390"
+                    height="1169"
+                  />
+                  <source
+                    media="(max-width: 735px)"
+                    srcset="/marketing/recebiveis-mobile.png?rev=5bbbc804c4"
+                    width="390"
+                    height="1169"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="
+                      /marketing/recebiveis-480.webp?rev=adbcda51ea 480w,
+                      /marketing/recebiveis-768.webp?rev=adbcda51ea 768w,
+                      /marketing/recebiveis.webp?rev=adbcda51ea     866w
+                    "
+                    sizes="(max-width: 900px) calc(92vw - 32px), (max-width: 1080px) calc(56vw - 36px), 580px"
+                    width="866"
+                    height="1298"
+                  />
+                  <img
+                    src="/marketing/recebiveis.png?rev=adbcda51ea"
+                    srcset="
+                      /marketing/recebiveis-480.png?rev=adbcda51ea 480w,
+                      /marketing/recebiveis-768.png?rev=adbcda51ea 768w,
+                      /marketing/recebiveis.png?rev=adbcda51ea     866w
+                    "
+                    sizes="(max-width: 900px) calc(92vw - 32px), (max-width: 1080px) calc(56vw - 36px), 580px"
+                    width="866"
+                    height="1298"
+                    loading="lazy"
+                    fetchpriority="low"
+                    alt="Contas a receber com saldos por ordem de serviço, valores aprovados e recebidos e filtros; recorte no celular"
+                  />
+                </picture>
+                <figcaption>Contas a receber · dados fictícios</figcaption>
+              </figure>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="feature-depth" id="detalhes" aria-labelledby="features-title">
+        <div class="wrap">
+          <header class="section-intro" data-reveal>
+            <p class="section-label">Na prática</p>
+            <h2 id="features-title">Trabalhe com as informações da ficha.</h2>
+          </header>
+
+          <article class="feature-story story-approval" id="orcamentos" data-reveal>
+            <div class="story-copy">
+              <p class="section-label">Orçamentos e adicionais</p>
+              <h3>Peça a autorização antes de começar.</h3>
+              <p>
+                Gere o link e envie manualmente, pelo WhatsApp ou outro canal. O cliente precisa ter
+                acesso ao ambiente da oficina para responder pelo navegador.
+              </p>
+              <ul class="feature-list">
+                <li>Peças e mão de obra separadas</li>
+                <li>Resposta registrada na versão enviada</li>
+                <li>Motivo de recusa opcional, disponível à gestão</li>
+                <li>Nova autorização para serviços adicionais</li>
+              </ul>
+              <p class="story-note">
+                <strong>Você pode revogar o link.</strong> No piloto local, ele abre apenas neste
+                computador.
+              </p>
+            </div>
+            <div class="story-visual approval-visual">
+              <figure class="approval-phone">
+                <div class="story-screen approval-screen">
+                  <img
+                    src="/marketing/orcamento-cliente-mobile.png?rev=f78b021923"
+                    width="390"
+                    height="705"
+                    alt="Proposta de demonstração do Fiat Argo, com total de R$ 349,00 e opções de aprovação e recusa no celular"
+                    loading="lazy"
+                    fetchpriority="low"
+                    decoding="async"
+                  />
+                </div>
+                <figcaption>Portal do cliente · dados fictícios</figcaption>
+              </figure>
+              <ol class="approval-sequence" aria-label="Etapas da autorização de um orçamento">
+                <li>
+                  <span class="sequence-number">01</span>
+                  <div>
+                    <b>Envie o link</b>
+                    <p>Compartilhe a proposta manualmente.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="sequence-number">02</span>
+                  <div>
+                    <b>Cliente responde</b>
+                    <p>Aprova ou recusa o orçamento.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="sequence-number">03</span>
+                  <div>
+                    <b>Verifique a resposta</b>
+                    <p>Consulte a ficha no sistema.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </article>
+
+          <article class="feature-story story-history" id="historico-clientes" data-reveal>
+            <div class="story-copy">
+              <p class="section-label">Clientes e veículos</p>
+              <h3>O carro voltou? Veja o que já foi feito.</h3>
+              <p>Busque pela placa ou pelo nome do cliente para abrir o histórico.</p>
+              <ul class="feature-list">
+                <li>Serviços e vistorias anteriores</li>
+                <li>Leituras de quilometragem por atendimento</li>
+                <li>Retornos por data ou quilometragem registrada</li>
+                <li>Valores autorizados, recebidos e a receber por cliente</li>
+              </ul>
+            </div>
+            <figure class="story-visual history-visual">
+              <div class="story-screen history-screen">
+                <img
+                  src="/marketing/clientes-historico.png?rev=619335ae2a"
+                  srcset="
+                    /marketing/clientes-historico-480.png?rev=619335ae2a  480w,
+                    /marketing/clientes-historico-768.png?rev=619335ae2a  768w,
+                    /marketing/clientes-historico.png?rev=619335ae2a     1080w
+                  "
+                  sizes="(max-width: 735px) calc(100vw - 76px), (max-width: 900px) calc(92vw - 58px), 560px"
+                  width="1080"
+                  height="815"
+                  alt="Tela de histórico de um Chevrolet Onix no sistema, mostrando atendimentos anteriores e quilometragem registrada"
+                  loading="lazy"
+                  fetchpriority="low"
+                  decoding="async"
+                />
+              </div>
+              <figcaption>Histórico de clientes e veículos · dados fictícios</figcaption>
+            </figure>
+          </article>
+
+          <article class="feature-story story-parts" id="estoque" data-reveal>
+            <div class="story-copy">
+              <p class="section-label">Peças, serviços e estoque</p>
+              <h3>Confira as peças antes de iniciar o serviço.</h3>
+              <p>
+                Consulte preços e referências no catálogo próprio. Acompanhe as encomendas sem
+                confundir peças a caminho com saldo físico.
+              </p>
+              <ul class="feature-list">
+                <li>Saldo físico, localização, baixas e devoluções</li>
+                <li>Cadastro de fornecedores, compras e recebimentos parciais</li>
+                <li>Movimentações por período e ABC por quantidade baixada</li>
+                <li>Peças trazidas pelo cliente sem baixa no estoque</li>
+              </ul>
+              <p class="story-note">
+                <strong>Confirme a compatibilidade</strong> da peça com o veículo antes de comprar ou
+                instalar.
+              </p>
+            </div>
+            <figure class="story-visual parts-visual">
+              <div class="parts-stage">
+                <div class="parts-heading">
+                  <span>Catálogo da oficina</span><small>Exemplos de peças</small>
+                </div>
+                <div class="parts-shelf">
+                  <div class="part-example">
+                    <img
+                      src="/marketing/air-filter.png"
+                      width="256"
+                      height="256"
+                      alt=""
+                      loading="lazy"
+                      fetchpriority="low"
+                    /><span>Filtro de ar</span>
+                  </div>
+                  <div class="part-example">
+                    <img
+                      src="/marketing/oil-filter.png"
+                      width="256"
+                      height="256"
+                      alt=""
+                      loading="lazy"
+                      fetchpriority="low"
+                    /><span>Filtro de óleo</span>
+                  </div>
+                  <div class="part-example">
+                    <img
+                      src="/marketing/brake-pads.png"
+                      width="256"
+                      height="256"
+                      alt=""
+                      loading="lazy"
+                      fetchpriority="low"
+                    /><span>Pastilhas de freio</span>
+                  </div>
+                </div>
+                <div class="parts-footer">
+                  <span>Peça cadastrada</span><span>→</span><span>Item da proposta</span><span>→</span
+                  ><span>Ordem de serviço</span>
+                </div>
+              </div>
+              <figcaption>Ilustração de peças que podem constar no cadastro.</figcaption>
+            </figure>
+          </article>
+        </div>
+      </section>
+      <section class="cash-feature" id="financeiro" aria-labelledby="cash-feature-title">
+        <div class="wrap cash-feature-layout">
+          <div class="cash-feature-heading" data-reveal>
+            <div class="story-copy">
+              <p class="section-label">Financeiro da oficina</p>
+              <h2 id="cash-feature-title">Quanto entrou? Quanto falta receber?</h2>
+            </div>
+            <div class="cash-facts">
+              <p>Planeje parcelas sem gerar recebimentos automáticos. Consulte o caixa por período.</p>
+              <ul class="feature-list">
+                <li>Recebimentos por forma de pagamento, estornos e despesas por categoria</li>
+                <li>Parcelas programadas e saldo em aberto por ordem de serviço</li>
+                <li>Contas a pagar por vencimento e baixas parciais</li>
+                <li>Comprovantes de recebimento e exportação em CSV</li>
+              </ul>
+              <span data-cta="secondary"><a class="enter" href="/app/">Entrar no sistema</a></span>
+              <small>Movimentação de caixa não é lucro.</small>
+            </div>
+          </div>
+          <figure class="cash-feature-visual" data-reveal>
+            <div class="story-screen cash-feature-screen">
+              <picture>
+                <source
+                  type="image/webp"
+                  media="(max-width: 735px)"
+                  srcset="/marketing/workflow-cash.webp?rev=cf64f69f38"
+                  width="760"
+                  height="550"
+                />
+                <source
+                  media="(max-width: 735px)"
+                  srcset="/marketing/workflow-cash.png?rev=cf64f69f38"
+                  width="760"
+                  height="550"
+                />
+                <source
+                  type="image/webp"
+                  srcset="
+                    /marketing/financeiro-480.webp?rev=5f5c84f12d  480w,
+                    /marketing/financeiro-768.webp?rev=5f5c84f12d  768w,
+                    /marketing/financeiro.webp?rev=5f5c84f12d     1440w
+                  "
+                  sizes="(max-width: 1180px) calc(92vw - 16px), 1064px"
+                  width="1440"
+                  height="591"
+                />
+                <img
+                  src="/marketing/financeiro.png?rev=5f5c84f12d"
+                  srcset="
+                    /marketing/financeiro-480.png?rev=5f5c84f12d  480w,
+                    /marketing/financeiro-768.png?rev=5f5c84f12d  768w,
+                    /marketing/financeiro.png?rev=5f5c84f12d     1440w
+                  "
+                  sizes="(max-width: 1180px) calc(92vw - 16px), 1064px"
+                  width="1440"
+                  height="591"
+                  alt="Tela real do financeiro com recebimentos, estornos, despesas, fluxo líquido e valores a receber"
+                  loading="lazy"
+                  fetchpriority="low"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <figcaption>Financeiro do piloto · dados fictícios</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="team-feature" id="agenda-e-historico" aria-labelledby="team-title">
+        <div class="wrap team-feature-layout">
+          <div class="team-feature-intro" data-reveal>
+            <p class="section-label">Agenda e equipe</p>
+            <h2 id="team-title">Agende a próxima visita do carro.</h2>
+            <p>
+              Na OS entregue, crie um lembrete de manutenção. Consulte os retornos pendentes na Agenda e
+              confirme a chegada com o cliente.
+            </p>
+          </div>
+
+          <figure class="story-visual returns-visual" data-reveal>
+            <div class="story-screen returns-screen">
+              <picture>
+                <source
+                  media="(max-width: 735px)"
+                  srcset="/marketing/retornos-mobile.png?rev=c90cf3baaf"
+                  width="390"
+                  height="1120"
+                />
+                <img
+                  src="/marketing/retornos.png?rev=3e871d4998"
+                  srcset="
+                    /marketing/retornos-480.png?rev=3e871d4998 480w,
+                    /marketing/retornos-768.png?rev=3e871d4998 768w,
+                    /marketing/retornos.png?rev=3e871d4998     990w
+                  "
+                  sizes="(max-width: 900px) calc(92vw - 32px), (max-width: 1080px) calc(56vw - 36px), 620px"
+                  width="990"
+                  height="620"
+                  loading="lazy"
+                  fetchpriority="low"
+                  decoding="async"
+                  alt="Agenda de retornos, com um lembrete pendente para Hyundai HB20 e um Ford Ka com visita já marcada"
+                />
+              </picture>
+            </div>
+            <figcaption>Retornos de manutenção · dados fictícios</figcaption>
+          </figure>
+          <dl class="team-routines" data-reveal>
+            <div>
+              <dt>Recepção e retornos</dt>
+              <dd>Agende retornos, cadastre clientes e registre a entrada dos carros.</dd>
+            </div>
+            <div>
+              <dt>Execução no box</dt>
+              <dd>Consulte a vistoria e os serviços autorizados na ordem.</dd>
+            </div>
+            <div>
+              <dt>Gestão da oficina</dt>
+              <dd>
+                Consulte estoque, caixa e indicadores da oficina. Defina perfis administrativo e técnico.
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+      <section class="wrap faq" id="duvidas" aria-labelledby="questions">
+        <h2 id="questions">Dúvidas frequentes</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Quanto custa o Trate Auto? Tem plano gratuito?</summary>
+            <p>
+              Os planos e preços ainda não foram definidos. Nesta fase, o acesso é restrito à
+              demonstração local e a contas autorizadas para avaliação.
+            </p>
+          </details>
+          <details>
+            <summary>Preciso instalar algum programa para usar na oficina?</summary>
+            <p>
+              Não. Use o navegador do computador, tablet ou celular, com acesso ao ambiente da oficina e
+              uma conta autorizada.
+            </p>
+          </details>
+          <details>
+            <summary>Minha oficina ainda usa papel ou planilhas. Posso começar aos poucos?</summary>
+            <p>
+              Sim. Cadastre clientes, carros e peças conforme os atendimentos chegam. Ainda não há
+              importação automática de planilhas.
+            </p>
+          </details>
+          <details>
+            <summary>Meus mecânicos podem usar o sistema também?</summary>
+            <p>
+              Sim. Cadastre usuários com perfil técnico ou administrativo e atribua um responsável à
+              ordem. Cada perfil tem permissões próprias.
+            </p>
+          </details>
+          <details>
+            <summary>O cliente precisa instalar um aplicativo para aprovar o orçamento?</summary>
+            <p>
+              Não. Envie o link manualmente, por exemplo, pelo WhatsApp. O cliente responde pelo
+              navegador de um dispositivo com acesso ao ambiente da oficina. Nesta prévia local, só este
+              computador tem acesso. Se o cliente responder por outro canal, a oficina pode registrar
+              a decisão manualmente. Um adicional exige outra autorização.
+            </p>
+          </details>
+          <details>
+            <summary>Consigo consultar o que já foi feito no carro quando ele voltar?</summary>
+            <p>
+              Sim. Busque pela placa ou pelo cliente. Veja os serviços, vistorias e quilometragem
+              registrados. Se for uma reavaliação ou avaliação de garantia, vincule a nova entrada
+              à OS entregue do mesmo cliente e veículo.
+            </p>
+          </details>
+          <details>
+            <summary>Dá para registrar riscos e avarias antes de receber o veículo?</summary>
+            <p>
+              Sim. Marque riscos e avarias no mapa do carro, anexe fotos e registre as condições na
+              entrada e na saída. A gestão pode incluir itens próprios no checklist interno; as vistorias já salvas mantêm os itens originais. A oficina escolhe qual resumo padrão compartilhar.
+            </p>
+          </details>
+          <details>
+            <summary>Posso cobrar em parcelas ou registrar um estorno?</summary>
+            <p>
+              Sim. Programe as parcelas da OS, acompanhe os saldos e registre os pagamentos e estornos
+              manualmente. O sistema não cobra o cliente nem devolve valores automaticamente.
+            </p>
+          </details>
+          <details>
+            <summary>Posso registrar contas que ainda não paguei?</summary>
+            <p>Sim. Cadastre o valor e o vencimento do compromisso. O caixa registra a saída somente após uma baixa manual, que pode ser parcial. O sistema não efetua pagamentos bancários.</p>
+          </details>
+          <details>
+            <summary>E quando o cliente traz a própria peça?</summary>
+            <p>
+              Registre a peça trazida pelo cliente sem cobrar seu valor nem baixar o estoque da oficina.
+              Inclua a mão de obra separadamente no orçamento.
+            </p>
+          </details>
+          <details>
+            <summary>Posso registrar um pedido de compra e receber as peças aos poucos?</summary>
+            <p>
+              Sim. Registre o pedido interno e os recebimentos parciais. Só as peças efetivamente
+              recebidas entram no saldo físico. O registro não envia o pedido ao fornecedor nem gera
+              despesa automaticamente.
+            </p>
+          </details>
+          <details>
+            <summary>Quais indicadores posso acompanhar?</summary>
+            <p>
+              Consulte as entradas e entregas, a conversão dos orçamentos, os motivos de recusa registrados
+                e o tempo de atendimento e de execução quando houver registros completos. Os indicadores refletem os
+              dados lançados na oficina.
+            </p>
+          </details>
+          <details>
+            <summary>Consigo emitir nota fiscal e receber Pix pelo sistema?</summary>
+            <p>
+              Ainda não. É possível registrar pagamentos já recebidos, inclusive via Pix, mas não emitir
+              NF-e ou NFS-e nem processar Pix.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="closing wrap" aria-labelledby="closing-title">
+        <picture class="transport-picture">
+          <source type="image/webp" srcset="/brand/trate-auto-mascot-320.webp?rev=6dd65335fe" />
+          <img
+            src="/brand/trate-auto-mascot-320.png?rev=f2869e30bb"
+            width="104"
+            height="104"
+            alt=""
+            loading="lazy"
+            fetchpriority="low"
+          />
+        </picture>
+        <div>
+          <h2 id="closing-title">Veja a oficina pelo Trate Auto.</h2>
+          <p>Explore os exemplos sem cadastro. Se já tem acesso, entre na sua conta.</p>
+        </div>
+        <div class="closing-actions"><span data-cta><a class="enter" href="#recursos">Ver demonstração</a></span><span data-cta="secondary"><a class="enter" href="/app/">Entrar no sistema</a></span></div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <p>Trate Auto · Sistema de gestão para oficinas mecânicas</p>
+      <nav aria-label="Rodapé">
+        <a href="#recursos">Demonstração</a><a href="#como-funciona">Como funciona</a
+        ><a href="#duvidas">Dúvidas</a>
+      </nav>
+    </footer>
+  </body>
+</html>

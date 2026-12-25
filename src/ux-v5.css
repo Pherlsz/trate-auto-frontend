@@ -1,0 +1,89 @@
+/* V5 — calm, task-first workshop UI. No backdrop effects behind working content. */
+:root {
+  font-size:15px;
+  line-height:1.5;
+}
+h1{font-size:clamp(26px,2.15vw,34px);line-height:1.14;letter-spacing:-.04em;font-weight:650}
+h2{font-size:19px;line-height:1.3;letter-spacing:-.025em;font-weight:640}
+h3{font-size:16px;line-height:1.35;font-weight:620}
+small{font-size:12.5px;line-height:1.42}
+summary{min-height:34px;line-height:1.45;padding-block:8px}
+.stack{gap:18px}
+.field-tip{font-size:13px;color:var(--muted);line-height:1.5}
+.page-title .date{font-size:var(--ds-text-caption,.93rem);color:var(--muted);margin-bottom:5px;text-transform:none}
+.page-title .date::first-letter{text-transform:uppercase}
+.page-header button.primary{padding-inline:18px;border-radius:12px;}
+.page-header .icon{width:44px;min-height:44px;}
+.page-header .row{flex-shrink:0}
+/* Single, recognizable operational signal: lane counts and next-step instructions. */
+.search input{min-width:0!important;width:100%;}.stack>.search{flex:0 0 auto;max-width:none;}.search svg{pointer-events:none;}
+.yard{gap:14px;min-width:1376px;grid-template-columns:repeat(5,minmax(264px,1fr));}
+.lane{border-radius:16px;border:1px solid var(--line);padding:13px;background:var(--lane);gap:10px}
+.lane h3{font-size:15px;letter-spacing:-.012em;margin:0 2px;}
+.lane h3 span{min-width:27px;min-height:24px;display:grid;place-items:center;background:var(--card);border-radius:8px;color:var(--muted);font-weight:650}
+.ticket{padding:12px;gap:9px;border-radius:12px;border-color:var(--line);box-shadow:0 2px 5px #17262908;background:var(--card)}
+.yard-move-trigger:hover{background:var(--soft)}
+[data-drop-state='over']{background:var(--sidebar-active)}
+.delivery-zone{min-height:44px;border-radius:10px;}
+.board-nav{position:static;justify-content:flex-end;margin-bottom:8px;gap:5px;}.board-nav small{margin-right:auto;min-width:0;color:var(--muted);}.board-nav button{min-height:36px;width:36px;flex:none;}.board-mode:has(.board-nav) .yard-toolbar,.board-mode:has(.board-nav) .yard-toolbar .yard-filters{padding-right:0;}
+/* Ficha: context and next task are more important than decorative controls. */
+.vehicle-form-preview{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;}
+.vehicle-form-preview .illustration{width:180px;height:126px;max-width:42%;border-radius:0}
+.form-optional{border-top:1px solid var(--line);padding-top:15px;gap:12px;}
+.form-optional h3{margin:0 0 4px}
+.client-vehicle-art{width:56px;height:40px;border-radius:0;object-fit:contain;}
+.client-vehicle{min-width:0;}
+.step-index{font-size:13px;display:inline-flex;align-items:center;justify-content:center;vertical-align:2px;background:var(--sidebar-active);color:var(--primary);border-radius:9px;width:27px;height:27px;margin-right:9px;font-weight:700;}
+.intake-results{border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.intake-results .plain{padding:9px 10px;min-height:52px;gap:9px;}
+.intake-results .plain:first-of-type{border-top:0}
+.intake-results:empty{display:none}
+.intake-next-note{font-size:13px;color:var(--muted);text-align:center;}
+/* Catalogue: reserve room for the identity, price, and one clear action. */
+.catalog-item{border-radius:14px;gap:10px;}
+.catalog-item h3{font-size:16px;}
+.catalog-item .item-illustration{width:58px;height:58px;border-radius:0;}
+.catalog-art small{font-size:12px;line-height:1.35;}
+.catalog-context{display:flex;align-items:flex-start;gap:10px;font-size:14px;line-height:1.5;background:var(--pale);color:var(--ink);padding:14px;border-radius:12px;border:1px solid #B8CBC2;}
+.catalog-context svg{width:20px;height:20px;color:var(--primary);flex:none;margin-top:2px;}
+.catalog-item details{border-top:1px solid var(--line);padding-top:3px;}
+.catalog-edit-section{gap:12px;padding-top:16px}
+.catalog-edit-section h3{font-size:15px;}
+/* Form and dialog ergonomics. Native modal preserves focus trap and Escape. */
+.login section{border-radius:20px;box-shadow:0 8px 26px #1726290c;padding:32px;}
+.login h1{font-size:29px;}
+.public .card h1{font-size:28px;}
+@media(max-width:767px){
+  .page-header button.primary{padding-inline:9px;}
+  .page-header .row{gap:6px;}
+  h1{font-size:26px}
+  h2{font-size:18px}
+  small{font-size:12px;}
+  input,select,textarea,.search input{font-size:16px;}
+  button,.btn{min-height:44px;}
+  .yard{min-width:max-content;grid-template-columns:repeat(5,minmax(264px,84vw));gap:12px;}
+  .lane{padding:11px;}
+  .board-nav button{min-height:44px;width:44px;}
+  .vehicle-form-preview .illustration{width:120px;height:84px;}
+  .client-vehicle-art{width:44px;height:32px;}
+  .intake-results .plain{padding:10px 7px;gap:5px;}
+  .intake-results .plate{font-size:11px;}
+  .catalog-item .item-illustration{width:56px;height:56px;}
+  .catalog-context{padding:12px;}
+  .card{padding:16px;}
+  dialog{padding:20px;max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);}
+  dialog #dialog-title{font-size:20px;}
+  .public{padding:16px;}
+}
+@media(max-width:350px){
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important;}}
+@media print{}
+
+
+
+
+/* Drag grip is narrow, but preview is a readable card independent of grip geometry. */
+.yard-drag-overlay{width:100%;max-width:none;min-width:0;padding:12px 14px;border-radius:12px;box-shadow:0 8px 24px #18252726;background:var(--card);color:var(--ink);pointer-events:none;overflow-wrap:anywhere;line-height:1.4;}
+.yard-drag-overlay strong{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-weight:650;font-size:14px;}
+.yard-drag-overlay>div{font-size:13px;color:var(--primary);margin-top:5px;}

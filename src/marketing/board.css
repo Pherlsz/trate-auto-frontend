@@ -1,0 +1,31 @@
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities) source(none);
+@import 'tw-animate-css';
+@import '../boardui/theme.css';
+@import '../boardui/typography.css';
+@source "./*.tsx";
+@source "../components/base/{accordion,carousel,divider,tabs,buttons,dropdown,segmented-control,badges,progress}/**/*.tsx";
+@source "../components/base/dropdown/menu-styles.ts";
+:root {
+  --font-inter: var(--brand-body);
+  --color-text-primary: var(--brand-ink);
+  --color-text-secondary: var(--brand-muted);
+  --color-text-tertiary: var(--brand-muted);
+  --color-separator-border: var(--brand-border);
+  --color-foreground-icon-tertiary: var(--brand-muted);
+  --color-border-button-default: var(--brand-border);
+  --color-accent-400: var(--brand-base);
+  --color-accent-500: var(--brand-primary);
+  --color-accent-600: var(--brand-primary);
+  --color-accent-700: var(--brand-dark);
+  --color-border-focus-ring: var(--brand-focus);
+  --color-pill-tab-blue-selected-background: var(--brand-primary);
+  --color-pill-tab-blue-hover-background: var(--brand-soft);
+  --color-status-cyan-background: #e0f2eb;
+  --color-status-cyan-text: var(--brand-dark);
+  --color-status-yellow-background: #fff2d6;
+  --color-status-yellow-text: #784609;
+  --color-segmented-control-background: #eef3f1;
+  --color-segmented-control-selected-background: #fff;
+}

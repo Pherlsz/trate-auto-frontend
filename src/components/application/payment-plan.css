@@ -1,0 +1,28 @@
+.payment-schedule{display:grid;gap:14px;padding:18px;min-width:0}
+.payment-schedule *,.payment-plan-generator *,.payment-plan-edit-row *{box-sizing:border-box;min-width:0}
+.payment-schedule-header{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.payment-schedule-header h2{display:flex;align-items:center;gap:8px;font-size:18px;margin:0 0 4px;line-height:1.35}
+.payment-schedule-header h2 svg{color:var(--primary);flex:none}
+.payment-schedule small,.payment-plan-note,.payment-plan-overview small{font-size:13px;color:var(--muted);line-height:1.45}
+.payment-plan-note{margin:0;overflow-wrap:anywhere}
+.payment-schedule-summary,.payment-plan-overview{display:flex;gap:0;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--soft)}
+.payment-schedule-summary>div,.payment-plan-overview>div{display:grid;gap:4px;flex:1 1 120px;padding:12px;border-inline-end:1px solid var(--line)}
+.payment-schedule-summary strong,.payment-plan-overview strong{font-size:19px;line-height:1.35;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.payment-schedule-summary>div:last-child,.payment-plan-overview>div:last-child{border-inline-end:0}
+.payment-schedule-overdue{color:var(--danger-foreground)}
+.payment-plan-alert{background:var(--warning);color:var(--warning-foreground);padding:10px 12px;border-radius:8px;line-height:1.5;font-size:13px;margin:0;overflow-wrap:anywhere}
+.payment-schedule-list{display:grid}
+.payment-schedule-row{display:grid;grid-template-columns:minmax(95px,1fr) minmax(80px,1fr) minmax(80px,1fr) auto;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
+.payment-schedule-row>div{display:grid;gap:3px}
+.payment-schedule-row strong{font-size:14px;line-height:1.35;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.payment-schedule-row:last-child{border-bottom:0}
+.payment-plan-generator{display:grid;gap:10px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--soft)}
+.payment-plan-generator h3{font-size:14px;margin:0}
+.payment-plan-generator-fields,.payment-plan-edit-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:end}
+.payment-plan-generator>button{justify-self:start}
+.payment-plan-rows{display:grid;gap:10px}
+.payment-plan-edit-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;border:1px solid var(--line);border-radius:10px;padding:12px}
+.payment-plan-edit-row>strong{grid-column:1/-1;font-size:14px}
+.payment-plan-difference{font-size:13px;font-weight:650;color:var(--foreground);background:var(--soft);padding:10px 12px;border-radius:8px;overflow-wrap:anywhere}
+@media(max-width:650px){.payment-schedule{padding:14px}.payment-schedule-header>button{width:100%}.payment-schedule-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.payment-schedule-row>div:nth-child(2){grid-row:2;grid-column:1}.payment-schedule-row>div:nth-child(3){grid-row:2;grid-column:2}.payment-schedule-row>span{grid-row:1;grid-column:2;justify-self:end}}
+@media(max-width:420px){.payment-plan-generator-fields,.payment-plan-edit-row{grid-template-columns:minmax(0,1fr)}.payment-plan-edit-row>strong{grid-column:auto}.payment-plan-edit-row>button{justify-self:end}.payment-schedule-summary>div{flex-basis:45%}}

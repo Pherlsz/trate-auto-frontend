@@ -1,0 +1,3348 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "id": "tecfil-psl55",
+      "family": "oil-filter",
+      "brand": "Tecfil",
+      "manufacturerCode": "PSL55",
+      "name": "Filtro de óleo",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://catalogo.tecfil.com.br/produto/82?aplicacao=184697",
+        "checkedAt": "2026-12-24",
+        "title": "Tecfil — PSL55 (filtro lubrificante)"
+      },
+      "fitments": [
+        {
+          "make": "FIAT",
+          "model": "Mobi",
+          "years": {
+            "from": 2016
+          },
+          "productionPeriod": "2016 - >",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/produto/82?aplicacao=184697",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — PSL55 (filtro lubrificante)"
+          },
+          "engine": "1.0 4cil",
+          "variant": "Fire - Easy / Like / Way; Flex"
+        },
+        {
+          "make": "FIAT",
+          "model": "Idea",
+          "years": {
+            "from": 2005,
+            "to": 2012
+          },
+          "productionPeriod": "2005 - 2012",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/produto/82?aplicacao=184697",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — PSL55 (filtro lubrificante)"
+          },
+          "engine": "1.4 8V",
+          "variant": "Attractive/ELX FIRE; Flex"
+        },
+        {
+          "make": "FIAT",
+          "model": "Punto",
+          "years": {
+            "from": 2007,
+            "to": 2012
+          },
+          "productionPeriod": "07/2007 - 12/2012",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/produto/82?aplicacao=184697",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — PSL55 (filtro lubrificante)"
+          },
+          "engine": "1.4 8V",
+          "variant": "FIRE (ELX); Flex"
+        }
+      ]
+    },
+    {
+      "id": "tecfil-acp906",
+      "family": "cabin-filter",
+      "brand": "Tecfil",
+      "manufacturerCode": "ACP906",
+      "name": "Filtro de ar de cabine",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://catalogo.tecfil.com.br/produto/747?aplicacao=184697",
+        "checkedAt": "2026-12-24",
+        "title": "Tecfil — ACP906 (filtro de cabine)"
+      },
+      "fitments": [
+        {
+          "make": "FIAT",
+          "model": "Mobi",
+          "years": {
+            "from": 2016
+          },
+          "productionPeriod": "2016 - >",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/produto/747?aplicacao=184697",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — ACP906 (filtro de cabine)"
+          },
+          "engine": "1.0 4cil",
+          "variant": "Fire - Easy / Like / Way; Flex"
+        },
+        {
+          "make": "FIAT",
+          "model": "Strada",
+          "years": {
+            "from": 2023
+          },
+          "productionPeriod": "2023 - >",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/produto/747?aplicacao=184697",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — ACP906 (filtro de cabine)"
+          },
+          "engine": "1.0 Turbo 130cv",
+          "variant": "Ranch / Ultra; Flex"
+        },
+        {
+          "make": "FIAT",
+          "model": "Pulse",
+          "years": {
+            "from": 2021
+          },
+          "productionPeriod": "2021 - >",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/produto/747?aplicacao=184697",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — ACP906 (filtro de cabine)"
+          },
+          "engine": "1.0 Turbo 130cv",
+          "variant": "Turbo 200 - Audace / Impetus / Drive - automático; Flex"
+        }
+      ]
+    },
+    {
+      "id": "tecfil-arl6071",
+      "family": "air-filter",
+      "brand": "Tecfil",
+      "manufacturerCode": "ARL6071",
+      "name": "Filtro de ar plano",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://catalogo.tecfil.com.br/tecfilsite/produto/832?aplicacao=201668&pagina=394",
+        "checkedAt": "2026-12-24",
+        "title": "Tecfil — ARL6071 (filtro de ar plano)"
+      },
+      "fitments": [
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 2016
+          },
+          "productionPeriod": "2016 - >",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/tecfilsite/produto/832?aplicacao=201668&pagina=394",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — ARL6071 (filtro de ar plano)"
+          },
+          "engine": "1.0 3cil. 12V 82cv",
+          "variant": "G7 - Trendline / Comfortline - mecânico; Total Flex",
+          "verification": {
+            "engine": "1.0 12V EA211 Flex",
+            "variants": [
+              "G7 Trendline manual",
+              "G7 Comfortline manual"
+            ],
+            "productionFrom": "2016"
+          }
+        },
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Fox",
+          "years": {
+            "from": 2014,
+            "to": 2017
+          },
+          "productionPeriod": "2014 - 2017",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/tecfilsite/produto/832?aplicacao=201668&pagina=394",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — ARL6071 (filtro de ar plano)"
+          },
+          "engine": "1.0 3cil. 12V MPI 82cv",
+          "variant": "G6 - BlueMotion - mecânico; Total Flex"
+        },
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Polo",
+          "years": {
+            "from": 2017,
+            "to": 2022
+          },
+          "productionPeriod": "09/2017 - 08/2022",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/tecfilsite/produto/832?aplicacao=201668&pagina=394",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — ARL6071 (filtro de ar plano)"
+          },
+          "engine": "1.0 3 cil. 12V 84 cv",
+          "variant": "MPI / TRACK / TRACK 1ST EDITION / TRACK ROBUST / TRACK ROCK IN RIO - MANUAL; Flex"
+        }
+      ],
+      "crossReferences": [
+        {
+          "kind": "oe",
+          "brand": "Volkswagen",
+          "code": "04C129620D",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/tecfilsite/produto/832?aplicacao=201668&pagina=394",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — ARL6071 (filtro de ar plano)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tecfil-acp303",
+      "family": "cabin-filter",
+      "brand": "Tecfil",
+      "manufacturerCode": "ACP303",
+      "name": "Filtro de ar de cabine",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://catalogo.tecfil.com.br/linha/produto/306?aplicacao=183105&pagina=10",
+        "checkedAt": "2026-12-24",
+        "title": "Tecfil — ACP303 (filtro de cabine)"
+      },
+      "fitments": [
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 2014,
+            "to": 2015
+          },
+          "productionPeriod": "2014 - 2015",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/linha/produto/306?aplicacao=183105&pagina=10",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — ACP303 (filtro de cabine)"
+          },
+          "engine": "1.6 16V 120cv",
+          "variant": "G5 / G6 / G7 / MSI / Rallye / Imotion - mecânico; Total Flex"
+        },
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 2016
+          },
+          "productionPeriod": "2016 - >",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/?pagina=374",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — tabela Volkswagen, página 374"
+          },
+          "engine": "1.0 3cil. 12V 82cv",
+          "variant": "G7 - Trendline / Comfortline - mecânico; Total Flex"
+        },
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 2016,
+            "to": 2018
+          },
+          "productionPeriod": "2016 - 2018",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/?pagina=374",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — tabela Volkswagen, página 374"
+          },
+          "engine": "1.6 8V 104cv",
+          "variant": "MSI / Comfortline / Trendline / Highline - automático / mecânico; Total Flex"
+        }
+      ]
+    },
+    {
+      "id": "tecfil-gi50-7",
+      "family": "fuel-filter",
+      "brand": "Tecfil",
+      "manufacturerCode": "GI50/7",
+      "name": "Filtro de combustível",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://catalogo.tecfil.com.br/tecfilsite/produto/46?aplicacao=199219&pagina=400",
+        "checkedAt": "2026-12-24",
+        "title": "Tecfil — GI50/7 (filtro de combustível)"
+      },
+      "fitments": [
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 2016
+          },
+          "productionPeriod": "2016 - >",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/?pagina=374",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — tabela Volkswagen, página 374"
+          },
+          "engine": "1.0 3cil. 12V 82cv",
+          "variant": "G7 - Trendline / Comfortline - mecânico; Total Flex"
+        },
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 2016,
+            "to": 2018
+          },
+          "productionPeriod": "2016 - 2018",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/?pagina=374",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — tabela Volkswagen, página 374"
+          },
+          "engine": "1.6 8V 104cv",
+          "variant": "MSI / Comfortline / Trendline / Highline - automático / mecânico; Total Flex"
+        }
+      ]
+    },
+    {
+      "id": "tecfil-psl545",
+      "family": "oil-filter",
+      "brand": "Tecfil",
+      "manufacturerCode": "PSL545",
+      "name": "Filtro de óleo",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://catalogo.tecfil.com.br/tecfilsite/produto/857?aplicacao=198768&pagina=397",
+        "checkedAt": "2026-12-24",
+        "title": "Tecfil — PSL545 (filtro lubrificante)"
+      },
+      "fitments": [
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 2016,
+            "to": 2018
+          },
+          "productionPeriod": "2016 - 2018",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/tecfilsite/produto/857?aplicacao=198768&pagina=397",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — PSL545 (filtro lubrificante)"
+          },
+          "engine": "1.6 8V 104cv",
+          "variant": "MSI / Comfortline / Trendline / Highline - automático / mecânico; Total Flex"
+        },
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Polo",
+          "years": {
+            "from": 2022
+          },
+          "productionPeriod": "2022 - >",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/tecfilsite/produto/857?aplicacao=198768&pagina=397",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — PSL545 (filtro lubrificante)"
+          },
+          "engine": "1.0 L 12V DOHC L3 116CV",
+          "variant": "COMFORTLINE / HIGHLINE 1.0 TSI / SENSE TSI / TSI; Flex"
+        },
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 2016
+          },
+          "productionPeriod": "2016 - >",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/?pagina=374",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — tabela Volkswagen, página 374"
+          },
+          "engine": "1.0 3cil. 12V 82cv",
+          "variant": "G7 - Trendline / Comfortline - mecânico; Total Flex"
+        }
+      ]
+    },
+    {
+      "id": "mann-filter-c-29-108",
+      "family": "air-filter",
+      "brand": "MANN-FILTER",
+      "manufacturerCode": "C 29 108",
+      "name": "Filtro do ar",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/c29108_mann-filter.html",
+        "checkedAt": "2026-12-24",
+        "title": "MANN-FILTER — C 29 108 (filtro de ar)"
+      },
+      "fitments": [
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 1997,
+            "to": 1999
+          },
+          "productionPeriod": "01/97 → 04/99",
+          "evidence": {
+            "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/c29108_mann-filter.html",
+            "checkedAt": "2026-12-24",
+            "title": "MANN-FILTER — C 29 108 (filtro de ar)"
+          },
+          "engine": "1.0 16V AT EFI (AZP)",
+          "variant": "G2"
+        },
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 2000,
+            "to": 2003
+          },
+          "productionPeriod": "06/00 → 05/03",
+          "evidence": {
+            "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/c29108_mann-filter.html",
+            "checkedAt": "2026-12-24",
+            "title": "MANN-FILTER — C 29 108 (filtro de ar)"
+          },
+          "engine": "1.0 16V Turbo AT Gasolina",
+          "variant": "G3"
+        },
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 2003,
+            "to": 2008
+          },
+          "productionPeriod": "01/03 → 06/08",
+          "evidence": {
+            "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/c29108_mann-filter.html",
+            "checkedAt": "2026-12-24",
+            "title": "MANN-FILTER — C 29 108 (filtro de ar)"
+          },
+          "engine": "1.6 8V AP EFI Totalflex (BJF)"
+        }
+      ]
+    },
+    {
+      "id": "mann-filter-cu-3162-1",
+      "family": "cabin-filter",
+      "brand": "MANN-FILTER",
+      "manufacturerCode": "CU 3162/1",
+      "name": "Filtro do ar de cabine (partículas)",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/cu3162/1_mann-filter.html",
+        "checkedAt": "2026-12-24",
+        "title": "MANN-FILTER — CU 3162/1 (filtro de cabine)"
+      },
+      "fitments": [
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 2003,
+            "to": 2010
+          },
+          "productionPeriod": "05/03 → 12/10",
+          "evidence": {
+            "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/cu3162/1_mann-filter.html",
+            "checkedAt": "2026-12-24",
+            "title": "MANN-FILTER — CU 3162/1 (filtro de cabine)"
+          },
+          "engine": "1.0 (BNW)",
+          "variant": "Flex"
+        },
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 1997,
+            "to": 1999
+          },
+          "productionPeriod": "01/97 → 04/99",
+          "evidence": {
+            "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/cu3162/1_mann-filter.html",
+            "checkedAt": "2026-12-24",
+            "title": "MANN-FILTER — CU 3162/1 (filtro de cabine)"
+          },
+          "engine": "1.0 16V AT EFI (AZP)",
+          "variant": "G2"
+        },
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 2000,
+            "to": 2003
+          },
+          "productionPeriod": "06/00 → 05/03",
+          "evidence": {
+            "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/cu3162/1_mann-filter.html",
+            "checkedAt": "2026-12-24",
+            "title": "MANN-FILTER — CU 3162/1 (filtro de cabine)"
+          },
+          "engine": "1.0 16V Turbo AT Gasolina",
+          "variant": "G3"
+        }
+      ]
+    },
+    {
+      "id": "mann-filter-w-915-9",
+      "family": "oil-filter",
+      "brand": "MANN-FILTER",
+      "manufacturerCode": "W 915/9",
+      "name": "Filtro do óleo",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/w915/9_mann-filter.html",
+        "checkedAt": "2026-12-24",
+        "title": "MANN-FILTER — W 915/9 (filtro de óleo)"
+      },
+      "fitments": [
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 1992,
+            "to": 1996
+          },
+          "productionPeriod": "01/92 → 12/96",
+          "evidence": {
+            "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/w915/9_mann-filter.html",
+            "checkedAt": "2026-12-24",
+            "title": "MANN-FILTER — W 915/9 (filtro de óleo)"
+          },
+          "engine": "1.0 8V AE Gasolina (UZC / UZB)",
+          "variant": "G1 / Special / Plus / 1000"
+        }
+      ]
+    },
+    {
+      "id": "ngk-u5443",
+      "family": "ignition-coil",
+      "brand": "NGK",
+      "manufacturerCode": "U5443",
+      "name": "Bobina de ignição",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=6",
+        "checkedAt": "2026-12-24",
+        "title": "NGK — Catálogo 2025, p. 6, bobinas Fiat"
+      },
+      "fitments": [
+        {
+          "make": "FIAT",
+          "model": "Argo",
+          "years": {
+            "from": 2017
+          },
+          "productionPeriod": "Desde 2017",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=6",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 6, bobinas Fiat"
+          },
+          "engine": "1.0 6v / Firefly (72cv gas. / 77cv eta.)",
+          "variant": "Bicombustível/GNV"
+        },
+        {
+          "make": "FIAT",
+          "model": "Argo",
+          "years": {
+            "from": 2017
+          },
+          "productionPeriod": "Desde 2017",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=6",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 6, bobinas Fiat"
+          },
+          "engine": "1.3 8v / Firefly (101cv gas. / 109cv eta.)",
+          "variant": "Bicombustível/GNV"
+        },
+        {
+          "make": "FIAT",
+          "model": "Cronos",
+          "years": {
+            "from": 2018
+          },
+          "productionPeriod": "Desde 2018",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=6",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 6, bobinas Fiat"
+          },
+          "engine": "1.3 8v / Firefly (101cv gas. / 109cv eta.)",
+          "variant": "Bicombustível/GNV"
+        }
+      ]
+    },
+    {
+      "id": "ngk-u6061",
+      "family": "ignition-coil",
+      "brand": "NGK",
+      "manufacturerCode": "U6061",
+      "name": "Bobina de ignição",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=6",
+        "checkedAt": "2026-12-24",
+        "title": "NGK — Catálogo 2025, p. 6, bobinas Fiat"
+      },
+      "fitments": [
+        {
+          "make": "FIAT",
+          "model": "500",
+          "years": {
+            "from": 2011,
+            "to": 2017
+          },
+          "productionPeriod": "2011 a 2017",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=6",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 6, bobinas Fiat"
+          },
+          "engine": "1.4 8v / Fire EVO (85cv gas. / 88cv eta.)",
+          "variant": "Bicombustível/GNV"
+        }
+      ]
+    },
+    {
+      "id": "ngk-u2114",
+      "family": "ignition-coil",
+      "brand": "NGK",
+      "manufacturerCode": "U2114",
+      "name": "Bobina de ignição com suporte",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=6",
+        "checkedAt": "2026-12-24",
+        "title": "NGK — Catálogo 2025, p. 6, bobinas Fiat"
+      },
+      "fitments": [
+        {
+          "make": "FIAT",
+          "model": "Bravo",
+          "years": {
+            "from": 2011,
+            "to": 2013
+          },
+          "productionPeriod": "2011 a 02/2013",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=6",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 6, bobinas Fiat"
+          },
+          "engine": "1.8 16v / E.torQ (130cv gas. / 132cv eta.)",
+          "variant": "Bicombustível/GNV"
+        },
+        {
+          "make": "FIAT",
+          "model": "Doblò",
+          "years": {
+            "from": 2011,
+            "to": 2013
+          },
+          "productionPeriod": "2011 a 02/2013",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=6",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 6, bobinas Fiat"
+          },
+          "engine": "1.8 16v / E.torQ (130cv gas. / 132cv eta.)",
+          "variant": "Bicombustível/GNV"
+        }
+      ]
+    },
+    {
+      "id": "ngk-u2113",
+      "family": "ignition-coil",
+      "brand": "NGK",
+      "manufacturerCode": "U2113",
+      "name": "Bobina de ignição sem suporte",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=6",
+        "checkedAt": "2026-12-24",
+        "title": "NGK — Catálogo 2025, p. 6, bobinas Fiat"
+      },
+      "fitments": [
+        {
+          "make": "FIAT",
+          "model": "Bravo",
+          "years": {
+            "from": 2013,
+            "to": 2014
+          },
+          "productionPeriod": "03/2013 a 12/2014",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=6",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 6, bobinas Fiat"
+          },
+          "engine": "1.8 16v / E.torQ (130cv gas. / 132cv eta.)",
+          "variant": "Bicombustível/GNV"
+        },
+        {
+          "make": "FIAT",
+          "model": "Bravo",
+          "years": {
+            "from": 2015,
+            "to": 2016
+          },
+          "productionPeriod": "01/2015 a 2016",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=6",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 6, bobinas Fiat"
+          },
+          "engine": "1.8 16v / E.torQ (130cv gas. / 132cv eta.)",
+          "variant": "Bicombustível/GNV"
+        }
+      ]
+    },
+    {
+      "id": "ngk-ilmar8c9d",
+      "family": "spark-plugs",
+      "brand": "NGK",
+      "manufacturerCode": "ILMAR8C9D",
+      "name": "Vela de ignição",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=46",
+        "checkedAt": "2026-12-24",
+        "title": "NGK — Catálogo 2025, p. 46, velas e cabos Fiat"
+      },
+      "fitments": [
+        {
+          "make": "FIAT",
+          "model": "Argo",
+          "years": {
+            "from": 2017
+          },
+          "productionPeriod": "Desde 2017",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=46",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 46, velas e cabos Fiat"
+          },
+          "engine": "1.0 6v / Firefly (72cv gas. / 77cv eta.)",
+          "variant": "Bicombustível/GNV"
+        },
+        {
+          "make": "FIAT",
+          "model": "Argo",
+          "years": {
+            "from": 2017
+          },
+          "productionPeriod": "Desde 2017",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=46",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 46, velas e cabos Fiat"
+          },
+          "engine": "1.3 8v / Firefly (101cv gas. / 109cv eta.)",
+          "variant": "Bicombustível/GNV"
+        }
+      ]
+    },
+    {
+      "id": "ngk-izkr8c10d",
+      "family": "spark-plugs",
+      "brand": "NGK",
+      "manufacturerCode": "IZKR8C10D",
+      "name": "Vela de ignição",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=46",
+        "checkedAt": "2026-12-24",
+        "title": "NGK — Catálogo 2025, p. 46, velas e cabos Fiat"
+      },
+      "fitments": [
+        {
+          "make": "FIAT",
+          "model": "Argo",
+          "years": {
+            "from": 2017
+          },
+          "productionPeriod": "Desde 2017",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=46",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 46, velas e cabos Fiat"
+          },
+          "engine": "1.8 16v / E.torQ (135cv gas. / 139cv eta.)",
+          "variant": "Bicombustível/GNV"
+        }
+      ]
+    },
+    {
+      "id": "ngk-br8es-d",
+      "family": "spark-plugs",
+      "brand": "NGK",
+      "manufacturerCode": "BR8ES-D",
+      "name": "Vela de ignição",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=69",
+        "checkedAt": "2026-12-24",
+        "title": "NGK — Catálogo 2025, p. 69, velas e cabos GM"
+      },
+      "fitments": [
+        {
+          "make": "GM",
+          "model": "Onix",
+          "years": {
+            "from": 2012
+          },
+          "productionPeriod": "Desde 10/2012",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=69",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 69, velas e cabos GM"
+          },
+          "engine": "1.0 8v / SPE (78cv gas. / 80cv eta.)",
+          "variant": "Bicombustível/GNV"
+        }
+      ]
+    },
+    {
+      "id": "ngk-ilznar8c9d",
+      "family": "spark-plugs",
+      "brand": "NGK",
+      "manufacturerCode": "ILZNAR8C9D",
+      "name": "Vela de ignição",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=69",
+        "checkedAt": "2026-12-24",
+        "title": "NGK — Catálogo 2025, p. 69, velas e cabos GM"
+      },
+      "fitments": [
+        {
+          "make": "GM",
+          "model": "Onix",
+          "years": {
+            "from": 2019
+          },
+          "productionPeriod": "Desde 2019",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=69",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 69, velas e cabos GM"
+          },
+          "engine": "1.0 12v / (82cv - LIJ)",
+          "variant": "Bicombustível/GNV"
+        },
+        {
+          "make": "GM",
+          "model": "Onix Plus",
+          "years": {
+            "from": 2019
+          },
+          "productionPeriod": "Desde 2019",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=69",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 69, velas e cabos GM"
+          },
+          "engine": "1.0 12v / (82cv - LIJ)",
+          "variant": "Bicombustível/GNV"
+        }
+      ]
+    },
+    {
+      "id": "ngk-ilnar8c7dg",
+      "family": "spark-plugs",
+      "brand": "NGK",
+      "manufacturerCode": "ILNAR8C7DG",
+      "name": "Vela de ignição",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=69",
+        "checkedAt": "2026-12-24",
+        "title": "NGK — Catálogo 2025, p. 69, velas e cabos GM"
+      },
+      "fitments": [
+        {
+          "make": "GM",
+          "model": "Onix",
+          "years": {
+            "from": 2019
+          },
+          "productionPeriod": "Desde 2019",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=69",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 69, velas e cabos GM"
+          },
+          "engine": "1.0 12v Turbo / (116cv - L4G)",
+          "variant": "Bicombustível/GNV"
+        },
+        {
+          "make": "GM",
+          "model": "Onix Plus",
+          "years": {
+            "from": 2019
+          },
+          "productionPeriod": "Desde 2019",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=69",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 69, velas e cabos GM"
+          },
+          "engine": "1.0 12v Turbo / (116cv - L4G)",
+          "variant": "Bicombustível/GNV"
+        }
+      ]
+    },
+    {
+      "id": "ngk-sc-g101",
+      "family": "ignition-cables",
+      "brand": "NGK",
+      "manufacturerCode": "SC-G101",
+      "name": "Cabos de ignição",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=69",
+        "checkedAt": "2026-12-24",
+        "title": "NGK — Catálogo 2025, p. 69, velas e cabos GM"
+      },
+      "fitments": [
+        {
+          "make": "GM",
+          "model": "Onix",
+          "years": {
+            "from": 2012
+          },
+          "productionPeriod": "Desde 10/2012",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=69",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 69, velas e cabos GM"
+          },
+          "engine": "1.0 8v / SPE (78cv gas. / 80cv eta.)",
+          "variant": "Bicombustível/GNV"
+        },
+        {
+          "make": "GM",
+          "model": "Onix",
+          "years": {
+            "from": 2013
+          },
+          "productionPeriod": "Desde 02/2013",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGK_MOBILE2025.pdf#page=69",
+            "checkedAt": "2026-12-24",
+            "title": "NGK — Catálogo 2025, p. 69, velas e cabos GM"
+          },
+          "engine": "1.4 8v / SPE (98cv gas. / 106cv eta. - LKJ)",
+          "variant": "Bicombustível/GNV"
+        }
+      ]
+    },
+    {
+      "id": "ntk-apt4-v002",
+      "family": "map-sensor",
+      "brand": "NTK",
+      "manufacturerCode": "APT4-V002",
+      "name": "Sensor MAP",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNTK21032024_SITE.pdf#page=83",
+        "checkedAt": "2026-12-24",
+        "title": "NTK — Catálogo 2024, p. 83, sensores MAP"
+      },
+      "fitments": [
+        {
+          "make": "FIAT",
+          "model": "Argo",
+          "years": {
+            "from": 2017
+          },
+          "productionPeriod": "Desde 2017",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNTK21032024_SITE.pdf#page=83",
+            "checkedAt": "2026-12-24",
+            "title": "NTK — Catálogo 2024, p. 83, sensores MAP"
+          },
+          "engine": "1.0 6v Firefly",
+          "variant": "Bicombustível/GNV"
+        },
+        {
+          "make": "FIAT",
+          "model": "Argo",
+          "years": {
+            "from": 2017
+          },
+          "productionPeriod": "Desde 2017",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNTK21032024_SITE.pdf#page=83",
+            "checkedAt": "2026-12-24",
+            "title": "NTK — Catálogo 2024, p. 83, sensores MAP"
+          },
+          "engine": "1.3 8v Firefly",
+          "variant": "Bicombustível/GNV"
+        },
+        {
+          "make": "FIAT",
+          "model": "Argo",
+          "years": {
+            "from": 2017
+          },
+          "productionPeriod": "Desde 2017",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNTK21032024_SITE.pdf#page=83",
+            "checkedAt": "2026-12-24",
+            "title": "NTK — Catálogo 2024, p. 83, sensores MAP"
+          },
+          "engine": "1.8 16v E.torQ EVO",
+          "variant": "Bicombustível/GNV"
+        }
+      ]
+    },
+    {
+      "id": "ntk-apt4-a007",
+      "family": "map-sensor",
+      "brand": "NTK",
+      "manufacturerCode": "APT4-A007",
+      "name": "Sensor MAP",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNTK21032024_SITE.pdf#page=86",
+        "checkedAt": "2026-12-24",
+        "title": "NTK — Catálogo 2024, p. 86, sensores MAP Ford e GM"
+      },
+      "fitments": [
+        {
+          "make": "FORD",
+          "model": "Fiesta",
+          "years": {
+            "from": 1999,
+            "to": 2006
+          },
+          "productionPeriod": "1999 a 2006",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNTK21032024_SITE.pdf#page=86",
+            "checkedAt": "2026-12-24",
+            "title": "NTK — Catálogo 2024, p. 86, sensores MAP Ford e GM"
+          },
+          "engine": "1.0 8v Zetec Rocam",
+          "variant": "Gasolina/GNV"
+        },
+        {
+          "make": "FORD",
+          "model": "Fiesta",
+          "years": {
+            "from": 2006,
+            "to": 2013
+          },
+          "productionPeriod": "2006 a 07/2013",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNTK21032024_SITE.pdf#page=86",
+            "checkedAt": "2026-12-24",
+            "title": "NTK — Catálogo 2024, p. 86, sensores MAP Ford e GM"
+          },
+          "engine": "1.0 8v Zetec Rocam",
+          "variant": "Bicombustível/GNV"
+        },
+        {
+          "make": "FORD",
+          "model": "Fiesta",
+          "years": {
+            "from": 1999,
+            "to": 2004
+          },
+          "productionPeriod": "1999 a 2004",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNTK21032024_SITE.pdf#page=86",
+            "checkedAt": "2026-12-24",
+            "title": "NTK — Catálogo 2024, p. 86, sensores MAP Ford e GM"
+          },
+          "engine": "1.6 8v Zetec Rocam",
+          "variant": "Gasolina/GNV"
+        },
+        {
+          "make": "FORD",
+          "model": "Fiesta",
+          "years": {
+            "from": 2004,
+            "to": 2013
+          },
+          "productionPeriod": "2004 a 07/2013",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNTK21032024_SITE.pdf#page=86",
+            "checkedAt": "2026-12-24",
+            "title": "NTK — Catálogo 2024, p. 86, sensores MAP Ford e GM"
+          },
+          "engine": "1.6 8v Zetec Rocam",
+          "variant": "Bicombustível/GNV"
+        }
+      ]
+    },
+    {
+      "id": "ntk-apt4-v003",
+      "family": "map-sensor",
+      "brand": "NTK",
+      "manufacturerCode": "APT4-V003",
+      "name": "Sensor MAP",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNTK21032024_SITE.pdf#page=83",
+        "checkedAt": "2026-12-24",
+        "title": "NTK — Catálogo 2024, p. 83, sensores MAP"
+      },
+      "fitments": [
+        {
+          "make": "AUDI",
+          "model": "A3",
+          "years": {
+            "from": 2002,
+            "to": 2005
+          },
+          "productionPeriod": "07/2002 a 06/2005",
+          "evidence": {
+            "sourceUrl": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNTK21032024_SITE.pdf#page=83",
+            "checkedAt": "2026-12-24",
+            "title": "NTK — Catálogo 2024, p. 83, sensores MAP"
+          },
+          "engine": "1.6 8v (BAH)",
+          "variant": "Gasolina/GNV"
+        }
+      ]
+    },
+    {
+      "id": "nakata-hg-31253",
+      "family": "shock-absorber",
+      "brand": "Nakata",
+      "manufacturerCode": "HG 31253",
+      "name": "Amortecedor pressurizado HG",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.nakata.com.br/storage/aff007625-tudo-q-temos-mais-emplacados-1-semestretabela_3c.pdf#page=2",
+        "checkedAt": "2026-12-24",
+        "title": "Nakata — principais aplicações, p. 2"
+      },
+      "fitments": [
+        {
+          "make": "FIAT",
+          "model": "Argo",
+          "years": {
+            "from": 2017,
+            "to": 2025
+          },
+          "productionPeriod": "05/2017 - 12/2025",
+          "evidence": {
+            "sourceUrl": "https://www.nakata.com.br/storage/aff007625-tudo-q-temos-mais-emplacados-1-semestretabela_3c.pdf#page=2",
+            "checkedAt": "2026-12-24",
+            "title": "Nakata — principais aplicações, p. 2"
+          },
+          "variant": "Traseiro - Dir / Esq"
+        }
+      ]
+    },
+    {
+      "id": "nakata-n-93100",
+      "family": "axial-tie-rod",
+      "brand": "Nakata",
+      "manufacturerCode": "N 93100",
+      "name": "Terminal axial",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.nakata.com.br/storage/aff007625-tudo-q-temos-mais-emplacados-1-semestretabela_3c.pdf#page=2",
+        "checkedAt": "2026-12-24",
+        "title": "Nakata — principais aplicações, p. 2"
+      },
+      "fitments": [
+        {
+          "make": "GENERAL MOTORS",
+          "model": "Onix",
+          "years": {
+            "from": 2020,
+            "to": 2025
+          },
+          "productionPeriod": "01/2020 - 12/2025",
+          "evidence": {
+            "sourceUrl": "https://www.nakata.com.br/storage/aff007625-tudo-q-temos-mais-emplacados-1-semestretabela_3c.pdf#page=2",
+            "checkedAt": "2026-12-24",
+            "title": "Nakata — principais aplicações, p. 2"
+          },
+          "variant": "Geração 3 - Dir / Esq"
+        },
+        {
+          "make": "GENERAL MOTORS",
+          "model": "Onix Plus",
+          "years": {
+            "from": 2020,
+            "to": 2025
+          },
+          "productionPeriod": "01/2020 - 12/2025",
+          "evidence": {
+            "sourceUrl": "https://www.nakata.com.br/storage/aff007625-tudo-q-temos-mais-emplacados-1-semestretabela_3c.pdf#page=2",
+            "checkedAt": "2026-12-24",
+            "title": "Nakata — principais aplicações, p. 2"
+          },
+          "variant": "Geração 3 - Dir / Esq"
+        }
+      ]
+    },
+    {
+      "id": "nakata-n-99242",
+      "family": "stabilizer-link",
+      "brand": "Nakata",
+      "manufacturerCode": "N 99242",
+      "name": "Bieleta direita",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.nakata.com.br/storage/aff007625-tudo-q-temos-mais-emplacados-1-semestretabela_3c.pdf#page=2",
+        "checkedAt": "2026-12-24",
+        "title": "Nakata — principais aplicações, p. 2"
+      },
+      "fitments": [
+        {
+          "make": "HONDA",
+          "model": "HR-V",
+          "years": {
+            "from": 2015,
+            "to": 2025
+          },
+          "productionPeriod": "06/2015 - 12/2025",
+          "evidence": {
+            "sourceUrl": "https://www.nakata.com.br/storage/aff007625-tudo-q-temos-mais-emplacados-1-semestretabela_3c.pdf#page=2",
+            "checkedAt": "2026-12-24",
+            "title": "Nakata — principais aplicações, p. 2"
+          },
+          "variant": "Dianteiro - Dir"
+        }
+      ]
+    },
+    {
+      "id": "nakata-n-99243",
+      "family": "stabilizer-link",
+      "brand": "Nakata",
+      "manufacturerCode": "N 99243",
+      "name": "Bieleta esquerda",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.nakata.com.br/storage/aff007625-tudo-q-temos-mais-emplacados-1-semestretabela_3c.pdf#page=2",
+        "checkedAt": "2026-12-24",
+        "title": "Nakata — principais aplicações, p. 2"
+      },
+      "fitments": [
+        {
+          "make": "HONDA",
+          "model": "HR-V",
+          "years": {
+            "from": 2015,
+            "to": 2025
+          },
+          "productionPeriod": "06/2015 - 12/2025",
+          "evidence": {
+            "sourceUrl": "https://www.nakata.com.br/storage/aff007625-tudo-q-temos-mais-emplacados-1-semestretabela_3c.pdf#page=2",
+            "checkedAt": "2026-12-24",
+            "title": "Nakata — principais aplicações, p. 2"
+          },
+          "variant": "Dianteiro - Esq"
+        }
+      ]
+    },
+    {
+      "id": "nakata-n-99660",
+      "family": "ball-joint",
+      "brand": "Nakata",
+      "manufacturerCode": "N 99660",
+      "name": "Pivô de suspensão",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.nakata.com.br/storage/aff007625-tudo-q-temos-mais-emplacados-1-semestretabela_3c.pdf#page=2",
+        "checkedAt": "2026-12-24",
+        "title": "Nakata — principais aplicações, p. 2"
+      },
+      "fitments": [
+        {
+          "make": "TOYOTA",
+          "model": "Corolla Cross",
+          "years": {
+            "from": 2021,
+            "to": 2025
+          },
+          "productionPeriod": "03/2021 - 12/2025",
+          "evidence": {
+            "sourceUrl": "https://www.nakata.com.br/storage/aff007625-tudo-q-temos-mais-emplacados-1-semestretabela_3c.pdf#page=2",
+            "checkedAt": "2026-12-24",
+            "title": "Nakata — principais aplicações, p. 2"
+          },
+          "variant": "Dianteiro Inferior - Dir / Esq"
+        }
+      ]
+    },
+    {
+      "id": "nakata-n-99662",
+      "family": "tie-rod-end",
+      "brand": "Nakata",
+      "manufacturerCode": "N 99662",
+      "name": "Terminal de direção direito",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.nakata.com.br/storage/aff007625-tudo-q-temos-mais-emplacados-1-semestretabela_3c.pdf#page=2",
+        "checkedAt": "2026-12-24",
+        "title": "Nakata — principais aplicações, p. 2"
+      },
+      "fitments": [
+        {
+          "make": "TOYOTA",
+          "model": "Corolla Cross",
+          "years": {
+            "from": 2021,
+            "to": 2024
+          },
+          "productionPeriod": "01/2021 - 12/2024",
+          "evidence": {
+            "sourceUrl": "https://www.nakata.com.br/storage/aff007625-tudo-q-temos-mais-emplacados-1-semestretabela_3c.pdf#page=2",
+            "checkedAt": "2026-12-24",
+            "title": "Nakata — principais aplicações, p. 2"
+          },
+          "variant": "Dir"
+        }
+      ]
+    },
+    {
+      "id": "nakata-nbj7014ep",
+      "family": "control-arm",
+      "brand": "Nakata",
+      "manufacturerCode": "NBJ7014EP",
+      "name": "Bandeja de suspensão esquerda",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.nakata.com.br/storage/aff000426lancamentos-ano-2025tabela_f7.pdf#page=8",
+        "checkedAt": "2026-12-24",
+        "title": "Nakata — lançamentos janeiro a dezembro de 2025, p. 8"
+      },
+      "fitments": [
+        {
+          "make": "HONDA",
+          "model": "Civic",
+          "years": {
+            "from": 2016,
+            "to": 2021
+          },
+          "productionPeriod": "01/2016 - 12/2021",
+          "evidence": {
+            "sourceUrl": "https://www.nakata.com.br/storage/aff000426lancamentos-ano-2025tabela_f7.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "Nakata — lançamentos janeiro a dezembro de 2025, p. 8"
+          },
+          "variant": "Geração 10 - Com buchas / Pivô - Dianteiro - Esquerdo"
+        }
+      ]
+    },
+    {
+      "id": "nakata-nbj7014dp",
+      "family": "control-arm",
+      "brand": "Nakata",
+      "manufacturerCode": "NBJ7014DP",
+      "name": "Bandeja de suspensão direita",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.nakata.com.br/storage/aff000426lancamentos-ano-2025tabela_f7.pdf#page=8",
+        "checkedAt": "2026-12-24",
+        "title": "Nakata — lançamentos janeiro a dezembro de 2025, p. 8"
+      },
+      "fitments": [
+        {
+          "make": "HONDA",
+          "model": "Civic",
+          "years": {
+            "from": 2016,
+            "to": 2021
+          },
+          "productionPeriod": "01/2016 - 12/2021",
+          "evidence": {
+            "sourceUrl": "https://www.nakata.com.br/storage/aff000426lancamentos-ano-2025tabela_f7.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "Nakata — lançamentos janeiro a dezembro de 2025, p. 8"
+          },
+          "variant": "Geração 10 - Com buchas / Pivô - Dianteiro - Direito"
+        }
+      ]
+    },
+    {
+      "id": "controil-c-2264",
+      "family": "brake-master-cylinder",
+      "brand": "Controil",
+      "manufacturerCode": "C-2264",
+      "name": "Cilindro mestre de freio Ø23,81 mm",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.controil.com.br/uploads/kk954vd0qcjve0td9jwv.pdf#page=1",
+        "checkedAt": "2026-12-24",
+        "title": "Controil — lançamentos outubro/2025, p. 1"
+      },
+      "fitments": [
+        {
+          "make": "Mitsubishi",
+          "model": "L200",
+          "years": {
+            "from": 2004,
+            "to": 2016
+          },
+          "productionPeriod": "2004-2016",
+          "evidence": {
+            "sourceUrl": "https://www.controil.com.br/uploads/kk954vd0qcjve0td9jwv.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Controil — lançamentos outubro/2025, p. 1"
+          },
+          "variant": "C/ ABS"
+        }
+      ]
+    },
+    {
+      "id": "controil-c-2268",
+      "family": "brake-master-cylinder",
+      "brand": "Controil",
+      "manufacturerCode": "C-2268",
+      "name": "Cilindro mestre de freio Ø19,05 mm",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.controil.com.br/uploads/kk954vd0qcjve0td9jwv.pdf#page=5",
+        "checkedAt": "2026-12-24",
+        "title": "Controil — lançamentos outubro/2025, p. 5"
+      },
+      "fitments": [
+        {
+          "make": "Honda",
+          "model": "Fit",
+          "years": {
+            "from": 2009,
+            "to": 2014
+          },
+          "productionPeriod": "2009-2014",
+          "evidence": {
+            "sourceUrl": "https://www.controil.com.br/uploads/kk954vd0qcjve0td9jwv.pdf#page=5",
+            "checkedAt": "2026-12-24",
+            "title": "Controil — lançamentos outubro/2025, p. 5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "controil-c-2246",
+      "family": "brake-master-cylinder",
+      "brand": "Controil",
+      "manufacturerCode": "C-2246",
+      "name": "Cilindro mestre duplo 22,22 mm",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.controil.com.br/uploads/h8gd6mse0wuon1et1gmi.pdf#page=6",
+        "checkedAt": "2026-12-24",
+        "title": "Controil — lançamentos agosto/2024, p. 6"
+      },
+      "fitments": [
+        {
+          "make": "Toyota",
+          "model": "Etios",
+          "years": {
+            "from": 2013,
+            "to": 2019
+          },
+          "productionPeriod": "2013/2019",
+          "evidence": {
+            "sourceUrl": "https://www.controil.com.br/uploads/h8gd6mse0wuon1et1gmi.pdf#page=6",
+            "checkedAt": "2026-12-24",
+            "title": "Controil — lançamentos agosto/2024, p. 6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "controil-c-3434",
+      "family": "wheel-cylinder",
+      "brand": "Controil",
+      "manufacturerCode": "C-3434",
+      "name": "Cilindro de roda",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.controil.com.br/controil-amplia-portfolio-para-veiculos-renault",
+        "checkedAt": "2026-12-24",
+        "title": "Controil — portfólio Renault, 11/08/2022"
+      },
+      "fitments": [
+        {
+          "make": "Renault",
+          "model": "Kwid",
+          "years": {
+            "from": 2017,
+            "to": 2020
+          },
+          "productionPeriod": "2017/2020",
+          "evidence": {
+            "sourceUrl": "https://www.controil.com.br/controil-amplia-portfolio-para-veiculos-renault",
+            "checkedAt": "2026-12-24",
+            "title": "Controil — portfólio Renault, 11/08/2022"
+          }
+        }
+      ]
+    },
+    {
+      "id": "controil-c-2217",
+      "family": "brake-master-cylinder",
+      "brand": "Controil",
+      "manufacturerCode": "C-2217",
+      "name": "Cilindro mestre duplo 19,05 mm",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.controil.com.br/controil-amplia-portfolio-para-veiculos-renault",
+        "checkedAt": "2026-12-24",
+        "title": "Controil — portfólio Renault, 11/08/2022"
+      },
+      "fitments": [
+        {
+          "make": "Renault",
+          "model": "Kwid",
+          "years": {
+            "from": 2017,
+            "to": 2022
+          },
+          "productionPeriod": "2017/2022",
+          "evidence": {
+            "sourceUrl": "https://www.controil.com.br/controil-amplia-portfolio-para-veiculos-renault",
+            "checkedAt": "2026-12-24",
+            "title": "Controil — portfólio Renault, 11/08/2022"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bosch-f-00h-l00-358",
+      "family": "oxygen-sensor",
+      "brand": "Bosch",
+      "manufacturerCode": "F 00H L00 358",
+      "name": "Sonda lambda pré-catalisador",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.boschaftermarket.com/xrm/media/images/country_specific/br/downloads_19/pdf_9/catlogo_sondas_2020.pdf#page=31",
+        "checkedAt": "2026-12-24",
+        "title": "Bosch — catálogo Sondas Lambda 2020–2021, p. 31"
+      },
+      "fitments": [
+        {
+          "make": "CHEVROLET",
+          "model": "Onix",
+          "years": {
+            "from": 2012,
+            "to": 2015
+          },
+          "productionPeriod": "10.12 → 06.15",
+          "evidence": {
+            "sourceUrl": "https://www.boschaftermarket.com/xrm/media/images/country_specific/br/downloads_19/pdf_9/catlogo_sondas_2020.pdf#page=31",
+            "checkedAt": "2026-12-24",
+            "title": "Bosch — catálogo Sondas Lambda 2020–2021, p. 31"
+          },
+          "engine": "1.0 Flex — SPE/4 (SPE/4)",
+          "variant": "Flex; Pré Catalisador"
+        },
+        {
+          "make": "CHEVROLET",
+          "model": "Onix",
+          "years": {
+            "from": 2012,
+            "to": 2015
+          },
+          "productionPeriod": "10.12 → 06.15",
+          "evidence": {
+            "sourceUrl": "https://www.boschaftermarket.com/xrm/media/images/country_specific/br/downloads_19/pdf_9/catlogo_sondas_2020.pdf#page=31",
+            "checkedAt": "2026-12-24",
+            "title": "Bosch — catálogo Sondas Lambda 2020–2021, p. 31"
+          },
+          "engine": "1.4 Flex — SPE/4 (SPE/4)",
+          "variant": "Flex; Pré Catalisador"
+        }
+      ]
+    },
+    {
+      "id": "bosch-f-00h-l00-255",
+      "family": "oxygen-sensor",
+      "brand": "Bosch",
+      "manufacturerCode": "F 00H L00 255",
+      "name": "Sonda lambda pós-catalisador",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.boschaftermarket.com/xrm/media/images/country_specific/br/downloads_19/pdf_9/catlogo_sondas_2020.pdf#page=31",
+        "checkedAt": "2026-12-24",
+        "title": "Bosch — catálogo Sondas Lambda 2020–2021, p. 31"
+      },
+      "fitments": [
+        {
+          "make": "CHEVROLET",
+          "model": "Onix",
+          "years": {
+            "from": 2012,
+            "to": 2015
+          },
+          "productionPeriod": "10.12 → 06.15",
+          "evidence": {
+            "sourceUrl": "https://www.boschaftermarket.com/xrm/media/images/country_specific/br/downloads_19/pdf_9/catlogo_sondas_2020.pdf#page=31",
+            "checkedAt": "2026-12-24",
+            "title": "Bosch — catálogo Sondas Lambda 2020–2021, p. 31"
+          },
+          "engine": "1.0 Flex — SPE/4 (SPE/4)",
+          "variant": "Flex; Pós Catalisador"
+        },
+        {
+          "make": "CHEVROLET",
+          "model": "Onix",
+          "years": {
+            "from": 2012,
+            "to": 2015
+          },
+          "productionPeriod": "10.12 → 06.15",
+          "evidence": {
+            "sourceUrl": "https://www.boschaftermarket.com/xrm/media/images/country_specific/br/downloads_19/pdf_9/catlogo_sondas_2020.pdf#page=31",
+            "checkedAt": "2026-12-24",
+            "title": "Bosch — catálogo Sondas Lambda 2020–2021, p. 31"
+          },
+          "engine": "1.4 Flex — SPE/4 (SPE/4)",
+          "variant": "Flex; Pós Catalisador"
+        }
+      ]
+    },
+    {
+      "id": "bosch-0-258-010-210",
+      "family": "oxygen-sensor",
+      "brand": "Bosch",
+      "manufacturerCode": "0 258 010 210",
+      "name": "Sonda lambda",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.boschaftermarket.com/xrm/media/images/country_specific/br/downloads_19/pdf_9/catlogo_sondas_2020.pdf#page=31",
+        "checkedAt": "2026-12-24",
+        "title": "Bosch — catálogo Sondas Lambda 2020–2021, p. 31"
+      },
+      "fitments": [
+        {
+          "make": "CHEVROLET",
+          "model": "Sonic",
+          "years": {
+            "from": 2012,
+            "to": 2014
+          },
+          "productionPeriod": "06.12 → 09.14",
+          "evidence": {
+            "sourceUrl": "https://www.boschaftermarket.com/xrm/media/images/country_specific/br/downloads_19/pdf_9/catlogo_sondas_2020.pdf#page=31",
+            "checkedAt": "2026-12-24",
+            "title": "Bosch — catálogo Sondas Lambda 2020–2021, p. 31"
+          },
+          "engine": "1.6 — LFJ (Ecotec)",
+          "variant": "Flex; Pré Catalisador"
+        },
+        {
+          "make": "CHEVROLET",
+          "model": "Sonic Hatch",
+          "years": {
+            "from": 2012,
+            "to": 2014
+          },
+          "productionPeriod": "06.12 → 09.14",
+          "evidence": {
+            "sourceUrl": "https://www.boschaftermarket.com/xrm/media/images/country_specific/br/downloads_19/pdf_9/catlogo_sondas_2020.pdf#page=31",
+            "checkedAt": "2026-12-24",
+            "title": "Bosch — catálogo Sondas Lambda 2020–2021, p. 31"
+          },
+          "engine": "1.6 — LFJ (Ecotec)",
+          "variant": "Flex; Pré Catalisador"
+        },
+        {
+          "make": "CHEVROLET",
+          "model": "Tracker",
+          "years": {
+            "from": 2013,
+            "to": 2016
+          },
+          "productionPeriod": "10.13 → 10.16",
+          "evidence": {
+            "sourceUrl": "https://www.boschaftermarket.com/xrm/media/images/country_specific/br/downloads_19/pdf_9/catlogo_sondas_2020.pdf#page=31",
+            "checkedAt": "2026-12-24",
+            "title": "Bosch — catálogo Sondas Lambda 2020–2021, p. 31"
+          },
+          "engine": "1.8 16V Flex — N18XFF (Ecotec 6)",
+          "variant": "Flex; Pré Catalisador"
+        }
+      ]
+    },
+    {
+      "id": "bosch-0-258-986-729",
+      "family": "oxygen-sensor",
+      "brand": "Bosch",
+      "manufacturerCode": "0 258 986 729",
+      "name": "Sonda lambda",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.boschaftermarket.com/xrm/media/images/country_specific/br/downloads_19/pdf_9/catlogo_sondas_2020.pdf#page=31",
+        "checkedAt": "2026-12-24",
+        "title": "Bosch — catálogo Sondas Lambda 2020–2021, p. 31"
+      },
+      "fitments": [
+        {
+          "make": "CHEVROLET",
+          "model": "Sonic",
+          "years": {
+            "from": 2012,
+            "to": 2014
+          },
+          "productionPeriod": "06.12 → 09.14",
+          "evidence": {
+            "sourceUrl": "https://www.boschaftermarket.com/xrm/media/images/country_specific/br/downloads_19/pdf_9/catlogo_sondas_2020.pdf#page=31",
+            "checkedAt": "2026-12-24",
+            "title": "Bosch — catálogo Sondas Lambda 2020–2021, p. 31"
+          },
+          "engine": "1.6 — LFJ (Ecotec)",
+          "variant": "Flex; Pós Catalisador"
+        },
+        {
+          "make": "CHEVROLET",
+          "model": "Sonic Hatch",
+          "years": {
+            "from": 2012,
+            "to": 2014
+          },
+          "productionPeriod": "06.12 → 09.14",
+          "evidence": {
+            "sourceUrl": "https://www.boschaftermarket.com/xrm/media/images/country_specific/br/downloads_19/pdf_9/catlogo_sondas_2020.pdf#page=31",
+            "checkedAt": "2026-12-24",
+            "title": "Bosch — catálogo Sondas Lambda 2020–2021, p. 31"
+          },
+          "engine": "1.6 — LFJ (Ecotec)",
+          "variant": "Flex; Pós Catalisador"
+        },
+        {
+          "make": "CHEVROLET",
+          "model": "Tracker",
+          "years": {
+            "from": 2013,
+            "to": 2016
+          },
+          "productionPeriod": "10.13 → 10.16",
+          "evidence": {
+            "sourceUrl": "https://www.boschaftermarket.com/xrm/media/images/country_specific/br/downloads_19/pdf_9/catlogo_sondas_2020.pdf#page=31",
+            "checkedAt": "2026-12-24",
+            "title": "Bosch — catálogo Sondas Lambda 2020–2021, p. 31"
+          },
+          "engine": "1.8 16V Flex — N18XFF (Ecotec 6)",
+          "variant": "Flex; Pós Catalisador"
+        }
+      ]
+    },
+    {
+      "id": "fras-le-pg-627-cpa",
+      "family": "brake-shoes",
+      "brand": "Fras-le",
+      "manufacturerCode": "PG/627-CPA",
+      "name": "Sapata de freio traseira",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.fras-le.com/media/3437/frs_0016_26_tudo-que-temos_sapatas_tabela.pdf#page=9",
+        "checkedAt": "2026-12-24",
+        "title": "Fras-le — tabela de sapatas, p. 9"
+      },
+      "fitments": [
+        {
+          "make": "PEUGEOT",
+          "model": "208",
+          "years": {
+            "from": 2020,
+            "to": 2024
+          },
+          "productionPeriod": "2020-2024",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3437/frs_0016_26_tudo-que-temos_sapatas_tabela.pdf#page=9",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le — tabela de sapatas, p. 9"
+          },
+          "engine": "1.0 12V/1.2 12V/1.6 16V",
+          "variant": "Traseiro"
+        }
+      ]
+    },
+    {
+      "id": "fras-le-pg-444-cpa",
+      "family": "brake-shoes",
+      "brand": "Fras-le",
+      "manufacturerCode": "PG/444-CPA",
+      "name": "Sapata de freio traseira",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.fras-le.com/media/3437/frs_0016_26_tudo-que-temos_sapatas_tabela.pdf#page=9",
+        "checkedAt": "2026-12-24",
+        "title": "Fras-le — tabela de sapatas, p. 9"
+      },
+      "fitments": [
+        {
+          "make": "PEUGEOT",
+          "model": "208",
+          "years": {
+            "from": 2013,
+            "to": 2024
+          },
+          "productionPeriod": "2013-2024",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3437/frs_0016_26_tudo-que-temos_sapatas_tabela.pdf#page=9",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le — tabela de sapatas, p. 9"
+          },
+          "engine": "1.0 12V/1.5 8V/1.6 16V",
+          "variant": "Traseiro"
+        },
+        {
+          "make": "CITROËN",
+          "model": "C3",
+          "years": {
+            "from": 2012,
+            "to": 2020
+          },
+          "productionPeriod": "2012-2020",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3437/frs_0016_26_tudo-que-temos_sapatas_tabela.pdf#page=9",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le — tabela de sapatas, p. 9"
+          },
+          "engine": "1.2 12V/1.5 8V/1.6 16V",
+          "variant": "Traseiro"
+        }
+      ]
+    },
+    {
+      "id": "tuper-10943",
+      "family": "muffler",
+      "brand": "Tuper",
+      "manufacturerCode": "10943",
+      "name": "Silencioso traseiro",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://escapamentos.tuper.com.br/produtos/silenciosos-universais/silencioso-tras-argo-10-2017-em-diante",
+        "checkedAt": "2026-12-24",
+        "title": "Tuper — silencioso traseiro 10943"
+      },
+      "fitments": [
+        {
+          "make": "FIAT",
+          "model": "Argo",
+          "years": {
+            "from": 2017
+          },
+          "productionPeriod": "2017 em diante",
+          "evidence": {
+            "sourceUrl": "https://escapamentos.tuper.com.br/produtos/silenciosos-universais/silencioso-tras-argo-10-2017-em-diante",
+            "checkedAt": "2026-12-24",
+            "title": "Tuper — silencioso traseiro 10943"
+          },
+          "engine": "1.0",
+          "variant": "Traseiro"
+        }
+      ]
+    },
+    {
+      "id": "tuper-10937",
+      "family": "muffler",
+      "brand": "Tuper",
+      "manufacturerCode": "10937",
+      "name": "Silencioso traseiro",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://escapamentos.tuper.com.br/produtos/silenciosos-universais/silencioso-tras-fiat-strada-13-2021-em-diante",
+        "checkedAt": "2026-12-24",
+        "title": "Tuper — silencioso traseiro 10937"
+      },
+      "fitments": [
+        {
+          "make": "FIAT",
+          "model": "Strada",
+          "years": {
+            "from": 2021
+          },
+          "productionPeriod": "2021 em diante",
+          "evidence": {
+            "sourceUrl": "https://escapamentos.tuper.com.br/produtos/silenciosos-universais/silencioso-tras-fiat-strada-13-2021-em-diante",
+            "checkedAt": "2026-12-24",
+            "title": "Tuper — silencioso traseiro 10937"
+          },
+          "engine": "1.3",
+          "variant": "Traseiro"
+        }
+      ]
+    },
+    {
+      "id": "mann-w7122",
+      "family": "oil-filter",
+      "brand": "MANN-FILTER",
+      "manufacturerCode": "W 7122",
+      "name": "Filtro de óleo",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/w7122_mann-filter.html",
+        "checkedAt": "2026-12-24",
+        "title": "MANN-FILTER — W 7122"
+      },
+      "fitments": [
+        {
+          "make": "GENERAL MOTORS",
+          "model": "Onix",
+          "years": {
+            "from": 2012,
+            "to": 2021
+          },
+          "productionPeriod": "11/2012–12/2021",
+          "engine": "1.0 8V Flex / Econo-Flex",
+          "variant": "JOY (LS, LT)",
+          "evidence": {
+            "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/w7122_mann-filter.html",
+            "checkedAt": "2026-12-24",
+            "title": "MANN-FILTER — W 7122"
+          },
+          "verification": {
+            "engine": "1.0 8V Econo-Flex",
+            "variants": [
+              "Joy",
+              "LS",
+              "LT",
+              "JOY (LS/LT)"
+            ],
+            "productionFrom": "2012-11",
+            "productionTo": "2021-12"
+          }
+        },
+        {
+          "make": "GENERAL MOTORS",
+          "model": "Onix",
+          "years": {
+            "from": 2012,
+            "to": 2019
+          },
+          "productionPeriod": "11/2012–10/2019",
+          "engine": "1.4 8V Flex / Econo-Flex",
+          "variant": "LT, LTZ",
+          "evidence": {
+            "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/w7122_mann-filter.html",
+            "checkedAt": "2026-12-24",
+            "title": "MANN-FILTER — W 7122"
+          },
+          "verification": {
+            "engine": "1.4 8V Econo-Flex",
+            "variants": [
+              "LT",
+              "LTZ"
+            ],
+            "productionFrom": "2012-11",
+            "productionTo": "2019-10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mann-w7561",
+      "family": "oil-filter",
+      "brand": "MANN-FILTER",
+      "manufacturerCode": "W 7561",
+      "name": "Filtro de óleo",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/w7561_mann-filter.html",
+        "checkedAt": "2026-12-24",
+        "title": "MANN-FILTER — W 7561"
+      },
+      "fitments": [
+        {
+          "make": "GENERAL MOTORS",
+          "model": "Onix",
+          "years": {
+            "from": 2019
+          },
+          "productionPeriod": "Desde 10/2019",
+          "engine": "1.0 12V",
+          "evidence": {
+            "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/w7561_mann-filter.html",
+            "checkedAt": "2026-12-24",
+            "title": "MANN-FILTER — W 7561"
+          },
+          "verification": {
+            "engine": "1.0 12V",
+            "productionFrom": "2019-10"
+          }
+        },
+        {
+          "make": "GENERAL MOTORS",
+          "model": "Onix",
+          "years": {
+            "from": 2019
+          },
+          "productionPeriod": "Desde 10/2019",
+          "engine": "1.0 12V Turbo",
+          "evidence": {
+            "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/w7561_mann-filter.html",
+            "checkedAt": "2026-12-24",
+            "title": "MANN-FILTER — W 7561"
+          },
+          "verification": {
+            "engine": "1.0 12V Turbo",
+            "productionFrom": "2019-10"
+          }
+        }
+      ],
+      "crossReferences": [
+        {
+          "kind": "predecessor",
+          "brand": "MANN-FILTER",
+          "code": "W 7056/1",
+          "evidence": {
+            "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/w7056/1_mann-filter.html",
+            "checkedAt": "2026-12-24",
+            "title": "MANN-FILTER — W 7056/1 (referência anterior)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mann-c29015",
+      "family": "air-filter",
+      "brand": "MANN-FILTER",
+      "manufacturerCode": "C 29 015",
+      "name": "Filtro de ar",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/c29015_mann-filter.html",
+        "checkedAt": "2026-12-24",
+        "title": "MANN-FILTER — C 29 015"
+      },
+      "fitments": [
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 2016
+          },
+          "productionPeriod": "Desde 01/2016",
+          "engine": "1.0 12V Flex EA211",
+          "variant": "G7 / Track / 3 cilindros",
+          "evidence": {
+            "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/c29015_mann-filter.html",
+            "checkedAt": "2026-12-24",
+            "title": "MANN-FILTER — C 29 015"
+          },
+          "verification": {
+            "engine": "1.0 12V EA211 Flex",
+            "variants": [
+              "G7 Trendline manual",
+              "G7 Comfortline manual"
+            ],
+            "productionFrom": "2016-01"
+          }
+        }
+      ],
+      "crossReferences": [
+        {
+          "kind": "oe",
+          "brand": "Volkswagen",
+          "code": "04C129620D",
+          "evidence": {
+            "sourceUrl": "https://www.mann-filter.com/br-pt/catalogo/resultados-da-pesquisa/produto.html/c29015_mann-filter.html",
+            "checkedAt": "2026-12-24",
+            "title": "MANN-FILTER — C 29 015"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tecfil-art6098",
+      "family": "air-filter",
+      "brand": "Tecfil",
+      "manufacturerCode": "ART6098",
+      "name": "Filtro de ar trapezoidal",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://catalogo.tecfil.com.br/en/produto/116?aplicacao=185566&pagina=374",
+        "checkedAt": "2026-12-24",
+        "title": "Tecfil — ART6098 (filtro de ar trapezoidal)"
+      },
+      "fitments": [
+        {
+          "make": "VOLKSWAGEN",
+          "model": "Gol",
+          "years": {
+            "from": 2016,
+            "to": 2018
+          },
+          "productionPeriod": "2016–2018",
+          "engine": "1.6 8V 104cv",
+          "variant": "MSI / Comfortline / Trendline / Highline; automático / mecânico; Total Flex",
+          "evidence": {
+            "sourceUrl": "https://catalogo.tecfil.com.br/en/produto/116?aplicacao=185566&pagina=374",
+            "checkedAt": "2026-12-24",
+            "title": "Tecfil — ART6098 (filtro de ar trapezoidal)"
+          },
+          "verification": {
+            "engine": "1.6 8V Flex",
+            "variants": [
+              "MSI manual",
+              "MSI automático",
+              "Comfortline manual",
+              "Comfortline automático",
+              "Trendline manual",
+              "Trendline automático",
+              "Highline manual",
+              "Highline automático"
+            ],
+            "productionFrom": "2016",
+            "productionTo": "2018"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fras-le-pd-1696",
+      "family": "brake-pads",
+      "brand": "Fras-le",
+      "manufacturerCode": "PD/1696",
+      "name": "Pastilha de freio dianteira",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.fras-le.com/media/1879/bi_fras-le_34_lan%C3%A7amento_pastilha_jun2020.pdf#page=1",
+        "checkedAt": "2026-12-24",
+        "title": "Fras-le, lançamento junho de 2020 — PD/1696"
+      },
+      "fitments": [
+        {
+          "make": "Chevrolet",
+          "model": "Onix",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.0",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/1879/bi_fras-le_34_lan%C3%A7amento_pastilha_jun2020.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, lançamento junho de 2020 — PD/1696"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Onix",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.0 Turbo",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/1879/bi_fras-le_34_lan%C3%A7amento_pastilha_jun2020.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, lançamento junho de 2020 — PD/1696"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Onix Plus",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.0",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/1879/bi_fras-le_34_lan%C3%A7amento_pastilha_jun2020.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, lançamento junho de 2020 — PD/1696"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Onix Plus",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.0 Turbo",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/1879/bi_fras-le_34_lan%C3%A7amento_pastilha_jun2020.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, lançamento junho de 2020 — PD/1696"
+          }
+        }
+      ],
+      "crossReferences": [
+        {
+          "kind": "oe",
+          "brand": "Chevrolet",
+          "code": "26312031",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/1879/bi_fras-le_34_lan%C3%A7amento_pastilha_jun2020.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, lançamento junho de 2020 — PD/1696"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fras-le-pd-1524",
+      "family": "brake-pads",
+      "brand": "Fras-le",
+      "manufacturerCode": "PD/1524",
+      "name": "Pastilha de freio dianteira",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=1",
+        "checkedAt": "2026-12-24",
+        "title": "Fras-le, tabela de lançamentos — PD/1524"
+      },
+      "fitments": [
+        {
+          "make": "Hyundai",
+          "model": "Creta",
+          "years": {
+            "from": 2017
+          },
+          "engine": "1.6",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2017 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, tabela de lançamentos — PD/1524"
+          }
+        },
+        {
+          "make": "Hyundai",
+          "model": "Creta",
+          "years": {
+            "from": 2017
+          },
+          "engine": "2.0",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2017 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, tabela de lançamentos — PD/1524"
+          }
+        }
+      ],
+      "crossReferences": [
+        {
+          "kind": "oe",
+          "brand": "Hyundai",
+          "code": "58101M0A10",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, tabela de lançamentos — PD/1524"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fras-le-pd-1534",
+      "family": "brake-pads",
+      "brand": "Fras-le",
+      "manufacturerCode": "PD/1534",
+      "name": "Pastilha de freio dianteira",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=1",
+        "checkedAt": "2026-12-24",
+        "title": "Fras-le, tabela de lançamentos — PD/1534"
+      },
+      "fitments": [
+        {
+          "make": "Renault",
+          "model": "Kwid",
+          "years": {
+            "from": 2018
+          },
+          "engine": "1.0",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2018 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, tabela de lançamentos — PD/1534"
+          }
+        }
+      ],
+      "crossReferences": [
+        {
+          "kind": "oe",
+          "brand": "Renault",
+          "code": "410600950R",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, tabela de lançamentos — PD/1534"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fras-le-pd-1660",
+      "family": "brake-pads",
+      "brand": "Fras-le",
+      "manufacturerCode": "PD/1660",
+      "name": "Pastilha de freio dianteira",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=1",
+        "checkedAt": "2026-12-24",
+        "title": "Fras-le, tabela de lançamentos — PD/1660"
+      },
+      "fitments": [
+        {
+          "make": "Renault",
+          "model": "Kwid",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.0",
+          "variant": "Dianteiro; disco ventilado",
+          "productionPeriod": "Ano/modelo indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, tabela de lançamentos — PD/1660"
+          }
+        }
+      ],
+      "crossReferences": [
+        {
+          "kind": "oe",
+          "brand": "Renault",
+          "code": "410602596R",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, tabela de lançamentos — PD/1660"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fras-le-pd-1520",
+      "family": "brake-pads",
+      "brand": "Fras-le",
+      "manufacturerCode": "PD/1520",
+      "name": "Pastilha de freio dianteira",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=1",
+        "checkedAt": "2026-12-24",
+        "title": "Fras-le, tabela de lançamentos — PD/1520"
+      },
+      "fitments": [
+        {
+          "make": "Nissan",
+          "model": "Kicks",
+          "years": {
+            "from": 2016
+          },
+          "engine": "1.6",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2016 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, tabela de lançamentos — PD/1520"
+          }
+        }
+      ],
+      "crossReferences": [
+        {
+          "kind": "oe",
+          "brand": "Nissan",
+          "code": "D1060-5RB0A",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, tabela de lançamentos — PD/1520"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fras-le-pd-95",
+      "family": "brake-pads",
+      "brand": "Fras-le",
+      "manufacturerCode": "PD/95",
+      "name": "Pastilha de freio dianteira",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.fras-le.com/media/1879/bi_fras-le_34_lan%C3%A7amento_pastilha_jun2020.pdf#page=2",
+        "checkedAt": "2026-12-24",
+        "title": "Fras-le, lançamento junho de 2020 — PD/95"
+      },
+      "fitments": [
+        {
+          "make": "Fiat",
+          "model": "Argo",
+          "years": {
+            "from": 2018
+          },
+          "engine": "1.8",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2018 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/1879/bi_fras-le_34_lan%C3%A7amento_pastilha_jun2020.pdf#page=2",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, lançamento junho de 2020 — PD/95"
+          }
+        },
+        {
+          "make": "Fiat",
+          "model": "Cronos",
+          "years": {
+            "from": 2018
+          },
+          "engine": "1.8",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2018 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/1879/bi_fras-le_34_lan%C3%A7amento_pastilha_jun2020.pdf#page=2",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, lançamento junho de 2020 — PD/95"
+          }
+        }
+      ],
+      "crossReferences": [
+        {
+          "kind": "oe",
+          "brand": "Fiat",
+          "code": "7090133",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/1879/bi_fras-le_34_lan%C3%A7amento_pastilha_jun2020.pdf#page=2",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, lançamento junho de 2020 — PD/95"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fras-le-pd-2224",
+      "family": "brake-pads",
+      "brand": "Fras-le",
+      "manufacturerCode": "PD/2224",
+      "name": "Pastilha de freio dianteira",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=4",
+        "checkedAt": "2026-12-24",
+        "title": "Fras-le, tabela de lançamentos — PD/2224"
+      },
+      "fitments": [
+        {
+          "make": "Hyundai",
+          "model": "HB20",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.0",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=4",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, tabela de lançamentos — PD/2224"
+          }
+        }
+      ],
+      "crossReferences": [
+        {
+          "kind": "oe",
+          "brand": "Hyundai",
+          "code": "58101R1A00",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=4",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, tabela de lançamentos — PD/2224"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fras-le-pd-2223",
+      "family": "brake-pads",
+      "brand": "Fras-le",
+      "manufacturerCode": "PD/2223",
+      "name": "Pastilha de freio dianteira",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=4",
+        "checkedAt": "2026-12-24",
+        "title": "Fras-le, tabela de lançamentos — PD/2223"
+      },
+      "fitments": [
+        {
+          "make": "Hyundai",
+          "model": "HB20",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.6",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=4",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, tabela de lançamentos — PD/2223"
+          }
+        },
+        {
+          "make": "Hyundai",
+          "model": "HB20",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.0 Turbo",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=4",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, tabela de lançamentos — PD/2223"
+          }
+        }
+      ],
+      "crossReferences": [
+        {
+          "kind": "oe",
+          "brand": "Hyundai",
+          "code": "58101R1A30",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3337/frs_0050_25_lancamentos-do-semestre_linha-leve_tabela.pdf#page=4",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le, tabela de lançamentos — PD/2223"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fras-le-pd-2369",
+      "family": "brake-pads",
+      "brand": "Fras-le",
+      "manufacturerCode": "PD/2369",
+      "name": "Pastilha de freio dianteira",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.fras-le.com/media/3074/portif%C3%B3lio-fras-le-advanced-com-antirru%C3%ADdo.pdf#page=4",
+        "checkedAt": "2026-12-24",
+        "title": "Fras-le Advanced, portfólio antirruído — PD/2369"
+      },
+      "fitments": [
+        {
+          "make": "Hyundai",
+          "model": "Creta",
+          "years": {
+            "from": 2021
+          },
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2021 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3074/portif%C3%B3lio-fras-le-advanced-com-antirru%C3%ADdo.pdf#page=4",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le Advanced, portfólio antirruído — PD/2369"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fras-le-pd-2280",
+      "family": "brake-pads",
+      "brand": "Fras-le",
+      "manufacturerCode": "PD/2280",
+      "name": "Pastilha de freio traseira",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.fras-le.com/media/3074/portif%C3%B3lio-fras-le-advanced-com-antirru%C3%ADdo.pdf#page=4",
+        "checkedAt": "2026-12-24",
+        "title": "Fras-le Advanced, portfólio antirruído — PD/2280"
+      },
+      "fitments": [
+        {
+          "make": "Hyundai",
+          "model": "Creta",
+          "years": {
+            "from": 2021
+          },
+          "variant": "Traseiro",
+          "productionPeriod": "Ano/modelo indicado: 2021 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/3074/portif%C3%B3lio-fras-le-advanced-com-antirru%C3%ADdo.pdf#page=4",
+            "checkedAt": "2026-12-24",
+            "title": "Fras-le Advanced, portfólio antirruído — PD/2280"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hipper-freios-hf-51c",
+      "family": "brake-rotor",
+      "brand": "Hipper Freios",
+      "manufacturerCode": "HF 51C",
+      "name": "Disco de freio dianteiro",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produtos/busca?cod=HF51C",
+        "checkedAt": "2026-12-24",
+        "title": "Hipper Freios, catálogo oficial — HF 51C"
+      },
+      "fitments": [
+        {
+          "make": "Chevrolet",
+          "model": "Onix",
+          "years": {
+            "from": 2013,
+            "to": 2019
+          },
+          "engine": "1.0",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2013 a 2019",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produtos/busca?cod=HF51C",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 51C"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Onix",
+          "years": {
+            "from": 2013,
+            "to": 2019
+          },
+          "engine": "1.4",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2013 a 2019",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produtos/busca?cod=HF51C",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 51C"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Prisma",
+          "years": {
+            "from": 2013,
+            "to": 2019
+          },
+          "engine": "1.0 8V",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2013 a 2019",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produtos/busca?cod=HF51C",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 51C"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Prisma",
+          "years": {
+            "from": 2013,
+            "to": 2019
+          },
+          "engine": "1.4 8V",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2013 a 2019",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produtos/busca?cod=HF51C",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 51C"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Cobalt",
+          "years": {
+            "from": 2012
+          },
+          "engine": "1.4",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2012 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produtos/busca?cod=HF51C",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 51C"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Cobalt",
+          "years": {
+            "from": 2013
+          },
+          "engine": "1.8",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2013 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produtos/busca?cod=HF51C",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 51C"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hipper-freios-hf-51g",
+      "family": "brake-drum",
+      "brand": "Hipper Freios",
+      "manufacturerCode": "HF 51G",
+      "name": "Tambor de freio traseiro",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.hipperfreios.com.br/produtos/busca?cod=hf-51g",
+        "checkedAt": "2026-12-24",
+        "title": "Hipper Freios, catálogo oficial — HF 51G"
+      },
+      "fitments": [
+        {
+          "make": "Chevrolet",
+          "model": "Onix",
+          "years": {
+            "from": 2013,
+            "to": 2019
+          },
+          "engine": "1.0",
+          "variant": "Traseiro",
+          "productionPeriod": "Ano/modelo indicado: 2013 a 2019",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/produtos/busca?cod=hf-51g",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 51G"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Onix",
+          "years": {
+            "from": 2013,
+            "to": 2019
+          },
+          "engine": "1.4",
+          "variant": "Traseiro",
+          "productionPeriod": "Ano/modelo indicado: 2013 a 2019",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/produtos/busca?cod=hf-51g",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 51G"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Prisma",
+          "years": {
+            "from": 2013,
+            "to": 2019
+          },
+          "engine": "1.0 8V",
+          "variant": "Traseiro",
+          "productionPeriod": "Ano/modelo indicado: 2013 a 2019",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/produtos/busca?cod=hf-51g",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 51G"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Prisma",
+          "years": {
+            "from": 2013,
+            "to": 2019
+          },
+          "engine": "1.4 8V",
+          "variant": "Traseiro",
+          "productionPeriod": "Ano/modelo indicado: 2013 a 2019",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/produtos/busca?cod=hf-51g",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 51G"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hipper-freios-hf-52b",
+      "family": "brake-rotor",
+      "brand": "Hipper Freios",
+      "manufacturerCode": "HF 52B",
+      "name": "Disco de freio dianteiro",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produto/disco-freio-chevrolet-onix-plus-1.0-dianteiro-hf-52b/p%3A20320/m%3A7133/e%3AD",
+        "checkedAt": "2026-12-24",
+        "title": "Hipper Freios, catálogo oficial — HF 52B"
+      },
+      "fitments": [
+        {
+          "make": "Chevrolet",
+          "model": "Onix Plus",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.0",
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produto/disco-freio-chevrolet-onix-plus-1.0-dianteiro-hf-52b/p%3A20320/m%3A7133/e%3AD",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 52B"
+          }
+        }
+      ],
+      "crossReferences": [
+        {
+          "kind": "oe",
+          "brand": "Chevrolet",
+          "code": "26259014",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produto/disco-freio-chevrolet-onix-plus-1.0-dianteiro-hf-52b/p%3A20320/m%3A7133/e%3AD",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 52B"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hipper-freios-hf-52c",
+      "family": "brake-drum",
+      "brand": "Hipper Freios",
+      "manufacturerCode": "HF 52C",
+      "name": "Tambor de freio traseiro",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produtos/busca?cod=HF+52C",
+        "checkedAt": "2026-12-24",
+        "title": "Hipper Freios, catálogo oficial — HF 52C"
+      },
+      "fitments": [
+        {
+          "make": "Chevrolet",
+          "model": "Onix Plus",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.0",
+          "variant": "Traseiro",
+          "productionPeriod": "Ano/modelo indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produtos/busca?cod=HF+52C",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 52C"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hipper-freios-hf-322f",
+      "family": "brake-drum",
+      "brand": "Hipper Freios",
+      "manufacturerCode": "HF 322F",
+      "name": "Tambor de freio traseiro",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produto/tambor-freio-renault-kwid-intense-tech-traseiro-hf-322f/p%3A20562/m%3A7852/e%3AT",
+        "checkedAt": "2026-12-24",
+        "title": "Hipper Freios, catálogo oficial — HF 322F"
+      },
+      "fitments": [
+        {
+          "make": "Renault",
+          "model": "Kwid",
+          "years": {
+            "from": 2023
+          },
+          "variant": "Traseiro; Intense E-Tech",
+          "productionPeriod": "Ano/modelo indicado: 2023 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produto/tambor-freio-renault-kwid-intense-tech-traseiro-hf-322f/p%3A20562/m%3A7852/e%3AT",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 322F"
+          }
+        }
+      ],
+      "crossReferences": [
+        {
+          "kind": "oe",
+          "brand": "Renault",
+          "code": "432008052R",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produto/tambor-freio-renault-kwid-intense-tech-traseiro-hf-322f/p%3A20562/m%3A7852/e%3AT",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 322F"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hipper-freios-hf-322d",
+      "family": "brake-drum",
+      "brand": "Hipper Freios",
+      "manufacturerCode": "HF 322D",
+      "name": "Tambor de freio traseiro",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produtos/busca?cod=HF+32",
+        "checkedAt": "2026-12-24",
+        "title": "Hipper Freios, catálogo oficial — HF 322D"
+      },
+      "fitments": [
+        {
+          "make": "Renault",
+          "model": "Kwid",
+          "years": {
+            "from": 2018
+          },
+          "engine": "1.0",
+          "variant": "Traseiro",
+          "productionPeriod": "Ano/modelo indicado: 2018 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.hipperfreios.com.br/pt-br/produtos/busca?cod=HF+32",
+            "checkedAt": "2026-12-24",
+            "title": "Hipper Freios, catálogo oficial — HF 322D"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lonaflex-p-1696",
+      "family": "brake-pads",
+      "brand": "LonaFlex",
+      "manufacturerCode": "P-1696",
+      "name": "Pastilha de freio dianteira",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.fras-le.com/media/2674/bi_lonaflex_17_lan%C3%A7amentos_pastilhasdefreio_mar%C3%A7o23.pdf#page=1",
+        "checkedAt": "2026-12-24",
+        "title": "LonaFlex, lançamento março de 2023 — P-1696"
+      },
+      "fitments": [
+        {
+          "make": "Chevrolet",
+          "model": "Onix",
+          "years": {
+            "from": 2019
+          },
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2019 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/2674/bi_lonaflex_17_lan%C3%A7amentos_pastilhasdefreio_mar%C3%A7o23.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "LonaFlex, lançamento março de 2023 — P-1696"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Onix Plus",
+          "years": {
+            "from": 2019
+          },
+          "variant": "Dianteiro",
+          "productionPeriod": "Ano/modelo indicado: 2019 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.fras-le.com/media/2674/bi_lonaflex_17_lan%C3%A7amentos_pastilhasdefreio_mar%C3%A7o23.pdf#page=1",
+            "checkedAt": "2026-12-24",
+            "title": "LonaFlex, lançamento março de 2023 — P-1696"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mahle-oc1788",
+      "brand": "MAHLE",
+      "manufacturerCode": "OC1788",
+      "family": "oil-filter",
+      "name": "Filtro de óleo",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2024/maio/resumo_lancamentos_produtos_maio-2024.pdf#page=30",
+        "checkedAt": "2026-12-24",
+        "title": "MAHLE, lançamento OC1788 de 21/05/2024"
+      },
+      "fitments": [
+        {
+          "make": "Chevrolet",
+          "model": "Montana",
+          "years": {
+            "from": 2023
+          },
+          "engine": "1.2 12V 132cv Turbo",
+          "variant": "LT / LTZ / Premier; automático/manual; Flex",
+          "productionPeriod": "Ano indicado: 2023 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2024/maio/resumo_lancamentos_produtos_maio-2024.pdf#page=30",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, lançamento OC1788 de 21/05/2024"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Onix Plus",
+          "years": {
+            "from": 2019
+          },
+          "engine": "1.0 3cil 116cv Turbo",
+          "variant": "Sedã; LT / LTZ / Premier; automático/manual; Flex",
+          "productionPeriod": "Ano indicado: 2019 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2024/maio/resumo_lancamentos_produtos_maio-2024.pdf#page=30",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, lançamento OC1788 de 21/05/2024"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Onix",
+          "years": {
+            "from": 2019
+          },
+          "engine": "1.0 3cil 116cv Turbo",
+          "variant": "Hatch; LT / LTZ / Premier; automático/manual; Flex",
+          "productionPeriod": "Ano indicado: 2019 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2024/maio/resumo_lancamentos_produtos_maio-2024.pdf#page=30",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, lançamento OC1788 de 21/05/2024"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Tracker",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.0 12V 3cil Turbo 116cv",
+          "variant": "Flex",
+          "productionPeriod": "Ano indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2024/maio/resumo_lancamentos_produtos_maio-2024.pdf#page=30",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, lançamento OC1788 de 21/05/2024"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Tracker",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.2 12V 3cil Turbo 132cv",
+          "productionPeriod": "Ano indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2024/maio/resumo_lancamentos_produtos_maio-2024.pdf#page=30",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, lançamento OC1788 de 21/05/2024"
+          }
+        }
+      ],
+      "crossReferences": [
+        {
+          "kind": "oe",
+          "brand": "Chevrolet",
+          "code": "55509268",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2024/maio/resumo_lancamentos_produtos_maio-2024.pdf#page=30",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, lançamento OC1788 de 21/05/2024"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mahle-metal-leve-lx5730",
+      "brand": "MAHLE Metal Leve",
+      "manufacturerCode": "LX5730",
+      "family": "air-filter",
+      "name": "Filtro de ar",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+        "checkedAt": "2026-12-24",
+        "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+      },
+      "fitments": [
+        {
+          "make": "Chevrolet",
+          "model": "Onix",
+          "years": {
+            "from": 2019
+          },
+          "engine": "1.0 12V 3cil ECOTEC Turbo 116cv Flex",
+          "productionPeriod": "Ano indicado: 2019 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Onix Plus",
+          "years": {
+            "from": 2019
+          },
+          "engine": "1.0 12V 3cil ECOTEC Turbo 116cv Flex",
+          "productionPeriod": "Ano indicado: 2019 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Onix",
+          "years": {
+            "from": 2019
+          },
+          "engine": "1.0 12V 3cil ECOTEC aspirado 82cv Flex",
+          "productionPeriod": "Ano indicado: 2019 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Onix Plus",
+          "years": {
+            "from": 2019
+          },
+          "engine": "1.0 12V 3cil ECOTEC aspirado 82cv Flex",
+          "productionPeriod": "Ano indicado: 2019 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Tracker",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.0 12V 3cil ECOTEC CSS PRIME Turbo 116cv Flex",
+          "productionPeriod": "Ano indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Tracker",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.2 12V 3cil ECOTEC Turbo 133cv Flex",
+          "productionPeriod": "Ano indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mahle-metal-leve-la1890",
+      "brand": "MAHLE Metal Leve",
+      "manufacturerCode": "LA1890",
+      "family": "cabin-filter",
+      "name": "Filtro de ar de cabine",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+        "checkedAt": "2026-12-24",
+        "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+      },
+      "fitments": [
+        {
+          "make": "Chevrolet",
+          "model": "Onix",
+          "years": {
+            "from": 2019
+          },
+          "engine": "1.0 12V 3cil ECOTEC Turbo 116cv Flex",
+          "productionPeriod": "Ano indicado: 2019 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Onix Plus",
+          "years": {
+            "from": 2019
+          },
+          "engine": "1.0 12V 3cil ECOTEC Turbo 116cv Flex",
+          "productionPeriod": "Ano indicado: 2019 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Onix",
+          "years": {
+            "from": 2019
+          },
+          "engine": "1.0 12V 3cil ECOTEC aspirado 82cv Flex",
+          "productionPeriod": "Ano indicado: 2019 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Onix Plus",
+          "years": {
+            "from": 2019
+          },
+          "engine": "1.0 12V 3cil ECOTEC aspirado 82cv Flex",
+          "productionPeriod": "Ano indicado: 2019 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Tracker",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.0 12V 3cil ECOTEC CSS PRIME Turbo 116cv Flex",
+          "productionPeriod": "Ano indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Tracker",
+          "years": {
+            "from": 2020
+          },
+          "engine": "1.2 12V 3cil ECOTEC Turbo 133cv Flex",
+          "productionPeriod": "Ano indicado: 2020 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Cruze",
+          "years": {
+            "from": 2016
+          },
+          "engine": "1.4 16V ECOTEC LE2 153cv Turbo Flex",
+          "productionPeriod": "Ano indicado: 2016 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Cruze Sport6",
+          "years": {
+            "from": 2017
+          },
+          "engine": "1.4 16V ECOTEC LE2 153cv Turbo Flex",
+          "productionPeriod": "Ano indicado: 2017 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        },
+        {
+          "make": "Chevrolet",
+          "model": "Equinox",
+          "years": {
+            "from": 2017
+          },
+          "engine": "2.0 16V ECOTEC LTG 262cv Turbo Gasolina",
+          "productionPeriod": "Ano indicado: 2017 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2022/out/resumo_2022_outubro.pdf#page=8",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE, resumo outubro de 2022 (linhas LX5730 e LA1890)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "metal-leve-oc1225",
+      "brand": "Metal Leve",
+      "manufacturerCode": "OC1225",
+      "family": "oil-filter",
+      "name": "Filtro de óleo",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2021/set/resumo_2021_setembro.pdf#page=3",
+        "checkedAt": "2026-12-24",
+        "title": "MAHLE/Metal Leve, resumo setembro de 2021 (linha OC1225)"
+      },
+      "fitments": [
+        {
+          "make": "Kia",
+          "model": "Picanto",
+          "years": {
+            "from": 2011
+          },
+          "engine": "1.0 12V Flex",
+          "productionPeriod": "Ano indicado: 2011 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2021/set/resumo_2021_setembro.pdf#page=3",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE/Metal Leve, resumo setembro de 2021 (linha OC1225)"
+          }
+        },
+        {
+          "make": "Hyundai",
+          "model": "HB20",
+          "years": {
+            "from": 2012
+          },
+          "engine": "1.0 12V Flex",
+          "productionPeriod": "Ano indicado: 2012 em diante",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2021/set/resumo_2021_setembro.pdf#page=3",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE/Metal Leve, resumo setembro de 2021 (linha OC1225)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "metal-leve-oc1226",
+      "brand": "Metal Leve",
+      "manufacturerCode": "OC1226",
+      "family": "oil-filter",
+      "name": "Filtro de óleo",
+      "manufacturerEvidence": {
+        "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2021/set/resumo_2021_setembro.pdf#page=4",
+        "checkedAt": "2026-12-24",
+        "title": "MAHLE/Metal Leve, resumo setembro de 2021 (linha OC1226)"
+      },
+      "fitments": [
+        {
+          "make": "Hyundai",
+          "model": "HB20",
+          "years": {
+            "from": 2012,
+            "to": 2019
+          },
+          "engine": "1.6 16V Flex",
+          "variant": "Confort / Premium / X",
+          "productionPeriod": "10/2012 a 09/2019",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2021/set/resumo_2021_setembro.pdf#page=4",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE/Metal Leve, resumo setembro de 2021 (linha OC1226)"
+          }
+        },
+        {
+          "make": "Hyundai",
+          "model": "Creta",
+          "years": {
+            "from": 2017
+          },
+          "engine": "1.6 16V Flex",
+          "variant": "Pulse / Attitude",
+          "productionPeriod": "Desde 01/2017",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2021/set/resumo_2021_setembro.pdf#page=4",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE/Metal Leve, resumo setembro de 2021 (linha OC1226)"
+          }
+        },
+        {
+          "make": "Hyundai",
+          "model": "Creta",
+          "years": {
+            "from": 2017
+          },
+          "engine": "2.0 16V Flex",
+          "variant": "Prestige / Pulse",
+          "productionPeriod": "Desde 01/2017",
+          "evidence": {
+            "sourceUrl": "https://www.mahle-aftermarket.com/media/local-media-latin-america/services/lancamentos_de_produtos/2021/set/resumo_2021_setembro.pdf#page=4",
+            "checkedAt": "2026-12-24",
+            "title": "MAHLE/Metal Leve, resumo setembro de 2021 (linha OC1226)"
+          }
+        }
+      ]
+    }
+  ]
+}

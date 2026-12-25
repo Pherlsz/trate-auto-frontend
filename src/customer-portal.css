@@ -1,0 +1,192 @@
+/* Customer portal: a service document, not a dashboard composed of metric cards. */
+.customer-portal.public {
+  width: 100%;
+  max-width: 1110px;
+  min-height: 100dvh;
+  margin-inline: auto;
+  padding: 24px clamp(16px, 3vw, 36px) 48px;
+  gap: 24px;
+  color: var(--ink);
+  background: var(--brand-canvas, #f5f7f6);
+}
+.customer-portal .portal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 48px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--line);
+}
+.customer-portal .portal-brand { display: flex; align-items: center; gap: 16px; min-width: 0; }
+.customer-portal .portal-header .brand { min-width: 0; white-space: nowrap; }
+.customer-portal .portal-header .brand img { width: 40px; height: 40px; }
+.customer-portal .portal-header .brand strong { font-size: 21px; }
+.customer-portal .portal-header-context { padding-left: 15px; border-left: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+.customer-portal .portal-header button { min-height: 44px; flex: none; background: #fff; }
+.customer-portal .portal-refreshing { animation: portal-spin .8s linear infinite; }
+@keyframes portal-spin { to { transform: rotate(360deg); } }
+.customer-portal .portal-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 300px); gap: clamp(22px, 3.6vw, 42px); align-items: start; }
+.customer-portal .portal-main { min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+.customer-portal .portal-document {
+  min-width: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.customer-portal .portal-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 12px;
+  padding: clamp(19px, 3vw, 31px);
+  background: var(--brand-soft, #e6efea);
+  border-bottom: 1px solid var(--line);
+}
+.customer-portal .portal-summary-identity small { color: var(--muted); font-size: 14px; font-weight: 570; }
+.customer-portal .portal-summary-identity h1 {
+  margin-top: 7px; font-family: var(--brand-heading, var(--brand-utility, inherit)); font-size: clamp(32px, 3.6vw, 44px);
+  line-height: 1.05; letter-spacing: 0; font-weight: 600; overflow-wrap:anywhere;
+}
+.customer-portal .portal-summary-status { justify-self: end; }
+.customer-portal .portal-estimate-date { grid-column: 1/-1; }
+.customer-portal .portal-estimate-date p { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.customer-portal .portal-estimate-date p small { color: var(--muted); font-size: 13px; }
+.customer-portal .portal-estimate-date strong { font-size: 14px; font-weight: 630; }
+.customer-portal .portal-quote { display: flex; flex-direction: column; gap: 14px; padding: clamp(19px, 3vw, 31px); }
+.customer-portal .portal-quote-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.customer-portal .portal-quote-heading h2 { font-family: var(--brand-heading, var(--brand-utility, inherit)); font-size: clamp(28px, 2.8vw, 36px); line-height: 1.1; letter-spacing: 0; font-weight:600; }
+.customer-portal .portal-version { font-size: 13px; font-weight: 630; color: var(--muted); }
+.customer-portal .portal-quote-date { font-size: 13px; color: var(--muted); margin-top: -7px; }
+.customer-portal .portal-item-heading {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 9px 0; margin-bottom: -14px;
+  border-bottom: 1px solid var(--line); color: var(--muted); font-size: 13px; font-weight: 600;
+}
+.customer-portal .portal-document .receipt { min-width: 0; }
+.customer-portal .portal-document .receipt > div {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline; gap: 12px; border-bottom: 1px solid var(--line);
+  padding: 12px 0; font-size: 15px; line-height: 1.45;
+}
+.customer-portal .portal-document .receipt > div > b { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.customer-portal .portal-document .receipt small { font-size: 13px; line-height: 1.45; color: var(--muted); }
+.customer-portal .portal-document .receipt .sum {
+  border-top: 1px solid var(--ink); border-bottom: 0; margin-top: -1px;
+  padding: 19px 0 6px; align-items: center;
+}
+.customer-portal .portal-document .receipt .sum strong { font-size: clamp(27px, 3vw, 34px); font-weight: 680; color:var(--primary); white-space: nowrap; letter-spacing: -.035em; font-variant-numeric: tabular-nums; }
+.customer-portal .portal-choice-actions { display: flex; flex-direction: column; gap: 13px; padding-top: 15px; border-top: 1px solid var(--line); }
+.customer-portal .portal-response-heading h3 { font-size: 17px; font-weight: 650; }
+.customer-portal .portal-response-heading p { color: var(--muted); font-size: 15px; line-height: 1.45; margin-top: 4px; }
+.customer-portal .portal-choice-actions .row { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 9px; }
+.customer-portal .portal-choice-actions .row button { min-height: 48px; min-width: 0; border-radius: 10px; font-size: 15px; font-weight: 640; white-space: normal; padding-inline: 10px; }
+.customer-portal .portal-confirmation {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 10px;
+  padding: 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--canvas);
+}
+.customer-portal .portal-confirmation-copy, .customer-portal .portal-confirmation .error { grid-column: 1/-1; }
+.customer-portal .portal-confirmation-copy { display: flex; flex-direction: column; gap: 5px; line-height: 1.5; }
+.customer-portal .portal-confirmation-copy strong { font-size: 15px; }
+.customer-portal .portal-confirmation button { min-height: 48px; min-width: 0; white-space: normal; padding-inline: 9px; }
+.customer-portal .portal-confirmation-copy:focus-visible,
+.customer-portal .portal-update-notice:focus-visible,
+.customer-portal .portal-decision-status:focus-visible { outline: 3px solid var(--ring); outline-offset: 3px; }
+.customer-portal .portal-decision-status {
+  display: flex; gap: 8px; align-items: center;
+  border-radius: 9px; padding: 12px; font-size: 14px; font-weight: 600;
+}
+.customer-portal .portal-decision-status svg { flex: none; }
+.customer-portal .portal-decision-copy { display: grid; gap: 3px; min-width: 0; }
+.customer-portal .portal-decision-copy small { color: inherit; font-size: 12px; font-weight: 500; line-height: 1.4; }
+.customer-portal .portal-decision-status.accepted { color: var(--success-foreground); background: var(--success); }
+.customer-portal .portal-decision-status.declined { color: var(--danger-foreground); background: var(--danger); }
+.customer-portal .portal-print { display: flex; justify-content: flex-end; border-top: 1px solid var(--line); padding-top: 12px; }
+.customer-portal .portal-print button { min-height: 44px; color: var(--ink); background: #fff; }
+.customer-portal .portal-inspection { padding: clamp(19px, 3vw, 31px); }
+.customer-portal .portal-history { padding: 8px 0 0 18px; border-left: 1px solid var(--line); min-width: 0; }
+.customer-portal .portal-history h2 { font-family: var(--brand-heading, var(--brand-utility, inherit)); font-size: 25px; font-weight:600; line-height: 1.2; letter-spacing: 0; margin-bottom: 20px; }
+.customer-portal .portal-history .timeline { margin: 0 0 22px; }
+.customer-portal .portal-history .timeline li { padding-bottom: 17px; line-height: 1.4; }
+.customer-portal .portal-history .timeline li b { font-size: 15px; font-weight: 610; }
+.customer-portal .portal-history .timeline small { margin-top: 3px; font-size: 13px; color: var(--muted); }
+.customer-portal .portal-history-empty { color: var(--muted); font-size: 14px; margin-bottom: 20px; }
+.customer-portal .portal-privacy-note { display: block; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13px; line-height: 1.5; color: var(--muted); }
+.customer-portal .portal-error { max-width: 620px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 25px; }
+.customer-portal .portal-error h1 { font-size: 24px; margin-bottom: 10px; line-height: 1.3; }
+.customer-portal .portal-error p { color: var(--muted); line-height: 1.5; }
+
+@media (max-width: 799px) {
+  .customer-portal.public { max-width: 660px; gap: 16px; }
+  .customer-portal .portal-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .customer-portal .portal-history { border-left: 0; padding: 0 6px; }
+  .customer-portal .portal-header-context { display: none; }
+}
+@media (max-width: 480px) {
+  .customer-portal.public { padding: 13px 15px 30px; gap: 14px; }
+  .customer-portal .portal-header { padding-bottom: 10px; gap: 8px; }
+  .customer-portal .portal-header .brand img { width: 33px; height: 33px; }
+  .customer-portal .portal-header .brand strong { font-size: 18px; }
+  .customer-portal .portal-header button { font-size: 13px; padding-inline: 9px; }
+  .customer-portal .portal-summary { grid-template-columns: minmax(0, 1fr); gap: 9px; padding: 18px; }
+  .customer-portal .portal-summary-status { justify-self: start; }
+  .customer-portal .portal-quote { padding: 18px; gap: 13px; }
+  .customer-portal .portal-document .receipt .sum strong { font-size: 28px; }
+  .customer-portal .portal-print button { width: 100%; }
+  .customer-portal .portal-confirmation { padding: 12px; }
+}
+@media (max-width: 359px) {
+  .customer-portal.public { padding-inline: 12px; }
+  .customer-portal .portal-summary, .customer-portal .portal-quote { padding: 15px; }
+  .customer-portal .portal-header .brand strong { font-size: 17px; }
+  .customer-portal .portal-quote-heading h2 { font-size: 28px; }
+  .customer-portal .portal-choice-actions .row, .customer-portal .portal-confirmation { grid-template-columns: minmax(0, 1fr); }
+  .customer-portal .portal-document .receipt .sum strong { font-size: 26px; }
+}
+@media (prefers-reduced-motion: reduce) { .customer-portal .portal-refreshing { animation: none !important; } }
+@media print {
+  .customer-portal.public { display: block; max-width: none; padding: 0; margin: 0; min-height: 0; background: #fff; }
+  .customer-portal .portal-header { padding-bottom: 12px; margin-bottom: 16px; border-bottom: 1px solid #ccc; }
+  .customer-portal .portal-layout, .customer-portal .portal-main { display: block; }
+  .customer-portal .portal-document .receipt .sum strong { color: #222; }
+  .customer-portal .portal-document { border: 0; border-radius: 0; overflow: visible; box-shadow: none; }
+  .customer-portal .portal-summary, .customer-portal .portal-quote, .customer-portal .portal-inspection { padding: 12px 0; background: #fff; }
+  .customer-portal .portal-print, .customer-portal .portal-privacy-note { display: none !important; }
+  .customer-portal .portal-history { border: 0; padding: 15px 0; page-break-inside: avoid; }
+}
+
+/* Contact supplied by the office only when its administrator explicitly enables it. */
+.customer-portal .portal-shop-phone { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0 5px; min-height: 44px; margin-top: 4px; color: var(--primary); font-size: 13px; line-height: 1.45; text-decoration: none; }
+.customer-portal .portal-shop-phone strong { text-decoration: underline; text-underline-offset: 3px; }
+.customer-portal .portal-shop-phone:hover strong { color: var(--action-hover); }
+.customer-portal .portal-shop-phone:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; border-radius: 4px; }
+@media print {
+  .customer-portal .portal-shop-phone { display: block; min-height: 0; color: #222; margin-top: 3px; font-size: 11pt; text-decoration: none; }
+  .customer-portal .portal-shop-phone strong { text-decoration: none; }
+  .customer-portal .portal-summary, .customer-portal .portal-quote-heading { break-inside: avoid; }
+  .customer-portal .portal-history { break-inside: auto; page-break-inside: auto; }
+}
+
+/* An interrupted read never presents an old quote as current. */
+.customer-portal .portal-last-check { margin: -10px 0 0; color: var(--muted); font-size: 13px; text-align: right; font-variant-numeric: tabular-nums; }
+.customer-portal .portal-last-check time { font-weight: 550; }
+.customer-portal .portal-stale-banner { display:flex; align-items:flex-start; gap:12px; padding:16px; border:1px solid var(--warning-foreground); border-radius:10px; background:var(--warning); color:var(--warning-foreground); font-size:14px; }
+.customer-portal .portal-stale-banner svg { flex:none; }
+.customer-portal .portal-stale-banner strong { font-size:16px; }
+.customer-portal .portal-stale-banner p { margin:4px 0 0; line-height:1.5; color:inherit; }
+.customer-portal .portal-stale-banner:focus-visible { outline:3px solid var(--ring); outline-offset:3px; }
+@media(max-width:480px){.customer-portal .portal-last-check{margin-top:-4px; text-align:left;}}
+@media print {
+ .customer-portal .portal-last-check { margin:0 0 12px; text-align:left; color:#222; }
+ .customer-portal .portal-stale-banner { display:flex!important; border:2px solid #222; color:#222!important; background:#fff!important; margin-bottom:14px; break-inside:avoid; }
+ .customer-portal .portal-stale-banner strong { text-transform:uppercase; letter-spacing:.04em; }
+}
+
+.customer-portal .portal-choice-actions button[aria-disabled=true] { opacity:.65; cursor:not-allowed; }
+.customer-portal .portal-error:focus-visible { outline:3px solid var(--ring); outline-offset:3px; }
+
+.customer-portal .portal-refusal-fields{grid-column:1/-1;display:grid;gap:8px;min-width:0;}
+.customer-portal .portal-refusal-fields .refusal-fields{gap:10px;}
+.customer-portal .portal-refusal-fields small{color:var(--muted);font-size:13px;line-height:1.45;}
+.customer-portal .portal-refusal-fields textarea{min-height:72px;resize:vertical;}

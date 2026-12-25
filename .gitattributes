@@ -1,0 +1,6 @@
+# Provenance hashes are over exact JSON bytes; preserve LF on checkout.
+artwork/flow/manifest.json text eol=lf
+artwork/flow/alpha-manifest.json text eol=lf
+artwork/flow/vehicle-floor-overrides.json text eol=lf
+artwork/flow/vehicle-crop-manifest.json text eol=lf
+artwork/flow/render-media-manifest.json text eol=lf

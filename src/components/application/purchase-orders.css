@@ -1,0 +1,71 @@
+.purchase-panel{display:flex;flex-direction:column;gap:14px;min-width:0}
+.purchase-head{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.purchase-head h2{font-size:22px;line-height:1.25;margin:0;font-weight:710;letter-spacing:-.025em}
+.purchase-head p{font-size:13px;line-height:1.4;color:var(--muted);margin:4px 0 0}
+.purchase-head button{flex:none;min-height:44px}
+.purchase-head button svg,.purchase-row-actions svg{width:16px;height:16px;flex:none}
+.purchase-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.purchase-summary>div{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:'title icon' 'count icon';align-items:center;gap:5px 9px;min-width:0;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:13px 15px}
+.purchase-summary svg{grid-area:icon;width:22px;height:22px;color:var(--primary)}
+.purchase-summary span{grid-area:title;font-size:13px;color:var(--muted);font-weight:550;line-height:1.3}
+.purchase-summary strong{grid-area:count;font-size:25px;line-height:1.1;font-weight:720;font-variant-numeric:tabular-nums}
+.purchase-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.purchase-controls .search{max-width:420px;flex:1 1 230px;min-width:0}
+.purchase-controls .ds-filter-tabs{max-width:100%;flex-wrap:wrap}
+.purchase-item-filter{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--pale);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13px;min-width:0}
+.purchase-item-filter span{min-width:0;overflow-wrap:anywhere}
+.purchase-item-filter button{min-height:40px;flex:none}
+.purchase-list{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden;min-width:0}
+.purchase-row{padding:13px 15px;min-width:0}
+.purchase-row+.purchase-row{border-top:1px solid var(--line)}
+.purchase-row-main{display:grid;grid-template-columns:minmax(170px,1.35fr) minmax(215px,1fr) minmax(96px,.7fr) auto;align-items:center;gap:12px;min-width:0}
+.purchase-row-identity{display:flex;flex-direction:column;align-items:start;gap:4px;min-width:0}
+.purchase-row-identity h3{font-size:15px;font-weight:670;line-height:1.35;overflow-wrap:anywhere;margin:0}
+.purchase-row-identity small{font-size:12px;line-height:1.4;color:var(--muted);overflow-wrap:anywhere}
+.purchase-status{font-size:11px;font-weight:650;line-height:1.3;padding:4px 7px;background:var(--soft);border-radius:5px;color:var(--muted)}
+.purchase-status[data-status=ordered],.purchase-status[data-status=partial]{background:var(--warning);color:var(--warning-foreground)}
+.purchase-status[data-status=received]{background:var(--pale);color:var(--primary)}
+.purchase-row-quantities,.purchase-form-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0;min-width:0}
+.purchase-row-quantities dt,.purchase-form-facts dt{font-size:11px;line-height:1.4;color:var(--muted)}
+.purchase-row-quantities dd,.purchase-form-facts dd{font-size:15px;line-height:1.35;font-weight:670;font-variant-numeric:tabular-nums;margin:2px 0 0;overflow-wrap:anywhere}
+.purchase-row-date{display:flex;align-items:start;gap:5px;min-width:0;font-size:12px;line-height:1.35;color:var(--muted)}
+.purchase-row-date svg{width:15px;height:15px;flex:none;color:var(--primary)}
+.purchase-overdue{display:block;font-size:11px;font-weight:650;color:var(--danger-foreground)}
+.purchase-row-actions{display:flex;flex-direction:column;align-items:stretch;gap:4px}
+.purchase-row-actions>button{min-height:40px;white-space:normal;height:auto;padding:7px 9px}
+.purchase-row-actions>button:last-child{font-size:12px}
+.purchase-history{margin-top:8px;padding:0;border:0;background:transparent}
+.purchase-history summary{font-size:12px;min-height:35px;padding:6px 0;color:var(--primary);cursor:pointer}
+.purchase-history ul{list-style:none;margin:3px 0 0;padding:8px 10px;border-radius:8px;background:var(--soft);display:flex;flex-direction:column;gap:7px}
+.purchase-history li{display:grid;gap:3px;overflow-wrap:anywhere;font-size:12px;line-height:1.4}
+.purchase-history li>div{display:flex;align-items:start;justify-content:space-between;gap:9px;flex-wrap:wrap}
+.purchase-history li small{font-size:11.5px;color:var(--muted)}
+.purchase-history li p{font-size:12px;color:var(--muted);margin:0}
+.purchase-empty{border:1px solid var(--line);border-radius:10px;background:var(--card);min-height:130px}
+.purchase-help{font-size:13px;color:var(--muted);line-height:1.4}
+.purchase-form-facts{grid-template-columns:repeat(auto-fit,minmax(82px,1fr));padding:12px;background:var(--soft);border:1px solid var(--line);border-radius:9px}
+.purchase-form-identity{display:flex;flex-direction:column;gap:4px;padding:11px 12px;background:var(--pale);border-radius:8px;min-width:0;overflow-wrap:anywhere}
+.purchase-form-identity small{font-size:12px;color:var(--muted)}
+.purchase-supplier-suggestions{display:flex;flex-direction:column;gap:5px}
+.purchase-supplier-suggestions small{color:var(--muted);font-size:12px}
+.purchase-supplier-suggestions>div{display:flex;flex-wrap:wrap;gap:6px}
+.purchase-supplier-suggestions button{white-space:normal;height:auto;min-height:40px;text-align:left}
+.purchase-stock-preview{padding:12px;border-radius:8px;background:var(--pale);color:var(--primary);font-size:13px;line-height:1.4}
+@media(max-width:1100px){.purchase-row-main{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.purchase-row-actions{flex-direction:row;justify-content:flex-end;flex-wrap:wrap}}
+@media(max-width:600px){
+ .purchase-head{flex-wrap:wrap;gap:8px}
+ .purchase-head h2{font-size:20px}
+ .purchase-summary>div{padding:10px;gap:3px}
+ .purchase-summary span{font-size:12px}
+ .purchase-summary strong{font-size:22px}
+ .purchase-summary svg{width:18px;height:18px}
+ .purchase-controls .search{max-width:none;flex:1 1 100%}
+ .purchase-controls .ds-filter-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+ .purchase-controls .ds-filter-tabs button{min-height:40px}
+ .purchase-row{padding:12px}
+ .purchase-row-main{grid-template-columns:minmax(0,1fr);gap:10px}
+ .purchase-row-quantities{border-block:1px solid var(--line);padding-block:8px}
+ .purchase-row-actions{justify-content:stretch}
+ .purchase-row-actions button{flex:1;min-height:44px}
+ .purchase-item-filter{flex-wrap:wrap}
+}

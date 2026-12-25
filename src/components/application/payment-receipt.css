@@ -1,0 +1,21 @@
+.payment-receipt-document{display:grid;gap:14px;padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--card);min-width:0;}
+.payment-receipt-brand{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding-bottom:12px;}
+.payment-receipt-brand .brand{flex:none;}.payment-receipt-brand .brand-mark{width:32px;height:32px;}.payment-receipt-brand .brand strong{font-size:14px;}
+.payment-receipt-brand>div{text-align:right;min-width:0;overflow-wrap:anywhere;}.payment-receipt-title h3{font-size:20px;letter-spacing:-.025em;margin:0 0 4px;color:var(--ink);}
+.payment-receipt-amount{display:grid;gap:6px;background:var(--pale);border-radius:9px;padding:15px;color:var(--primary);}
+.payment-receipt-amount span{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;}.payment-receipt-amount svg{width:17px;height:17px;flex:none;}
+.payment-receipt-amount strong{font-size:32px;line-height:1.1;letter-spacing:-.035em;overflow-wrap:anywhere;}
+.payment-receipt-amount[data-reversed=true]{background:var(--danger);color:var(--danger-foreground);}
+.payment-receipt-details{display:grid;gap:0;margin:0;}.payment-receipt-details>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line);}
+.payment-receipt-details dt{font-size:13px;color:var(--muted);}.payment-receipt-details dd{margin:0;text-align:right;font-size:14px;font-weight:620;overflow-wrap:anywhere;}
+.payment-receipt-document footer{font-size:12px;color:var(--muted);line-height:1.4;}.payment-receipt-reversed{font-size:13px;color:var(--danger-foreground);margin:0;}
+.payment-receipt-modal>.row{justify-content:flex-end;flex-wrap:wrap;}.payment-receipt-print{display:none;}
+@media(max-width:480px){.payment-receipt-document{padding:14px;gap:11px;}.payment-receipt-brand{align-items:flex-start;}.payment-receipt-brand .brand strong{display:none;}.payment-receipt-title h3{font-size:18px;}.payment-receipt-amount strong{font-size:28px;}.payment-receipt-details>div{grid-template-columns:1fr;gap:3px;padding:7px 0;}.payment-receipt-details dd{text-align:left;}.payment-receipt-modal>.row button{flex:1;}}
+@media print{
+ body[data-print=payment] #root{display:none!important;}
+ body[data-print=payment] .payment-receipt-print{display:block!important;color:#111;max-width:168mm;margin:0 auto;}
+ .payment-receipt-print .payment-receipt-document{border:1px solid #aaa;box-shadow:none;background:#fff;padding:15mm;gap:15px;break-inside:avoid;}
+ .payment-receipt-print .payment-receipt-amount{background:#fff;border:1px solid #aaa;color:#111;}
+ .payment-receipt-print .payment-receipt-amount[data-reversed=true],.payment-receipt-print .payment-receipt-reversed{color:#982727;}
+ .payment-receipt-print .payment-receipt-brand .brand strong{display:inline;}
+}

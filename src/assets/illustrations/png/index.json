@@ -1,0 +1,2991 @@
+{
+  "oil-filter": [
+    {
+      "file": "oil-filter-w128.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "file": "oil-filter-w256.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "file": "oil-filter-w512.png",
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "air-filter": [
+    {
+      "file": "air-filter-w128.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "file": "air-filter-w256.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "file": "air-filter-w512.png",
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "brake-pads": [
+    {
+      "file": "brake-pads-w128.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "file": "brake-pads-w256.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "file": "brake-pads-w512.png",
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "engine-oil": [
+    {
+      "file": "engine-oil-w128.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "file": "engine-oil-w256.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "file": "engine-oil-w512.png",
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "wheel": [
+    {
+      "file": "wheel-w128.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "file": "wheel-w256.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "file": "wheel-w512.png",
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "diagnostics": [
+    {
+      "file": "diagnostics-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "diagnostics-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "diagnostics-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "stat-yard": [
+    {
+      "file": "stat-yard-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "stat-yard-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "stat-yard-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "stat-late": [
+    {
+      "file": "stat-late-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "stat-late-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "stat-late-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "service-generic": [
+    {
+      "file": "service-generic-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "service-generic-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "service-generic-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "part-generic": [
+    {
+      "file": "part-generic-w128.png",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "file": "part-generic-w256.png",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "file": "part-generic-w512.png",
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "inspection": [
+    {
+      "file": "inspection-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "inspection-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "inspection-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "head-gasket": [
+    {
+      "file": "head-gasket-w128.png",
+      "width": 128,
+      "height": 106
+    },
+    {
+      "file": "head-gasket-w256.png",
+      "width": 256,
+      "height": 212
+    },
+    {
+      "file": "head-gasket-w512.png",
+      "width": 512,
+      "height": 424
+    }
+  ],
+  "piston": [
+    {
+      "file": "piston-w128.png",
+      "width": 128,
+      "height": 106
+    },
+    {
+      "file": "piston-w256.png",
+      "width": 256,
+      "height": 212
+    },
+    {
+      "file": "piston-w512.png",
+      "width": 512,
+      "height": 424
+    }
+  ],
+  "belt-tensioner": [
+    {
+      "file": "belt-tensioner-w128.png",
+      "width": 128,
+      "height": 106
+    },
+    {
+      "file": "belt-tensioner-w256.png",
+      "width": 256,
+      "height": 212
+    },
+    {
+      "file": "belt-tensioner-w512.png",
+      "width": 512,
+      "height": 424
+    }
+  ],
+  "fuel-pump-module": [
+    {
+      "file": "fuel-pump-module-w128.png",
+      "width": 128,
+      "height": 106
+    },
+    {
+      "file": "fuel-pump-module-w256.png",
+      "width": 256,
+      "height": 211
+    },
+    {
+      "file": "fuel-pump-module-w512.png",
+      "width": 512,
+      "height": 423
+    }
+  ],
+  "catalytic-converter": [
+    {
+      "file": "catalytic-converter-w128.png",
+      "width": 128,
+      "height": 106
+    },
+    {
+      "file": "catalytic-converter-w256.png",
+      "width": 256,
+      "height": 211
+    },
+    {
+      "file": "catalytic-converter-w512.png",
+      "width": 512,
+      "height": 423
+    }
+  ],
+  "muffler": [
+    {
+      "file": "muffler-w128.png",
+      "width": 128,
+      "height": 106
+    },
+    {
+      "file": "muffler-w256.png",
+      "width": 256,
+      "height": 211
+    },
+    {
+      "file": "muffler-w512.png",
+      "width": 512,
+      "height": 423
+    }
+  ],
+  "coolant-hose": [
+    {
+      "file": "coolant-hose-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "coolant-hose-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "coolant-hose-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "ac-compressor": [
+    {
+      "file": "ac-compressor-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "ac-compressor-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "ac-compressor-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "ac-condenser": [
+    {
+      "file": "ac-condenser-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "ac-condenser-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "ac-condenser-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "receiver-drier": [
+    {
+      "file": "receiver-drier-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "receiver-drier-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "receiver-drier-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "heater-core": [
+    {
+      "file": "heater-core-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "heater-core-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "heater-core-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "strut-top-mount": [
+    {
+      "file": "strut-top-mount-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "strut-top-mount-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "strut-top-mount-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "suspension-bushing": [
+    {
+      "file": "suspension-bushing-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "suspension-bushing-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "suspension-bushing-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "macpherson-assembly": [
+    {
+      "file": "macpherson-assembly-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "macpherson-assembly-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "macpherson-assembly-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "brake-drum": [
+    {
+      "file": "brake-drum-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "brake-drum-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "brake-drum-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "brake-shoes": [
+    {
+      "file": "brake-shoes-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "brake-shoes-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "brake-shoes-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "vehicle-body-hatch": [
+    {
+      "file": "vehicle-body-hatch-w128.png",
+      "width": 128,
+      "height": 66
+    },
+    {
+      "file": "vehicle-body-hatch-w256.png",
+      "width": 256,
+      "height": 131
+    },
+    {
+      "file": "vehicle-body-hatch-w512.png",
+      "width": 512,
+      "height": 263
+    },
+    {
+      "file": "vehicle-body-hatch-w768.png",
+      "width": 768,
+      "height": 394
+    }
+  ],
+  "vehicle-body-sedan": [
+    {
+      "file": "vehicle-body-sedan-w128.png",
+      "width": 128,
+      "height": 61
+    },
+    {
+      "file": "vehicle-body-sedan-w256.png",
+      "width": 256,
+      "height": 123
+    },
+    {
+      "file": "vehicle-body-sedan-w512.png",
+      "width": 512,
+      "height": 246
+    }
+  ],
+  "vehicle-body-suv": [
+    {
+      "file": "vehicle-body-suv-w128.png",
+      "width": 128,
+      "height": 66
+    },
+    {
+      "file": "vehicle-body-suv-w256.png",
+      "width": 256,
+      "height": 131
+    },
+    {
+      "file": "vehicle-body-suv-w512.png",
+      "width": 512,
+      "height": 263
+    }
+  ],
+  "vehicle-body-pickup": [
+    {
+      "file": "vehicle-body-pickup-w128.png",
+      "width": 128,
+      "height": 74
+    },
+    {
+      "file": "vehicle-body-pickup-w256.png",
+      "width": 256,
+      "height": 148
+    },
+    {
+      "file": "vehicle-body-pickup-w512.png",
+      "width": 512,
+      "height": 296
+    }
+  ],
+  "vehicle-body-van": [
+    {
+      "file": "vehicle-body-van-w128.png",
+      "width": 128,
+      "height": 74
+    },
+    {
+      "file": "vehicle-body-van-w256.png",
+      "width": 256,
+      "height": 147
+    },
+    {
+      "file": "vehicle-body-van-w512.png",
+      "width": 512,
+      "height": 294
+    },
+    {
+      "file": "vehicle-body-van-w768.png",
+      "width": 768,
+      "height": 442
+    }
+  ],
+  "vehicle-body-wagon": [
+    {
+      "file": "vehicle-body-wagon-w128.png",
+      "width": 128,
+      "height": 61
+    },
+    {
+      "file": "vehicle-body-wagon-w256.png",
+      "width": 256,
+      "height": 123
+    },
+    {
+      "file": "vehicle-body-wagon-w512.png",
+      "width": 512,
+      "height": 246
+    }
+  ],
+  "vehicle-body-motorcycle": [
+    {
+      "file": "vehicle-body-motorcycle-w128.png",
+      "width": 128,
+      "height": 107
+    },
+    {
+      "file": "vehicle-body-motorcycle-w256.png",
+      "width": 256,
+      "height": 213
+    },
+    {
+      "file": "vehicle-body-motorcycle-w512.png",
+      "width": 512,
+      "height": 426
+    }
+  ],
+  "vehicle-body-electric-hatch": [
+    {
+      "file": "vehicle-body-electric-hatch-w128.png",
+      "width": 128,
+      "height": 75
+    },
+    {
+      "file": "vehicle-body-electric-hatch-w256.png",
+      "width": 256,
+      "height": 150
+    },
+    {
+      "file": "vehicle-body-electric-hatch-w512.png",
+      "width": 512,
+      "height": 300
+    }
+  ],
+  "vehicle-body-crossover": [
+    {
+      "file": "vehicle-body-crossover-w128.png",
+      "width": 128,
+      "height": 71
+    },
+    {
+      "file": "vehicle-body-crossover-w256.png",
+      "width": 256,
+      "height": 142
+    },
+    {
+      "file": "vehicle-body-crossover-w512.png",
+      "width": 512,
+      "height": 285
+    }
+  ],
+  "vehicle-body-minivan": [
+    {
+      "file": "vehicle-body-minivan-w128.png",
+      "width": 128,
+      "height": 66
+    },
+    {
+      "file": "vehicle-body-minivan-w256.png",
+      "width": 256,
+      "height": 133
+    },
+    {
+      "file": "vehicle-body-minivan-w512.png",
+      "width": 512,
+      "height": 266
+    }
+  ],
+  "vehicle-body-classic-compact": [
+    {
+      "file": "vehicle-body-classic-compact-w128.png",
+      "width": 128,
+      "height": 70
+    },
+    {
+      "file": "vehicle-body-classic-compact-w256.png",
+      "width": 256,
+      "height": 139
+    },
+    {
+      "file": "vehicle-body-classic-compact-w512.png",
+      "width": 512,
+      "height": 279
+    }
+  ],
+  "battery": [
+    {
+      "file": "battery-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "battery-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "battery-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "alternator": [
+    {
+      "file": "alternator-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "alternator-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "alternator-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "starter": [
+    {
+      "file": "starter-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "starter-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "starter-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "brake-rotor": [
+    {
+      "file": "brake-rotor-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "brake-rotor-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "brake-rotor-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "fuel-filter": [
+    {
+      "file": "fuel-filter-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "fuel-filter-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "fuel-filter-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "cabin-filter": [
+    {
+      "file": "cabin-filter-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "cabin-filter-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "cabin-filter-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "radiator": [
+    {
+      "file": "radiator-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "radiator-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "radiator-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "thermostat": [
+    {
+      "file": "thermostat-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "thermostat-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "thermostat-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "water-pump": [
+    {
+      "file": "water-pump-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "water-pump-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "water-pump-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "oxygen-sensor": [
+    {
+      "file": "oxygen-sensor-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "oxygen-sensor-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "oxygen-sensor-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "oil-change": [
+    {
+      "file": "oil-change-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "oil-change-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "oil-change-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "wheel-balancing": [
+    {
+      "file": "wheel-balancing-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "wheel-balancing-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "wheel-balancing-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "tire-change": [
+    {
+      "file": "tire-change-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "tire-change-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "tire-change-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "alignment": [
+    {
+      "file": "alignment-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "alignment-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "alignment-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "brakes": [
+    {
+      "file": "brakes-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "brakes-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "brakes-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "cooling-service": [
+    {
+      "file": "cooling-service-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "cooling-service-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "cooling-service-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "air-conditioning": [
+    {
+      "file": "air-conditioning-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "air-conditioning-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "air-conditioning-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "electrical": [
+    {
+      "file": "electrical-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "electrical-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "electrical-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "polishing": [
+    {
+      "file": "polishing-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "polishing-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "polishing-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "steering-rack": [
+    {
+      "file": "steering-rack-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "steering-rack-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "steering-rack-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "clutch-kit": [
+    {
+      "file": "clutch-kit-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "clutch-kit-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "clutch-kit-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "ignition-coil": [
+    {
+      "file": "ignition-coil-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "ignition-coil-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "ignition-coil-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "wiper-blades": [
+    {
+      "file": "wiper-blades-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "wiper-blades-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "wiper-blades-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "automotive-relay": [
+    {
+      "file": "automotive-relay-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "automotive-relay-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "automotive-relay-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "blade-fuses": [
+    {
+      "file": "blade-fuses-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "blade-fuses-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "blade-fuses-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "ev-ac-compressor": [
+    {
+      "file": "ev-ac-compressor-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "ev-ac-compressor-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "ev-ac-compressor-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "ev-inverter": [
+    {
+      "file": "ev-inverter-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "ev-inverter-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "ev-inverter-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "ev-drive-module": [
+    {
+      "file": "ev-drive-module-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "ev-drive-module-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "ev-drive-module-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "hybrid-battery-module": [
+    {
+      "file": "hybrid-battery-module-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "hybrid-battery-module-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "hybrid-battery-module-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "visual-group-fiat-novo-uno": [
+    {
+      "file": "visual-group-fiat-novo-uno-w128.png",
+      "width": 128,
+      "height": 74
+    },
+    {
+      "file": "visual-group-fiat-novo-uno-w256.png",
+      "width": 256,
+      "height": 148
+    },
+    {
+      "file": "visual-group-fiat-novo-uno-w512.png",
+      "width": 512,
+      "height": 297
+    },
+    {
+      "file": "visual-group-fiat-novo-uno-w768.png",
+      "width": 768,
+      "height": 445
+    }
+  ],
+  "visual-group-fiat-mobi-2017": [
+    {
+      "file": "visual-group-fiat-mobi-2017-w128.png",
+      "width": 128,
+      "height": 76
+    },
+    {
+      "file": "visual-group-fiat-mobi-2017-w256.png",
+      "width": 256,
+      "height": 152
+    },
+    {
+      "file": "visual-group-fiat-mobi-2017-w512.png",
+      "width": 512,
+      "height": 303
+    },
+    {
+      "file": "visual-group-fiat-mobi-2017-w768.png",
+      "width": 768,
+      "height": 455
+    }
+  ],
+  "visual-group-fiat-argo": [
+    {
+      "file": "visual-group-fiat-argo-w128.png",
+      "width": 128,
+      "height": 72
+    },
+    {
+      "file": "visual-group-fiat-argo-w256.png",
+      "width": 256,
+      "height": 144
+    },
+    {
+      "file": "visual-group-fiat-argo-w512.png",
+      "width": 512,
+      "height": 289
+    },
+    {
+      "file": "visual-group-fiat-argo-w768.png",
+      "width": 768,
+      "height": 433
+    }
+  ],
+  "visual-group-fiat-cronos": [
+    {
+      "file": "visual-group-fiat-cronos-w128.png",
+      "width": 128,
+      "height": 75
+    },
+    {
+      "file": "visual-group-fiat-cronos-w256.png",
+      "width": 256,
+      "height": 149
+    },
+    {
+      "file": "visual-group-fiat-cronos-w512.png",
+      "width": 512,
+      "height": 299
+    },
+    {
+      "file": "visual-group-fiat-cronos-w768.png",
+      "width": 768,
+      "height": 448
+    }
+  ],
+  "visual-group-fiat-2021": [
+    {
+      "file": "visual-group-fiat-2021-w128.png",
+      "width": 128,
+      "height": 74
+    },
+    {
+      "file": "visual-group-fiat-2021-w256.png",
+      "width": 256,
+      "height": 148
+    },
+    {
+      "file": "visual-group-fiat-2021-w512.png",
+      "width": 512,
+      "height": 297
+    },
+    {
+      "file": "visual-group-fiat-2021-w768.png",
+      "width": 768,
+      "height": 445
+    }
+  ],
+  "visual-group-fiat-toro-original": [
+    {
+      "file": "visual-group-fiat-toro-original-w128.png",
+      "width": 128,
+      "height": 76
+    },
+    {
+      "file": "visual-group-fiat-toro-original-w256.png",
+      "width": 256,
+      "height": 153
+    },
+    {
+      "file": "visual-group-fiat-toro-original-w512.png",
+      "width": 512,
+      "height": 306
+    },
+    {
+      "file": "visual-group-fiat-toro-original-w768.png",
+      "width": 768,
+      "height": 459
+    }
+  ],
+  "visual-group-chevrolet-celta-2015": [
+    {
+      "file": "visual-group-chevrolet-celta-2015-w128.png",
+      "width": 128,
+      "height": 80
+    },
+    {
+      "file": "visual-group-chevrolet-celta-2015-w256.png",
+      "width": 256,
+      "height": 160
+    },
+    {
+      "file": "visual-group-chevrolet-celta-2015-w512.png",
+      "width": 512,
+      "height": 320
+    },
+    {
+      "file": "visual-group-chevrolet-celta-2015-w768.png",
+      "width": 768,
+      "height": 480
+    }
+  ],
+  "visual-group-chevrolet-onix-g1": [
+    {
+      "file": "visual-group-chevrolet-onix-g1-w128.png",
+      "width": 128,
+      "height": 76
+    },
+    {
+      "file": "visual-group-chevrolet-onix-g1-w256.png",
+      "width": 256,
+      "height": 152
+    },
+    {
+      "file": "visual-group-chevrolet-onix-g1-w512.png",
+      "width": 512,
+      "height": 303
+    },
+    {
+      "file": "visual-group-chevrolet-onix-g1-w768.png",
+      "width": 768,
+      "height": 455
+    }
+  ],
+  "visual-group-chevrolet-prisma-2015": [
+    {
+      "file": "visual-group-chevrolet-prisma-2015-w128.png",
+      "width": 128,
+      "height": 75
+    },
+    {
+      "file": "visual-group-chevrolet-prisma-2015-w256.png",
+      "width": 256,
+      "height": 149
+    },
+    {
+      "file": "visual-group-chevrolet-prisma-2015-w512.png",
+      "width": 512,
+      "height": 299
+    },
+    {
+      "file": "visual-group-chevrolet-prisma-2015-w768.png",
+      "width": 768,
+      "height": 448
+    }
+  ],
+  "visual-group-chevrolet-tracker-2021": [
+    {
+      "file": "visual-group-chevrolet-tracker-2021-w128.png",
+      "width": 128,
+      "height": 74
+    },
+    {
+      "file": "visual-group-chevrolet-tracker-2021-w256.png",
+      "width": 256,
+      "height": 148
+    },
+    {
+      "file": "visual-group-chevrolet-tracker-2021-w512.png",
+      "width": 512,
+      "height": 295
+    },
+    {
+      "file": "visual-group-chevrolet-tracker-2021-w768.png",
+      "width": 768,
+      "height": 443
+    }
+  ],
+  "visual-group-chevrolet-s10-2018": [
+    {
+      "file": "visual-group-chevrolet-s10-2018-w128.png",
+      "width": 128,
+      "height": 76
+    },
+    {
+      "file": "visual-group-chevrolet-s10-2018-w256.png",
+      "width": 256,
+      "height": 151
+    },
+    {
+      "file": "visual-group-chevrolet-s10-2018-w512.png",
+      "width": 512,
+      "height": 302
+    },
+    {
+      "file": "visual-group-chevrolet-s10-2018-w768.png",
+      "width": 768,
+      "height": 454
+    }
+  ],
+  "visual-group-volkswagen-classico": [
+    {
+      "file": "visual-group-volkswagen-classico-w128.png",
+      "width": 128,
+      "height": 71
+    },
+    {
+      "file": "visual-group-volkswagen-classico-w256.png",
+      "width": 256,
+      "height": 142
+    },
+    {
+      "file": "visual-group-volkswagen-classico-w512.png",
+      "width": 512,
+      "height": 284
+    },
+    {
+      "file": "visual-group-volkswagen-classico-w768.png",
+      "width": 768,
+      "height": 427
+    }
+  ],
+  "visual-group-volkswagen-kombi-1995": [
+    {
+      "file": "visual-group-volkswagen-kombi-1995-w128.png",
+      "width": 128,
+      "height": 82
+    },
+    {
+      "file": "visual-group-volkswagen-kombi-1995-w256.png",
+      "width": 256,
+      "height": 164
+    },
+    {
+      "file": "visual-group-volkswagen-kombi-1995-w512.png",
+      "width": 512,
+      "height": 327
+    },
+    {
+      "file": "visual-group-volkswagen-kombi-1995-w768.png",
+      "width": 768,
+      "height": 491
+    }
+  ],
+  "visual-group-volkswagen-g1": [
+    {
+      "file": "visual-group-volkswagen-g1-w128.png",
+      "width": 128,
+      "height": 65
+    },
+    {
+      "file": "visual-group-volkswagen-g1-w256.png",
+      "width": 256,
+      "height": 131
+    },
+    {
+      "file": "visual-group-volkswagen-g1-w512.png",
+      "width": 512,
+      "height": 262
+    },
+    {
+      "file": "visual-group-volkswagen-g1-w768.png",
+      "width": 768,
+      "height": 392
+    }
+  ],
+  "visual-group-volkswagen-brasilia-1978": [
+    {
+      "file": "visual-group-volkswagen-brasilia-1978-w128.png",
+      "width": 128,
+      "height": 68
+    },
+    {
+      "file": "visual-group-volkswagen-brasilia-1978-w256.png",
+      "width": 256,
+      "height": 135
+    },
+    {
+      "file": "visual-group-volkswagen-brasilia-1978-w512.png",
+      "width": 512,
+      "height": 271
+    },
+    {
+      "file": "visual-group-volkswagen-brasilia-1978-w768.png",
+      "width": 768,
+      "height": 406
+    }
+  ],
+  "visual-group-chevrolet-corsa-b": [
+    {
+      "file": "visual-group-chevrolet-corsa-b-w128.png",
+      "width": 128,
+      "height": 75
+    },
+    {
+      "file": "visual-group-chevrolet-corsa-b-w256.png",
+      "width": 256,
+      "height": 150
+    },
+    {
+      "file": "visual-group-chevrolet-corsa-b-w512.png",
+      "width": 512,
+      "height": 299
+    },
+    {
+      "file": "visual-group-chevrolet-corsa-b-w768.png",
+      "width": 768,
+      "height": 449
+    }
+  ],
+  "visual-group-chevrolet-chevette-1987": [
+    {
+      "file": "visual-group-chevrolet-chevette-1987-w128.png",
+      "width": 128,
+      "height": 66
+    },
+    {
+      "file": "visual-group-chevrolet-chevette-1987-w256.png",
+      "width": 256,
+      "height": 132
+    },
+    {
+      "file": "visual-group-chevrolet-chevette-1987-w512.png",
+      "width": 512,
+      "height": 265
+    },
+    {
+      "file": "visual-group-chevrolet-chevette-1987-w768.png",
+      "width": 768,
+      "height": 397
+    }
+  ],
+  "visual-group-honda-civic-g10-sedan": [
+    {
+      "file": "visual-group-honda-civic-g10-sedan-w128.png",
+      "width": 128,
+      "height": 64
+    },
+    {
+      "file": "visual-group-honda-civic-g10-sedan-w256.png",
+      "width": 256,
+      "height": 128
+    },
+    {
+      "file": "visual-group-honda-civic-g10-sedan-w512.png",
+      "width": 512,
+      "height": 257
+    },
+    {
+      "file": "visual-group-honda-civic-g10-sedan-w768.png",
+      "width": 768,
+      "height": 385
+    }
+  ],
+  "visual-group-honda-fit-2020": [
+    {
+      "file": "visual-group-honda-fit-2020-w128.png",
+      "width": 128,
+      "height": 76
+    },
+    {
+      "file": "visual-group-honda-fit-2020-w256.png",
+      "width": 256,
+      "height": 152
+    },
+    {
+      "file": "visual-group-honda-fit-2020-w512.png",
+      "width": 512,
+      "height": 304
+    },
+    {
+      "file": "visual-group-honda-fit-2020-w768.png",
+      "width": 768,
+      "height": 456
+    }
+  ],
+  "visual-group-hyundai-hb20-g1": [
+    {
+      "file": "visual-group-hyundai-hb20-g1-w128.png",
+      "width": 128,
+      "height": 73
+    },
+    {
+      "file": "visual-group-hyundai-hb20-g1-w256.png",
+      "width": 256,
+      "height": 147
+    },
+    {
+      "file": "visual-group-hyundai-hb20-g1-w512.png",
+      "width": 512,
+      "height": 293
+    },
+    {
+      "file": "visual-group-hyundai-hb20-g1-w768.png",
+      "width": 768,
+      "height": 440
+    }
+  ],
+  "axial-tie-rod": [
+    {
+      "file": "axial-tie-rod-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "axial-tie-rod-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "axial-tie-rod-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "ball-joint": [
+    {
+      "file": "ball-joint-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "ball-joint-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "ball-joint-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "brake-master-cylinder": [
+    {
+      "file": "brake-master-cylinder-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "brake-master-cylinder-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "brake-master-cylinder-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "control-arm": [
+    {
+      "file": "control-arm-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "control-arm-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "control-arm-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "map-sensor": [
+    {
+      "file": "map-sensor-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "map-sensor-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "map-sensor-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "shock-absorber": [
+    {
+      "file": "shock-absorber-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "shock-absorber-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "shock-absorber-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "stabilizer-link": [
+    {
+      "file": "stabilizer-link-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "stabilizer-link-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "stabilizer-link-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "tie-rod-end": [
+    {
+      "file": "tie-rod-end-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "tie-rod-end-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "tie-rod-end-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "wheel-cylinder": [
+    {
+      "file": "wheel-cylinder-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "wheel-cylinder-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "wheel-cylinder-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "wheel-hub-bearing": [
+    {
+      "file": "wheel-hub-bearing-w128.png",
+      "width": 128,
+      "height": 96
+    },
+    {
+      "file": "wheel-hub-bearing-w256.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "file": "wheel-hub-bearing-w512.png",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "visual-group-fiat-uno-mille-2006": [
+    {
+      "file": "visual-group-fiat-uno-mille-2006-w128.png",
+      "width": 128,
+      "height": 78
+    },
+    {
+      "file": "visual-group-fiat-uno-mille-2006-w256.png",
+      "width": 256,
+      "height": 156
+    },
+    {
+      "file": "visual-group-fiat-uno-mille-2006-w512.png",
+      "width": 512,
+      "height": 313
+    },
+    {
+      "file": "visual-group-fiat-uno-mille-2006-w768.png",
+      "width": 768,
+      "height": 469
+    }
+  ],
+  "visual-group-fiat-1996": [
+    {
+      "file": "visual-group-fiat-1996-w128.png",
+      "width": 128,
+      "height": 77
+    },
+    {
+      "file": "visual-group-fiat-1996-w256.png",
+      "width": 256,
+      "height": 154
+    },
+    {
+      "file": "visual-group-fiat-1996-w512.png",
+      "width": 512,
+      "height": 308
+    },
+    {
+      "file": "visual-group-fiat-1996-w768.png",
+      "width": 768,
+      "height": 462
+    }
+  ],
+  "visual-group-fiat-siena-2009": [
+    {
+      "file": "visual-group-fiat-siena-2009-w128.png",
+      "width": 128,
+      "height": 74
+    },
+    {
+      "file": "visual-group-fiat-siena-2009-w256.png",
+      "width": 256,
+      "height": 148
+    },
+    {
+      "file": "visual-group-fiat-siena-2009-w512.png",
+      "width": 512,
+      "height": 296
+    },
+    {
+      "file": "visual-group-fiat-siena-2009-w768.png",
+      "width": 768,
+      "height": 444
+    }
+  ],
+  "visual-group-fiat-strada-2013": [
+    {
+      "file": "visual-group-fiat-strada-2013-w128.png",
+      "width": 128,
+      "height": 75
+    },
+    {
+      "file": "visual-group-fiat-strada-2013-w256.png",
+      "width": 256,
+      "height": 151
+    },
+    {
+      "file": "visual-group-fiat-strada-2013-w512.png",
+      "width": 512,
+      "height": 302
+    },
+    {
+      "file": "visual-group-fiat-strada-2013-w768.png",
+      "width": 768,
+      "height": 453
+    }
+  ],
+  "visual-group-chevrolet-classic-2012": [
+    {
+      "file": "visual-group-chevrolet-classic-2012-w128.png",
+      "width": 128,
+      "height": 67
+    },
+    {
+      "file": "visual-group-chevrolet-classic-2012-w256.png",
+      "width": 256,
+      "height": 135
+    },
+    {
+      "file": "visual-group-chevrolet-classic-2012-w512.png",
+      "width": 512,
+      "height": 269
+    },
+    {
+      "file": "visual-group-chevrolet-classic-2012-w768.png",
+      "width": 768,
+      "height": 404
+    }
+  ],
+  "visual-group-chevrolet-spin-2015": [
+    {
+      "file": "visual-group-chevrolet-spin-2015-w128.png",
+      "width": 128,
+      "height": 77
+    },
+    {
+      "file": "visual-group-chevrolet-spin-2015-w256.png",
+      "width": 256,
+      "height": 153
+    },
+    {
+      "file": "visual-group-chevrolet-spin-2015-w512.png",
+      "width": 512,
+      "height": 307
+    },
+    {
+      "file": "visual-group-chevrolet-spin-2015-w768.png",
+      "width": 768,
+      "height": 460
+    }
+  ],
+  "visual-group-volkswagen-g2-1994": [
+    {
+      "file": "visual-group-volkswagen-g2-1994-w128.png",
+      "width": 128,
+      "height": 68
+    },
+    {
+      "file": "visual-group-volkswagen-g2-1994-w256.png",
+      "width": 256,
+      "height": 137
+    },
+    {
+      "file": "visual-group-volkswagen-g2-1994-w512.png",
+      "width": 512,
+      "height": 274
+    },
+    {
+      "file": "visual-group-volkswagen-g2-1994-w768.png",
+      "width": 768,
+      "height": 411
+    }
+  ],
+  "visual-group-volkswagen-g5": [
+    {
+      "file": "visual-group-volkswagen-g5-w128.png",
+      "width": 128,
+      "height": 74
+    },
+    {
+      "file": "visual-group-volkswagen-g5-w256.png",
+      "width": 256,
+      "height": 149
+    },
+    {
+      "file": "visual-group-volkswagen-g5-w512.png",
+      "width": 512,
+      "height": 298
+    },
+    {
+      "file": "visual-group-volkswagen-g5-w768.png",
+      "width": 768,
+      "height": 447
+    }
+  ],
+  "visual-group-volkswagen-saveiro-g5-cabine-simples": [
+    {
+      "file": "visual-group-volkswagen-saveiro-g5-cabine-simples-w128.png",
+      "width": 128,
+      "height": 74
+    },
+    {
+      "file": "visual-group-volkswagen-saveiro-g5-cabine-simples-w256.png",
+      "width": 256,
+      "height": 147
+    },
+    {
+      "file": "visual-group-volkswagen-saveiro-g5-cabine-simples-w512.png",
+      "width": 512,
+      "height": 294
+    },
+    {
+      "file": "visual-group-volkswagen-saveiro-g5-cabine-simples-w768.png",
+      "width": 768,
+      "height": 442
+    }
+  ],
+  "visual-group-volkswagen-polo-2018": [
+    {
+      "file": "visual-group-volkswagen-polo-2018-w128.png",
+      "width": 128,
+      "height": 73
+    },
+    {
+      "file": "visual-group-volkswagen-polo-2018-w256.png",
+      "width": 256,
+      "height": 146
+    },
+    {
+      "file": "visual-group-volkswagen-polo-2018-w512.png",
+      "width": 512,
+      "height": 292
+    },
+    {
+      "file": "visual-group-volkswagen-polo-2018-w768.png",
+      "width": 768,
+      "height": 437
+    }
+  ],
+  "visual-group-volkswagen-voyage-g5": [
+    {
+      "file": "visual-group-volkswagen-voyage-g5-w128.png",
+      "width": 128,
+      "height": 70
+    },
+    {
+      "file": "visual-group-volkswagen-voyage-g5-w256.png",
+      "width": 256,
+      "height": 139
+    },
+    {
+      "file": "visual-group-volkswagen-voyage-g5-w512.png",
+      "width": 512,
+      "height": 278
+    },
+    {
+      "file": "visual-group-volkswagen-voyage-g5-w768.png",
+      "width": 768,
+      "height": 417
+    }
+  ],
+  "visual-group-volkswagen-fox-2009": [
+    {
+      "file": "visual-group-volkswagen-fox-2009-w128.png",
+      "width": 128,
+      "height": 76
+    },
+    {
+      "file": "visual-group-volkswagen-fox-2009-w256.png",
+      "width": 256,
+      "height": 153
+    },
+    {
+      "file": "visual-group-volkswagen-fox-2009-w512.png",
+      "width": 512,
+      "height": 305
+    },
+    {
+      "file": "visual-group-volkswagen-fox-2009-w768.png",
+      "width": 768,
+      "height": 458
+    }
+  ],
+  "visual-group-renault-sandero-2015": [
+    {
+      "file": "visual-group-renault-sandero-2015-w128.png",
+      "width": 128,
+      "height": 78
+    },
+    {
+      "file": "visual-group-renault-sandero-2015-w256.png",
+      "width": 256,
+      "height": 156
+    },
+    {
+      "file": "visual-group-renault-sandero-2015-w512.png",
+      "width": 512,
+      "height": 311
+    },
+    {
+      "file": "visual-group-renault-sandero-2015-w768.png",
+      "width": 768,
+      "height": 467
+    }
+  ],
+  "visual-group-renault-logan-2015": [
+    {
+      "file": "visual-group-renault-logan-2015-w128.png",
+      "width": 128,
+      "height": 75
+    },
+    {
+      "file": "visual-group-renault-logan-2015-w256.png",
+      "width": 256,
+      "height": 151
+    },
+    {
+      "file": "visual-group-renault-logan-2015-w512.png",
+      "width": 512,
+      "height": 301
+    },
+    {
+      "file": "visual-group-renault-logan-2015-w768.png",
+      "width": 768,
+      "height": 452
+    }
+  ],
+  "visual-group-renault-kwid-2018": [
+    {
+      "file": "visual-group-renault-kwid-2018-w128.png",
+      "width": 128,
+      "height": 77
+    },
+    {
+      "file": "visual-group-renault-kwid-2018-w256.png",
+      "width": 256,
+      "height": 154
+    },
+    {
+      "file": "visual-group-renault-kwid-2018-w512.png",
+      "width": 512,
+      "height": 309
+    },
+    {
+      "file": "visual-group-renault-kwid-2018-w768.png",
+      "width": 768,
+      "height": 463
+    }
+  ],
+  "visual-group-renault-duster-2011": [
+    {
+      "file": "visual-group-renault-duster-2011-w128.png",
+      "width": 128,
+      "height": 73
+    },
+    {
+      "file": "visual-group-renault-duster-2011-w256.png",
+      "width": 256,
+      "height": 146
+    },
+    {
+      "file": "visual-group-renault-duster-2011-w512.png",
+      "width": 512,
+      "height": 292
+    },
+    {
+      "file": "visual-group-renault-duster-2011-w768.png",
+      "width": 768,
+      "height": 438
+    }
+  ],
+  "visual-group-renault-oroch-2016": [
+    {
+      "file": "visual-group-renault-oroch-2016-w128.png",
+      "width": 128,
+      "height": 75
+    },
+    {
+      "file": "visual-group-renault-oroch-2016-w256.png",
+      "width": 256,
+      "height": 150
+    },
+    {
+      "file": "visual-group-renault-oroch-2016-w512.png",
+      "width": 512,
+      "height": 301
+    },
+    {
+      "file": "visual-group-renault-oroch-2016-w768.png",
+      "width": 768,
+      "height": 451
+    }
+  ],
+  "cv-joint-inner": [
+    {
+      "file": "cv-joint-inner-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "cv-joint-inner-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "cv-joint-inner-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "drive-shaft": [
+    {
+      "file": "drive-shaft-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "drive-shaft-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "drive-shaft-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "brake-caliper": [
+    {
+      "file": "brake-caliper-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "brake-caliper-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "brake-caliper-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "brake-hose": [
+    {
+      "file": "brake-hose-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "brake-hose-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "brake-hose-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "maf-sensor": [
+    {
+      "file": "maf-sensor-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "maf-sensor-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "maf-sensor-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "throttle-body": [
+    {
+      "file": "throttle-body-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "throttle-body-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "throttle-body-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "fuel-injector": [
+    {
+      "file": "fuel-injector-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "fuel-injector-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "fuel-injector-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "fuel-rail": [
+    {
+      "file": "fuel-rail-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "fuel-rail-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "fuel-rail-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "h4-bulb": [
+    {
+      "file": "h4-bulb-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "h4-bulb-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "h4-bulb-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "visual-group-ford-fiesta-2005": [
+    {
+      "file": "visual-group-ford-fiesta-2005-w128.png",
+      "width": 128,
+      "height": 80
+    },
+    {
+      "file": "visual-group-ford-fiesta-2005-w256.png",
+      "width": 256,
+      "height": 160
+    },
+    {
+      "file": "visual-group-ford-fiesta-2005-w512.png",
+      "width": 512,
+      "height": 320
+    },
+    {
+      "file": "visual-group-ford-fiesta-2005-w768.png",
+      "width": 768,
+      "height": 479
+    }
+  ],
+  "visual-group-ford-new-fiesta": [
+    {
+      "file": "visual-group-ford-new-fiesta-w128.png",
+      "width": 128,
+      "height": 77
+    },
+    {
+      "file": "visual-group-ford-new-fiesta-w256.png",
+      "width": 256,
+      "height": 154
+    },
+    {
+      "file": "visual-group-ford-new-fiesta-w512.png",
+      "width": 512,
+      "height": 308
+    },
+    {
+      "file": "visual-group-ford-new-fiesta-w768.png",
+      "width": 768,
+      "height": 462
+    }
+  ],
+  "visual-group-ford-ka-original": [
+    {
+      "file": "visual-group-ford-ka-original-w128.png",
+      "width": 128,
+      "height": 78
+    },
+    {
+      "file": "visual-group-ford-ka-original-w256.png",
+      "width": 256,
+      "height": 157
+    },
+    {
+      "file": "visual-group-ford-ka-original-w512.png",
+      "width": 512,
+      "height": 313
+    },
+    {
+      "file": "visual-group-ford-ka-original-w768.png",
+      "width": 768,
+      "height": 470
+    }
+  ],
+  "visual-group-ford-ka-2015": [
+    {
+      "file": "visual-group-ford-ka-2015-w128.png",
+      "width": 128,
+      "height": 79
+    },
+    {
+      "file": "visual-group-ford-ka-2015-w256.png",
+      "width": 256,
+      "height": 158
+    },
+    {
+      "file": "visual-group-ford-ka-2015-w512.png",
+      "width": 512,
+      "height": 317
+    },
+    {
+      "file": "visual-group-ford-ka-2015-w768.png",
+      "width": 768,
+      "height": 475
+    }
+  ],
+  "visual-group-ford-ecosport-2013": [
+    {
+      "file": "visual-group-ford-ecosport-2013-w128.png",
+      "width": 128,
+      "height": 80
+    },
+    {
+      "file": "visual-group-ford-ecosport-2013-w256.png",
+      "width": 256,
+      "height": 159
+    },
+    {
+      "file": "visual-group-ford-ecosport-2013-w512.png",
+      "width": 512,
+      "height": 319
+    },
+    {
+      "file": "visual-group-ford-ecosport-2013-w768.png",
+      "width": 768,
+      "height": 478
+    }
+  ],
+  "visual-group-byd-dolphin-mini": [
+    {
+      "file": "visual-group-byd-dolphin-mini-w128.png",
+      "width": 128,
+      "height": 70
+    },
+    {
+      "file": "visual-group-byd-dolphin-mini-w256.png",
+      "width": 256,
+      "height": 139
+    },
+    {
+      "file": "visual-group-byd-dolphin-mini-w512.png",
+      "width": 512,
+      "height": 279
+    },
+    {
+      "file": "visual-group-byd-dolphin-mini-w768.png",
+      "width": 768,
+      "height": 418
+    }
+  ],
+  "visual-group-byd-dolphin": [
+    {
+      "file": "visual-group-byd-dolphin-w128.png",
+      "width": 128,
+      "height": 70
+    },
+    {
+      "file": "visual-group-byd-dolphin-w256.png",
+      "width": 256,
+      "height": 139
+    },
+    {
+      "file": "visual-group-byd-dolphin-w512.png",
+      "width": 512,
+      "height": 278
+    },
+    {
+      "file": "visual-group-byd-dolphin-w768.png",
+      "width": 768,
+      "height": 417
+    }
+  ],
+  "visual-group-byd-song-plus-reference": [
+    {
+      "file": "visual-group-byd-song-plus-reference-w128.png",
+      "width": 128,
+      "height": 67
+    },
+    {
+      "file": "visual-group-byd-song-plus-reference-w256.png",
+      "width": 256,
+      "height": 135
+    },
+    {
+      "file": "visual-group-byd-song-plus-reference-w512.png",
+      "width": 512,
+      "height": 270
+    },
+    {
+      "file": "visual-group-byd-song-plus-reference-w768.png",
+      "width": 768,
+      "height": 405
+    }
+  ],
+  "visual-group-byd-song-pro-reference": [
+    {
+      "file": "visual-group-byd-song-pro-reference-w128.png",
+      "width": 128,
+      "height": 69
+    },
+    {
+      "file": "visual-group-byd-song-pro-reference-w256.png",
+      "width": 256,
+      "height": 138
+    },
+    {
+      "file": "visual-group-byd-song-pro-reference-w512.png",
+      "width": 512,
+      "height": 277
+    },
+    {
+      "file": "visual-group-byd-song-pro-reference-w768.png",
+      "width": 768,
+      "height": 415
+    }
+  ],
+  "visual-group-gwm-haval-h6-2024": [
+    {
+      "file": "visual-group-gwm-haval-h6-2024-w128.png",
+      "width": 128,
+      "height": 66
+    },
+    {
+      "file": "visual-group-gwm-haval-h6-2024-w256.png",
+      "width": 256,
+      "height": 132
+    },
+    {
+      "file": "visual-group-gwm-haval-h6-2024-w512.png",
+      "width": 512,
+      "height": 265
+    },
+    {
+      "file": "visual-group-gwm-haval-h6-2024-w768.png",
+      "width": 768,
+      "height": 397
+    }
+  ],
+  "visual-group-gwm-ora-03": [
+    {
+      "file": "visual-group-gwm-ora-03-w128.png",
+      "width": 128,
+      "height": 69
+    },
+    {
+      "file": "visual-group-gwm-ora-03-w256.png",
+      "width": 256,
+      "height": 137
+    },
+    {
+      "file": "visual-group-gwm-ora-03-w512.png",
+      "width": 512,
+      "height": 275
+    },
+    {
+      "file": "visual-group-gwm-ora-03-w768.png",
+      "width": 768,
+      "height": 412
+    }
+  ],
+  "visual-group-toyota-corolla-my20": [
+    {
+      "file": "visual-group-toyota-corolla-my20-w128.png",
+      "width": 128,
+      "height": 62
+    },
+    {
+      "file": "visual-group-toyota-corolla-my20-w256.png",
+      "width": 256,
+      "height": 124
+    },
+    {
+      "file": "visual-group-toyota-corolla-my20-w512.png",
+      "width": 512,
+      "height": 249
+    },
+    {
+      "file": "visual-group-toyota-corolla-my20-w768.png",
+      "width": 768,
+      "height": 373
+    }
+  ],
+  "visual-group-hyundai-creta-g1": [
+    {
+      "file": "visual-group-hyundai-creta-g1-w128.png",
+      "width": 128,
+      "height": 71
+    },
+    {
+      "file": "visual-group-hyundai-creta-g1-w256.png",
+      "width": 256,
+      "height": 143
+    },
+    {
+      "file": "visual-group-hyundai-creta-g1-w512.png",
+      "width": 512,
+      "height": 286
+    },
+    {
+      "file": "visual-group-hyundai-creta-g1-w768.png",
+      "width": 768,
+      "height": 429
+    }
+  ],
+  "visual-group-nissan-march-2016": [
+    {
+      "file": "visual-group-nissan-march-2016-w128.png",
+      "width": 128,
+      "height": 78
+    },
+    {
+      "file": "visual-group-nissan-march-2016-w256.png",
+      "width": 256,
+      "height": 156
+    },
+    {
+      "file": "visual-group-nissan-march-2016-w512.png",
+      "width": 512,
+      "height": 312
+    },
+    {
+      "file": "visual-group-nissan-march-2016-w768.png",
+      "width": 768,
+      "height": 468
+    }
+  ],
+  "visual-group-nissan-versa-2017": [
+    {
+      "file": "visual-group-nissan-versa-2017-w128.png",
+      "width": 128,
+      "height": 69
+    },
+    {
+      "file": "visual-group-nissan-versa-2017-w256.png",
+      "width": 256,
+      "height": 138
+    },
+    {
+      "file": "visual-group-nissan-versa-2017-w512.png",
+      "width": 512,
+      "height": 275
+    },
+    {
+      "file": "visual-group-nissan-versa-2017-w768.png",
+      "width": 768,
+      "height": 413
+    }
+  ],
+  "visual-group-nissan-kicks-2017": [
+    {
+      "file": "visual-group-nissan-kicks-2017-w128.png",
+      "width": 128,
+      "height": 77
+    },
+    {
+      "file": "visual-group-nissan-kicks-2017-w256.png",
+      "width": 256,
+      "height": 154
+    },
+    {
+      "file": "visual-group-nissan-kicks-2017-w512.png",
+      "width": 512,
+      "height": 308
+    },
+    {
+      "file": "visual-group-nissan-kicks-2017-w768.png",
+      "width": 768,
+      "height": 462
+    }
+  ],
+  "visual-group-peugeot-206": [
+    {
+      "file": "visual-group-peugeot-206-w128.png",
+      "width": 128,
+      "height": 79
+    },
+    {
+      "file": "visual-group-peugeot-206-w256.png",
+      "width": 256,
+      "height": 158
+    },
+    {
+      "file": "visual-group-peugeot-206-w512.png",
+      "width": 512,
+      "height": 315
+    },
+    {
+      "file": "visual-group-peugeot-206-w768.png",
+      "width": 768,
+      "height": 473
+    }
+  ],
+  "visual-group-peugeot-207-compact": [
+    {
+      "file": "visual-group-peugeot-207-compact-w128.png",
+      "width": 128,
+      "height": 78
+    },
+    {
+      "file": "visual-group-peugeot-207-compact-w256.png",
+      "width": 256,
+      "height": 155
+    },
+    {
+      "file": "visual-group-peugeot-207-compact-w512.png",
+      "width": 512,
+      "height": 311
+    },
+    {
+      "file": "visual-group-peugeot-207-compact-w768.png",
+      "width": 768,
+      "height": 466
+    }
+  ],
+  "visual-group-peugeot-208-my25": [
+    {
+      "file": "visual-group-peugeot-208-my25-w128.png",
+      "width": 128,
+      "height": 75
+    },
+    {
+      "file": "visual-group-peugeot-208-my25-w256.png",
+      "width": 256,
+      "height": 149
+    },
+    {
+      "file": "visual-group-peugeot-208-my25-w512.png",
+      "width": 512,
+      "height": 298
+    },
+    {
+      "file": "visual-group-peugeot-208-my25-w768.png",
+      "width": 768,
+      "height": 447
+    }
+  ],
+  "visual-group-peugeot-2008-my25": [
+    {
+      "file": "visual-group-peugeot-2008-my25-w128.png",
+      "width": 128,
+      "height": 66
+    },
+    {
+      "file": "visual-group-peugeot-2008-my25-w256.png",
+      "width": 256,
+      "height": 132
+    },
+    {
+      "file": "visual-group-peugeot-2008-my25-w512.png",
+      "width": 512,
+      "height": 263
+    },
+    {
+      "file": "visual-group-peugeot-2008-my25-w768.png",
+      "width": 768,
+      "height": 395
+    }
+  ],
+  "visual-group-peugeot-partner-rapid": [
+    {
+      "file": "visual-group-peugeot-partner-rapid-w128.png",
+      "width": 128,
+      "height": 77
+    },
+    {
+      "file": "visual-group-peugeot-partner-rapid-w256.png",
+      "width": 256,
+      "height": 155
+    },
+    {
+      "file": "visual-group-peugeot-partner-rapid-w512.png",
+      "width": 512,
+      "height": 309
+    },
+    {
+      "file": "visual-group-peugeot-partner-rapid-w768.png",
+      "width": 768,
+      "height": 464
+    }
+  ],
+  "vehicle-body-coupe": [
+    {
+      "file": "vehicle-body-coupe-w128.png",
+      "width": 128,
+      "height": 64
+    },
+    {
+      "file": "vehicle-body-coupe-w256.png",
+      "width": 256,
+      "height": 129
+    },
+    {
+      "file": "vehicle-body-coupe-w512.png",
+      "width": 512,
+      "height": 257
+    },
+    {
+      "file": "vehicle-body-coupe-w768.png",
+      "width": 768,
+      "height": 386
+    }
+  ],
+  "vehicle-body-convertible": [
+    {
+      "file": "vehicle-body-convertible-w128.png",
+      "width": 128,
+      "height": 62
+    },
+    {
+      "file": "vehicle-body-convertible-w256.png",
+      "width": 256,
+      "height": 124
+    },
+    {
+      "file": "vehicle-body-convertible-w512.png",
+      "width": 512,
+      "height": 248
+    },
+    {
+      "file": "vehicle-body-convertible-w768.png",
+      "width": 768,
+      "height": 372
+    }
+  ],
+  "vehicle-body-fastback": [
+    {
+      "file": "vehicle-body-fastback-w128.png",
+      "width": 128,
+      "height": 63
+    },
+    {
+      "file": "vehicle-body-fastback-w256.png",
+      "width": 256,
+      "height": 126
+    },
+    {
+      "file": "vehicle-body-fastback-w512.png",
+      "width": 512,
+      "height": 251
+    },
+    {
+      "file": "vehicle-body-fastback-w768.png",
+      "width": 768,
+      "height": 377
+    }
+  ],
+  "vehicle-body-cargo-van": [
+    {
+      "file": "vehicle-body-cargo-van-w128.png",
+      "width": 128,
+      "height": 75
+    },
+    {
+      "file": "vehicle-body-cargo-van-w256.png",
+      "width": 256,
+      "height": 149
+    },
+    {
+      "file": "vehicle-body-cargo-van-w512.png",
+      "width": 512,
+      "height": 299
+    },
+    {
+      "file": "vehicle-body-cargo-van-w768.png",
+      "width": 768,
+      "height": 448
+    }
+  ],
+  "stat-assigned": [
+    {
+      "file": "stat-assigned-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "stat-assigned-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "stat-assigned-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "appointment": [
+    {
+      "file": "appointment-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "appointment-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "appointment-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "expenses": [
+    {
+      "file": "expenses-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "expenses-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "expenses-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "cash-drawer": [
+    {
+      "file": "cash-drawer-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "cash-drawer-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "cash-drawer-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "estimate": [
+    {
+      "file": "estimate-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "estimate-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "estimate-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "approved-estimate": [
+    {
+      "file": "approved-estimate-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "approved-estimate-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "approved-estimate-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "waiting-parts": [
+    {
+      "file": "waiting-parts-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "waiting-parts-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "waiting-parts-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "delivery-keys": [
+    {
+      "file": "delivery-keys-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "delivery-keys-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "delivery-keys-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ],
+  "maintenance": [
+    {
+      "file": "maintenance-w128.png",
+      "width": 128,
+      "height": 108
+    },
+    {
+      "file": "maintenance-w256.png",
+      "width": 256,
+      "height": 216
+    },
+    {
+      "file": "maintenance-w512.png",
+      "width": 512,
+      "height": 432
+    }
+  ]
+}

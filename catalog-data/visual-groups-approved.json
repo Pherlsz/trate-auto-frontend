@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "groups": [
+    {
+      "id": "fiat-novo-uno",
+      "label": "Fiat Uno · Novo Uno, arte 2011",
+      "assetKey": "visual-group-fiat-novo-uno",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "fiat-mobi-2017",
+      "label": "Fiat Mobi · carroceria original, arte 2017",
+      "assetKey": "visual-group-fiat-mobi-2017",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "fiat-argo",
+      "label": "Fiat Argo · primeira geração, arte 2018",
+      "assetKey": "visual-group-fiat-argo",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "fiat-cronos",
+      "label": "Fiat Cronos · primeira geração, arte 2019",
+      "assetKey": "visual-group-fiat-cronos",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "fiat-2021",
+      "label": "Fiat Strada · nova geração, cabine dupla, arte 2021",
+      "assetKey": "visual-group-fiat-2021",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "fiat-toro-original",
+      "label": "Fiat Toro · frente original, arte 2017",
+      "assetKey": "visual-group-fiat-toro-original",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "chevrolet-celta-2012",
+      "label": "Chevrolet Celta · arte 2012",
+      "assetKey": "visual-group-chevrolet-celta-2015",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "chevrolet-onix-g1",
+      "label": "Chevrolet Onix · G1, arte 2015",
+      "assetKey": "visual-group-chevrolet-onix-g1",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "chevrolet-onix-g2-2020",
+      "label": "Chevrolet Onix · G2, arte 2020",
+      "assetKey": "visual-group-chevrolet-onix-g2-2020",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "chevrolet-prisma-2015",
+      "label": "Chevrolet Prisma · arte 2015",
+      "assetKey": "visual-group-chevrolet-prisma-2015",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "chevrolet-tracker-2021",
+      "label": "Chevrolet Tracker · arte 2021",
+      "assetKey": "visual-group-chevrolet-tracker-2021",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "chevrolet-s10-2018",
+      "label": "Chevrolet S10 · cabine dupla, arte 2018",
+      "assetKey": "visual-group-chevrolet-s10-2018",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "volkswagen-classico",
+      "label": "Volkswagen Fusca · clássico, arte 1975",
+      "assetKey": "visual-group-volkswagen-classico",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "volkswagen-kombi-clipper-1995",
+      "label": "Volkswagen Kombi · Clipper, arte 1995",
+      "assetKey": "visual-group-volkswagen-kombi-1995",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "volkswagen-g1",
+      "label": "Volkswagen Gol · G1 quadrado, arte 1993",
+      "assetKey": "visual-group-volkswagen-g1",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "volkswagen-brasilia-1978",
+      "label": "Volkswagen Brasília · arte 1978",
+      "assetKey": "visual-group-volkswagen-brasilia-1978",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "chevrolet-corsa-b",
+      "label": "Chevrolet Corsa · Corsa B 2 portas, arte 1996",
+      "assetKey": "visual-group-chevrolet-corsa-b",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "chevrolet-chevette-1987",
+      "label": "Chevrolet Chevette · sedã 2 portas, arte 1987",
+      "assetKey": "visual-group-chevrolet-chevette-1987",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "honda-civic-g10-sedan",
+      "label": "Honda Civic · G10 sedã, arte 2018",
+      "assetKey": "visual-group-honda-civic-g10-sedan",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "honda-fit-2020",
+      "label": "Honda Fit · terceira geração facelift, arte aproximada MY20",
+      "assetKey": "visual-group-honda-fit-2020",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "hyundai-hb20-g1",
+      "label": "Hyundai HB20 · G1 facelift, arte aproximada 2019",
+      "assetKey": "visual-group-hyundai-hb20-g1",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "fiat-1996",
+      "label": "Fiat Palio · G1 anterior ao facelift, arte 1998",
+      "assetKey": "visual-group-fiat-1996",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "chevrolet-classic-2012",
+      "label": "Chevrolet Classic · arte 2012",
+      "assetKey": "visual-group-chevrolet-classic-2012",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "volkswagen-g2-1994",
+      "label": "Volkswagen Gol · G2 bolinha, arte aproximada 1996 (2 portas)",
+      "assetKey": "visual-group-volkswagen-g2-1994",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "volkswagen-g5",
+      "label": "Volkswagen Gol · G5, arte aproximada 2010",
+      "assetKey": "visual-group-volkswagen-g5",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "volkswagen-saveiro-g5-cabine-simples",
+      "label": "Volkswagen Saveiro · G5 cabine simples, arte aproximada",
+      "assetKey": "visual-group-volkswagen-saveiro-g5-cabine-simples",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "volkswagen-polo-2018",
+      "label": "Volkswagen Polo · geração MQB, arte aproximada 2018",
+      "assetKey": "visual-group-volkswagen-polo-2018",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "volkswagen-voyage-g5",
+      "label": "Volkswagen Voyage · G5, arte aproximada 2011",
+      "assetKey": "visual-group-volkswagen-voyage-g5",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "volkswagen-fox-2009",
+      "label": "Volkswagen Fox · reestilização 2009, arte aproximada 2012",
+      "assetKey": "visual-group-volkswagen-fox-2009",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "renault-sandero-2015",
+      "label": "Renault Sandero · G2 pré-facelift, arte aproximada 2015",
+      "assetKey": "visual-group-renault-sandero-2015",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "renault-logan-2015",
+      "label": "Renault Logan · G2 pré-facelift, arte aproximada 2015",
+      "assetKey": "visual-group-renault-logan-2015",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "renault-kwid-2018",
+      "label": "Renault Kwid · primeira fase, arte aproximada 2018",
+      "assetKey": "visual-group-renault-kwid-2018",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "renault-duster-2011",
+      "label": "Renault Duster · G1, arte aproximada 2012",
+      "assetKey": "visual-group-renault-duster-2011",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "renault-oroch-2016",
+      "label": "Renault Oroch · G1, arte aproximada 2016",
+      "assetKey": "visual-group-renault-oroch-2016",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "ford-fiesta-2005",
+      "label": "Ford Fiesta · fase pré-facelift, arte aproximada 2005",
+      "assetKey": "visual-group-ford-fiesta-2005",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "ford-new-fiesta",
+      "label": "Ford New Fiesta · arte aproximada 2014",
+      "assetKey": "visual-group-ford-new-fiesta",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "ford-ka-original",
+      "label": "Ford Ka · primeira geração, arte aproximada 1998",
+      "assetKey": "visual-group-ford-ka-original",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "ford-ka-2015",
+      "label": "Ford Ka · terceira geração pré-facelift, arte aproximada 2015",
+      "assetKey": "visual-group-ford-ka-2015",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "ford-ecosport-2013",
+      "label": "Ford EcoSport · G2, arte aproximada 2013",
+      "assetKey": "visual-group-ford-ecosport-2013",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "byd-dolphin-mini",
+      "label": "BYD Dolphin Mini · arte aproximada",
+      "assetKey": "visual-group-byd-dolphin-mini",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "byd-dolphin",
+      "label": "BYD Dolphin · arte aproximada",
+      "assetKey": "visual-group-byd-dolphin",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "byd-song-plus-reference",
+      "label": "BYD Song Plus · frente Ocean, arte aproximada 2025",
+      "assetKey": "visual-group-byd-song-plus-reference",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "byd-song-pro-reference",
+      "label": "BYD Song Pro · arte aproximada",
+      "assetKey": "visual-group-byd-song-pro-reference",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "gwm-haval-h6-2024",
+      "label": "GWM Haval H6 · fase inicial BR, arte aproximada 2024",
+      "assetKey": "visual-group-gwm-haval-h6-2024",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "gwm-ora-03",
+      "label": "GWM Ora 03 · arte aproximada",
+      "assetKey": "visual-group-gwm-ora-03",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "toyota-corolla-my20",
+      "label": "Toyota Corolla · sedã, arte aproximada 2020",
+      "assetKey": "visual-group-toyota-corolla-my20",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "hyundai-creta-g1",
+      "label": "Hyundai Creta · G1, arte aproximada 2017",
+      "assetKey": "visual-group-hyundai-creta-g1",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "nissan-march-2016",
+      "label": "Nissan March · arte aproximada 2016",
+      "assetKey": "visual-group-nissan-march-2016",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "nissan-versa-2017",
+      "label": "Nissan Versa · sedã, arte aproximada 2017",
+      "assetKey": "visual-group-nissan-versa-2017",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "nissan-kicks-2017",
+      "label": "Nissan Kicks · primeira fase, arte aproximada 2017",
+      "assetKey": "visual-group-nissan-kicks-2017",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "peugeot-206",
+      "label": "Peugeot 206 · hatch, arte aproximada 2005",
+      "assetKey": "visual-group-peugeot-206",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "peugeot-207-compact",
+      "label": "Peugeot 207 Compact BR · hatch, arte aproximada 2010",
+      "assetKey": "visual-group-peugeot-207-compact",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "peugeot-208-my25",
+      "label": "Peugeot 208 · facelift, arte aproximada 2025",
+      "assetKey": "visual-group-peugeot-208-my25",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "peugeot-2008-my25",
+      "label": "Peugeot 2008 · arte aproximada 2025",
+      "assetKey": "visual-group-peugeot-2008-my25",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    },
+    {
+      "id": "peugeot-partner-rapid",
+      "label": "Peugeot Partner Rapid · furgão, arte aproximada 2023",
+      "assetKey": "visual-group-peugeot-partner-rapid",
+      "reviewedAt": "2026-12-24",
+      "authorization": "owner-authorized"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Ilustrações opcionais V3
+Insira aqui apenas assets autorais/licenciados. Nomes de arquivo (SVG/PNG/WebP/AVIF) sem hífen de versão: vehicle-generic, vehicle-hatch, vehicle-sedan, vehicle-suv, vehicle-pickup, part-generic, service-generic, oil-filter, air-filter, brake-pads, engine-oil, wheel, diagnostics, brakes, alignment, maintenance, stat-yard, stat-late, stat-receivables, stat-assigned, empty-yard. Assets ausentes não geram imagem quebrada nem placeholder.
+São ilustrações, não fotos do carro/peça da oficina. Não adivinhe carroceria se o cadastro não contém tipo explícito. Sem chamar APIs externas; Vite inclui arquivos locais no build.
