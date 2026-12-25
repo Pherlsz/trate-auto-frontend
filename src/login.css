@@ -1,9 +1,8 @@
-/* Oficina viva: a quiet access form, one continuous view of the workshop. */
+/* Access form with an illustrated parts board. */
 .login-screen {
   --auth-canvas:#fafaf8;
   --auth-field-bg:#f3f4f2;
   --auth-field-border:#819089;
-  --auth-graphite:#182321;
   --auth-form-width:406px;
   min-height:100dvh;
   color:var(--brand-ink,#24282d);
@@ -18,7 +17,6 @@
 .login-header a{min-height:44px;padding:0 5px;color:var(--brand-muted,#56615e);font-size:14px;font-weight:550;text-decoration:none;white-space:nowrap;border-radius:8px;}
 .login-header a:hover{background:#eceeeb;color:var(--brand-primary,#1b665d);}
 .login-header a:focus-visible{outline:3px solid var(--brand-focus,#1b665d);outline-offset:2px;box-shadow:none;}
-.auth-mobile-scene{display:none;}
 .auth-content{display:grid;align-items:start;justify-items:center;min-width:0;flex:1;padding:clamp(48px,10vh,105px) 0 24px;}
 .login-screen .trate-auth-card{width:100%;max-width:var(--auth-form-width);padding:0;border:0;border-radius:0;box-shadow:none;background:transparent;animation:auth-enter .28s ease-out both;}
 .trate-auth-card h1{font-family:var(--brand-heading,var(--brand-utility,inherit));font-size:clamp(37px,3.4vw,48px);font-weight:600;letter-spacing:-.01em;line-height:1.08;}
@@ -57,48 +55,90 @@
 .auth-help-title{color:var(--brand-ink,#24282d);font-weight:650;}
 .login-screen .auth-demo{display:block;font-size:13px;color:var(--brand-muted,#56615e);}
 
-/* Keep the scene visible to the edge. The caption is part of the picture,
-   not a contrasting card laid over its own separate green background. */
-.auth-scene{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-width:0;min-height:0;align-self:stretch;isolation:isolate;overflow:hidden;background:var(--auth-graphite);}
-.auth-picture{position:absolute;inset:0;overflow:hidden;background:var(--auth-graphite);}
-.auth-carousel img,.auth-carousel video{object-fit:cover;object-position:center 43%;padding:0;}
-.auth-caption{position:relative;z-index:3;display:flex;flex-direction:column;gap:14px;padding:76px clamp(26px,4vw,58px) 30px;background:linear-gradient(to bottom,transparent 0%,rgb(20 29 27 / 0.62) 38%,rgb(20 29 27 / 0.92) 72%,var(--auth-graphite) 100%);color:#fff;}
-.auth-caption-copy{min-width:0;min-height:88px;animation:caption-enter .26s ease-out both;}
-.auth-caption-title{margin:0 0 6px;font-family:var(--brand-heading,var(--brand-utility,inherit));font-size:clamp(31px,3vw,42px);font-weight:600;letter-spacing:0;line-height:1.10;}
-.auth-caption-description{margin:0;color:#f0f3ef;font-size:15px;line-height:1.5;max-width:50ch;}
-.auth-scene-instruction{margin:0 0 7px;color:#e0e8e4;font-size:13px;line-height:1.4;}
-.auth-scene-select{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;}
-.auth-caption .auth-scene-tab{display:flex;justify-content:flex-start;align-items:center;min-width:0;min-height:48px;height:auto;padding:7px 9px;border:1px solid transparent;border-radius:8px;color:#e0e8e4;background:transparent;text-align:left;box-shadow:none;font-size:14px;font-weight:550;}
-.auth-caption .auth-scene-tab>span{display:flex;gap:8px;align-items:center;padding:0;min-width:0;white-space:normal;}
-.auth-caption .auth-scene-tab-number{display:grid;place-items:center;width:26px;height:26px;flex:none;border-radius:5px;background:rgba(255,255,255,.12);font-size:12px;font-variant-numeric:tabular-nums;color:#eaf0ed;}
-.auth-caption .auth-scene-tab[aria-pressed=true]{background:rgba(255,255,255,.14);color:#fff;font-weight:650;}
-.auth-caption .auth-scene-tab[aria-pressed=true] .auth-scene-tab-number{background:#fff;color:var(--auth-graphite);}
-.auth-caption .auth-scene-tab:hover{color:#fff;background:rgba(255,255,255,.18);}
-.auth-caption .auth-scene-tab:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+/* A workshop parts board, distinct from the form and entirely static after its
+   short entrance. The car is the visual anchor; no infinite decorative motion. */
+.auth-workbench {
+  display:grid;
+  place-items:center;
+  min-width:0;
+  min-height:100%;
+  padding:clamp(24px,4vw,64px);
+  isolation:isolate;
+  background:
+    linear-gradient(90deg,rgba(110,122,123,.045) 1px,transparent 1px),
+    linear-gradient(rgba(110,122,123,.045) 1px,transparent 1px),
+    #e9edeb;
+  background-size:28px 28px;
+  overflow:hidden;
+}
+.auth-workbench-inner{width:min(100%,650px);min-width:0;}
+.auth-parts-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-template-rows:repeat(4,minmax(0,1fr));
+  gap:clamp(7px,1vw,13px);
+  aspect-ratio:1.08;
+}
+.auth-part{
+  position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto;
+  align-items:center;justify-items:center;min-width:0;min-height:0;
+  padding:clamp(8px,1.25vw,16px) 7px 9px;
+  overflow:hidden;border-radius:clamp(10px,1.4vw,20px);
+  background:#f9f9f6;border:1px solid rgba(37,52,53,.07);
+}
+.auth-part[data-tone="steel"]{background:#d9e0e1;}
+.auth-part[data-tone="sand"]{background:#e8dfd0;}
+.auth-part .illustration{
+  display:block;width:100%;height:100%;max-height:112px;max-width:128px;
+  object-fit:contain;min-height:0;min-width:0;flex:none;
+}
+.auth-part>span{display:block;text-align:center;color:#475356;font-size:clamp(9px,1vw,12px);font-weight:600;line-height:1.2;white-space:normal;}
+.auth-part:nth-child(5){grid-column:1;grid-row:2;}
+.auth-part:nth-child(6){grid-column:4;grid-row:2;}
+.auth-part:nth-child(7){grid-column:1;grid-row:3;}
+.auth-part:nth-child(8){grid-column:4;grid-row:3;}
+.auth-part:nth-child(n+9){grid-row:4;}
+.auth-car-bay{
+  grid-column:2 / 4;grid-row:2 / 4;position:relative;min-width:0;min-height:0;
+  display:grid;place-items:center;isolation:isolate;overflow:hidden;
+  border-radius:clamp(12px,1.5vw,22px);background:#f4f5f1;
+  border:1px solid rgba(37,52,53,.1);
+}
+.auth-bay-label{position:absolute;top:clamp(12px,1.8vw,22px);left:clamp(12px,1.8vw,22px);font-size:clamp(11px,1.1vw,15px);font-weight:700;color:#294644;letter-spacing:-.02em;}
+.auth-bay-orbit{
+  position:absolute;inset:14% 8%;z-index:-1;border:1px solid #cbd7d3;
+  border-radius:50%;transform:rotate(-24deg);
+}
+.auth-bay-orbit::before,.auth-bay-orbit::after{content:'';position:absolute;inset:11%;border:1px dashed #d3ddda;border-radius:50%;}
+.auth-bay-orbit::after{inset:-10%;border-style:solid;border-color:#dce4e0;}
+.auth-bay-car{display:block;width:94%;max-width:360px;transform:translateY(5%);}
+.auth-bay-car img{display:block;width:100%;height:auto;object-fit:contain;filter:drop-shadow(0 11px 7px rgb(27 48 46 / .16));}
+.auth-workbench-caption{display:flex;align-items:center;justify-content:center;gap:clamp(6px,1vw,12px);margin:24px 0 0;color:#526061;font-size:clamp(11px,1.05vw,14px);font-weight:600;white-space:nowrap;}
+.auth-workbench-caption span{width:3px;height:3px;background:#859694;border-radius:50%;}
+@media(prefers-reduced-motion:no-preference){
+  .auth-part{animation:auth-part-arrive 1.25s cubic-bezier(.17,.75,.23,1) both;}
+  .auth-part:nth-child(2n){--auth-part-x:18px;animation-delay:.12s;}
+  .auth-part:nth-child(2n+1){--auth-part-x:-18px;}
+  .auth-part:nth-child(n+5){animation-delay:.3s;}
+  .auth-part:nth-child(n+9){animation-delay:.55s;}
+  .auth-bay-car{animation:auth-car-arrive 1.65s .15s cubic-bezier(.17,.75,.23,1) both;}
+  .auth-bay-orbit{animation:auth-orbit-arrive 3.5s ease-out both;}
+  .auth-workbench-caption{animation:auth-part-arrive 1s .7s ease-out both;}
+}
+@keyframes auth-part-arrive{from{opacity:.3;transform:translate(var(--auth-part-x,0),12px);}to{opacity:1;transform:translate(0,0);}}
+@keyframes auth-car-arrive{from{opacity:.35;transform:translate(-16px,5%);}to{opacity:1;transform:translate(0,5%);}}
+@keyframes auth-orbit-arrive{from{opacity:.3;transform:rotate(-44deg) scale(.92);}to{opacity:1;transform:rotate(-24deg) scale(1);}}
 @keyframes auth-enter{from{opacity:.97;transform:translateY(4px);}to{opacity:1;transform:translateY(0);}}
-@keyframes caption-enter{from{opacity:.96;}to{opacity:1;}}
-
 @media(min-width:900px) and (max-width:1099px){
  .auth-panel{padding:30px 28px 28px;}
  .login-header .brand strong{font-size:19px;}
  .login-header a{font-size:13px;}
- .auth-caption{gap:12px;padding:76px 22px 24px;}
- .auth-caption-copy{min-height:104px;}
- .auth-scene-select{gap:4px;}
- .auth-caption .auth-scene-tab{font-size:13px;padding-inline:6px;}
- .auth-caption .auth-scene-tab>span{gap:5px;}
- .auth-caption .auth-scene-tab-number{width:23px;height:23px;}
 }
 @media(max-width:899px){
  .auth-stage{display:block;}
  .auth-panel{width:min(100%,520px);min-height:100dvh;margin-inline:auto;padding:22px 30px 32px;}
  .login-header{min-height:44px;}
- .auth-mobile-scene{position:relative;display:block;isolation:isolate;overflow:hidden;width:min(100%,var(--auth-form-width));height:122px;margin:20px auto 0;border-radius:12px;background:var(--auth-graphite);}
- .auth-mobile-scene picture,.auth-mobile-scene img{display:block;width:100%;height:100%;}
- .auth-mobile-scene img{object-fit:cover;object-position:center 36%;}
- .auth-mobile-scene::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,27,25,.91),rgba(18,27,25,.54) 42%,transparent 76%);pointer-events:none;}
- .auth-mobile-scene span{position:absolute;z-index:1;left:16px;bottom:14px;max-width:11ch;font-family:var(--brand-heading,var(--brand-utility,inherit));font-size:22px;font-weight:600;line-height:1.13;color:#fff;}
- .auth-content{padding:27px 0 0;flex:0;}
+ .auth-content{padding:clamp(52px,12vh,100px) 0 0;flex:0;}
  .trate-auth-card h1{font-size:39px;}
  .trate-auth-card form{margin-top:23px;gap:16px;}
 }
@@ -109,8 +149,7 @@
  .login-header .brand img{width:35px;height:35px;}
  .login-header .brand strong{font-size:19px;}
  .login-header a{font-size:13px;}
- .auth-mobile-scene{height:110px;margin-top:15px;}
- .auth-content{padding-top:25px;}
+ .auth-content{padding-top:clamp(48px,10vh,78px);}
  .trate-auth-card h1{font-size:36px;}
 }
 @media(max-width:359px){
@@ -118,13 +157,12 @@
  .login-header .brand img{width:32px;height:32px;}
  .login-header .brand strong{font-size:17px;}
  .login-header a{font-size:12px;padding:0 3px;}
- .auth-mobile-scene{height:96px;margin-top:12px;}
- .auth-content{padding-top:20px;}
+ .auth-content{padding-top:40px;}
  .trate-auth-card h1{font-size:34px;}
  .trate-auth-card form{margin-top:20px;gap:13px;}
  .trate-auth-card .auth-field,.trate-auth-card button[type=submit]{min-height:52px;}
 }
 @media(prefers-reduced-motion:reduce){
- .auth-carousel *,.auth-caption-copy,.trate-auth-card,.auth-submit-spinner,.trate-auth-card button,.trate-auth-card .auth-field{animation:none!important;transition:none!important;}
+ .trate-auth-card,.auth-submit-spinner,.trate-auth-card button,.trate-auth-card .auth-field{animation:none!important;transition:none!important;}
 }
 .auth-login-notice{background:var(--brand-soft,#eef2ee);color:var(--brand-primary,#1b665d);border:1px solid var(--line);padding:10px 12px;border-radius:8px;font-size:14px;line-height:1.45;margin:0;}
