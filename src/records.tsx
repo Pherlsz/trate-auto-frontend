@@ -13,7 +13,7 @@ import {clientCsvRows,vehicleCsvRows,vehicleHistoryCsvRows} from '@/lib/registry
 import {businessToday} from '../shared/business-date.ts';
 import {vehicleHistory,type Vehicle,type Client} from '../shared/domain.ts';
 import type {Appointment} from '../shared/agenda.ts';
-import {normalizedPhone,prettyPhone,contactMatches,vehicleMatches,rankVehicles,type Visits} from '@/lib/registry-search';
+import {prettyPhone,contactMatches,vehicleMatches,rankVehicles,type Visits} from '@/lib/registry-search';
 import {useRegistryIndex} from '@/lib/use-registry-index';
 import {ClientFinancialAction} from '@/components/application/client-financial-overview';
 import {RegisteredVehicleArt,HistoryList,RegistryEdits} from '@/components/application/vehicle-identity';
@@ -75,7 +75,6 @@ function DirectoryVehicle({v,client,visit,scheduled,showOwner=true,recommendatio
   const history=visit?.jobs??[],latest=history[0],active=visit?.active;
   // Closed disclosures need only their count. Mount on first open, retaining nested edit state on close.
   const [historyViewed,setHistoryViewed]=useState(false);
-  const phone=client?normalizedPhone(client.phone):'';
   const nextAction=active?'Abrir ficha atual':scheduled?'Receber agendamento':'Dar entrada';
   const scheduleAction=scheduled?'Ver agendamento':'Agendar visita';
   return <article className={"crm-directory-vehicle sub stack"+(showOwner?"":" is-grouped")}>
@@ -84,7 +83,7 @@ function DirectoryVehicle({v,client,visit,scheduled,showOwner=true,recommendatio
         <RegisteredVehicleArt v={v}/><Plate value={v.plate} plateStyle={v.plateStyle}/>
         <div><h3>{v.model} · {v.year}</h3>{v.color&&<small>{v.color}</small>}</div>
       </div>
-      {showOwner&&<div className="crm-directory-owner"><small>Cliente</small><strong>{client?.name??'Cliente não localizado'}</strong>{client&&<small>{/^\d{10,11}$/.test(phone)?<a className="crm-phone-link" href={'tel:+55'+phone} aria-label={'Ligar para '+client.name+' · '+prettyPhone(client.phone)}>{prettyPhone(client.phone)}</a>:prettyPhone(client.phone)}</small>}</div>}
+      {showOwner&&<div className="crm-directory-owner"><small>Cliente</small><strong>{client?.name??'Cliente não localizado'}</strong>{client&&<small>{prettyPhone(client.phone)}</small>}</div>}
       <div className="crm-directory-reading"><small>Última leitura</small>{latest?<><strong>{latest.km.toLocaleString('pt-BR')} km</strong><small>{fmt(latest.created)}</small></>:<strong>Sem histórico</strong>}</div>
       <div className="crm-directory-status">{active?<Badge stage={active.stage}/>:scheduled?<StatusBadge variant="secondary">Agendado</StatusBadge>:<span className="crm-available">Disponível</span>}{scheduled&&!active&&<small>{fmt(scheduled.startsAt)}</small>}
         {recommendationCount>0&&(active||latest?<a className="crm-recommendation-link" href={'#ficha/'+(active??latest)!.id} aria-label={'Ver '+recommendationCount+' '+(recommendationCount===1?'recomendação':'recomendações')+' · '+v.plate}>{recommendationCount} {recommendationCount===1?'recomendação':'recomendações'}</a>:<small>{recommendationCount} {recommendationCount===1?'recomendação':'recomendações'}</small>)}

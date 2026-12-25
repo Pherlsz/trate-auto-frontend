@@ -215,7 +215,7 @@ export function Customer({ token }: { token: string }) {
             <article className="portal-document" aria-label="Proposta de serviço">
               <header className="portal-summary">
                 <div className="portal-summary-identity"><small>{p.shop}</small><h1>{p.model}</h1>
-                  {p.shopPhone && /^\d{10,11}$/.test(p.shopPhone) && <a className="portal-shop-phone" href={'tel:+55' + p.shopPhone}><span>Telefone da oficina:</span> <strong>{prettyPhone(p.shopPhone)}</strong></a>}
+                  {p.shopPhone && /^\d{10,11}$/.test(p.shopPhone) && <span className="portal-shop-phone"><span>Telefone fictício da oficina:</span> <strong>{prettyPhone(p.shopPhone)}</strong></span>}
                 </div>
                 <div className="portal-summary-status"><Badge stage={p.stage}/></div>
                 {(p.due || p.warranty)&&<div className="portal-estimate-date">

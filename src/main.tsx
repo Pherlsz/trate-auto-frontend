@@ -19,24 +19,24 @@ import {
   PanelLeftOpen,
   Settings as SettingsIcon,
   Search,
-  LockKeyhole,
   BarChart3,
 } from 'lucide-react';
 import './geist-extra.css';
 import './theme.css';
 import './shell-v9.css';
 import { appName } from '../shared/domain.ts';
-document.title = appName+' | Gestão de oficinas';
+document.title = appName+' | Demonstração';
 import type {State,StateUnchanged} from '../shared/domain.ts';
 import { Context, api, ApiProblem, SessionEnd, Logo, go, Dialog, Empty } from './ui.tsx';
 import { FirstSteps } from './components/application/first-steps';
+import {demoConfig,selectDemo} from './demo/api';
+import {DemoToolbar,DemoSettings,DemoPortalBanner,type DemoConfig} from './demo/demo-controls';
 import {defaultYardContext,type YardContext} from '@/lib/yard-context';
 import { Button } from '@/components/ui/button';
 import { listenGuardedHashRoute, confirmLeaveDraft, clearDraftNavigation } from './navigation-draft.ts';
 // The shell and session bootstrap stay eager. Login, password change, portal
 // and private screen modules load only after their route/state is reached.
 const Login=lazy(()=>import('./public.tsx').then(m=>({default:m.Login})));
-const ChangePassword=lazy(()=>import('@/components/application/change-password').then(m=>({default:m.ChangePassword})));
 const Customer=lazy(()=>import('./customer.tsx').then(m=>({default:m.Customer})));
 const Dashboard=lazy(()=>import('./dashboard.tsx').then(m=>({default:m.Dashboard})));
 const Agenda=lazy(()=>import('./agenda.tsx').then(m=>({default:m.Agenda})));
@@ -82,6 +82,7 @@ const pages = [
 function Office({ route }: { route: string }) {
   const [page, id, version] = route.split('/');
   const [yardContext,setYardContext]=useState<YardContext>(defaultYardContext);
+  const [demoEpoch,setDemoEpoch]=useState(0);
   const actorId=useRef<string|undefined>(undefined);
   const [s, set] = useState<State | null>(),
     [error, fail] = useState(''),
@@ -153,19 +154,22 @@ function Office({ route }: { route: string }) {
     fail('');
   }
   const close = () => open(null);
-  function changedPassword(){
-    clearDraftNavigation();logout();setLoginNotice('Senha alterada. Entre novamente com a nova senha.');go('patio');
-  }
-  function expiredPasswordSession(){
-    clearDraftNavigation();logout();setLoginNotice('Sua sessão expirou. Entre novamente.');go('patio');
-  }
   async function signOut(){
     await api('logout',{});clearDraftNavigation();logout();go('patio');
   }
-  function openPasswordChange(){
+  function applyDemo(config:DemoConfig,reset:boolean){
+    const current=demoConfig(),changingScenario=config.scenario!==current.scenario;
+    if(!reset&&!changingScenario&&config.role===current.role)return;
     if(!confirmLeaveDraft())return;
-    if(menuOpen)closeMenu(false);
-    open(<ChangePassword onSuccess={changedPassword} onExpired={expiredPasswordSession}/>);
+    if((reset||changingScenario)&&!window.confirm(reset?'Reiniciar este cenário? As alterações simuladas desta aba serão descartadas.':'Trocar de cenário? Os dados simulados deste cenário serão substituídos.'))return;
+    try{selectDemo({...config,reset});}
+    catch{notify('Não foi possível alterar a demonstração.');return;}
+    ++session.current;++sequence.current;
+    signedOut.current=false;actorId.current=undefined;
+    referenceCache.current=undefined;stateVersion.current=undefined;stateStale.current=false;
+    clearDraftNavigation();close();toggle(false);notify('');fail('');
+    setYardContext(defaultYardContext);setDemoEpoch(value=>value+1);set(undefined);
+    go('patio');void refresh();
   }
   async function refresh() {
     const n = ++sequence.current;
@@ -287,7 +291,6 @@ function Office({ route }: { route: string }) {
       </div>
     );
   if (!s) return <RouteBoundary><Suspense fallback={<RouteLoading/>}><Login refresh={refresh} notice={loginNotice||undefined}/></Suspense></RouteBoundary>;
-  if(s.me.passwordChangeRequired)return <RouteBoundary key="required-password"><Suspense fallback={<RouteLoading/>}><ChangePassword required onSuccess={changedPassword} onExpired={expiredPasswordSession} onSignOut={signOut}/></Suspense></RouteBoundary>;
   const admin = s.me.role === 'admin';
   const job = s.jobs.find((j) => j.id === id);
   const appointment = s.appointments.find((a) => a.id === id);
@@ -303,7 +306,7 @@ function Office({ route }: { route: string }) {
     month: 'long',
   });
   return (
-    <Context.Provider key={s.me.id} value={{ s, admin, refresh, mutate, open, close, notify }}>
+    <Context.Provider key={s.me.id+'-'+demoEpoch} value={{ s, admin, refresh, mutate, open, close, notify }}>
       <a className="skip-link" href="#main-content" onClick={e => { e.preventDefault(); document.getElementById('main-content')?.focus(); }}>Pular para o conteúdo</a>
       <div className={'office-shell' + (expanded ? ' rail-expanded' : '') + (menuOpen ? ' menu-open' : '')}>
       <div className="mobile no-print">
@@ -353,7 +356,6 @@ function Office({ route }: { route: string }) {
             <small>{admin ? 'Gestão' : 'Técnico'}</small>
           </div>
           <div className="profile-actions">
-          <Button variant="ghost" aria-label="Alterar senha" onClick={openPasswordChange}><LockKeyhole aria-hidden/><span>Senha</span></Button>
           <Button variant="ghost" aria-label="Sair"
             onClick={async () => {
               if(!confirmLeaveDraft()) return;
@@ -370,6 +372,7 @@ function Office({ route }: { route: string }) {
         </div>
       </nav>
       <main id="main-content" tabIndex={-1} inert={menuOpen} className={'work stack page-' + page}>
+        <DemoToolbar config={demoConfig()} onOpen={()=>open(<DemoSettings initial={demoConfig()} onApply={applyDemo}/>)}/>
         {page !== 'inspecao' && (
           <header className="page-header between no-print">
             {page === 'ficha' ? (
@@ -450,7 +453,7 @@ function App() {
   const [route, set] = useState(location.hash.slice(1) || 'patio');
   useEffect(()=>listenGuardedHashRoute(set),[]);
   return route.startsWith('cliente/') ? (
-    <RouteBoundary key={route}><Suspense fallback={<div className="login"><RouteLoading/></div>}><Customer key={route} token={route.slice(8)} /></Suspense></RouteBoundary>
+    <RouteBoundary key={route}><Suspense fallback={<div className="login"><RouteLoading/></div>}><DemoPortalBanner/><Customer key={route} token={route.slice(8)} /></Suspense></RouteBoundary>
   ) : (
     <Office route={route} />
   );
