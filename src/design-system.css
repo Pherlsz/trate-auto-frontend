@@ -50,51 +50,68 @@
   ::selection{background:var(--sidebar-active);color:var(--ink);}
   .card,.panel,.metrics{background:var(--card);border:1px solid var(--line);border-radius:var(--ds-radius-surface);box-shadow:var(--ds-shadow);min-width:0;}
   .card{padding:20px;}.panel{overflow:hidden;}
-  dialog{
-    color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:27px;width:100%;max-width:min(94vw,620px);max-height:calc(100dvh - 32px);box-shadow:0 18px 70px #17262926;
-    opacity:0;
-    transition-property:opacity,transform,display,overlay;
-    transition-duration:0.2s;
-    transition-timing-function:cubic-bezier(0.22,1,0.36,1);
-    transition-behavior:allow-discrete;
+  /* Native top layer owns focus and modality; only the content surface scrolls.
+     Never transform the dialog itself: doing so establishes a containing block
+     for React Aria's fixed popover host and produces phantom scrollbars. */
+  .app-dialog{
+    --dialog-clearance:32px;--dialog-padding:24px;
+    width:100%;max-width:min(calc(100vw - var(--dialog-clearance)),620px);
+    max-height:calc(100dvh - var(--dialog-clearance));
+    margin:auto;padding:0;overflow:visible;
+    color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;
+    box-shadow:0 22px 64px rgb(24 37 39 / 0.2),0 4px 14px rgb(24 37 39 / 0.08);
+    opacity:0;transition:opacity .16s ease,display .16s allow-discrete,overlay .16s allow-discrete;
   }
-  @media (prefers-reduced-motion: no-preference) {
-    dialog { transform: translateY(8px) scale(0.985); }
+  .app-dialog[open]{
+    display:flex;flex-direction:column;opacity:1;
+    @starting-style{opacity:0;}
   }
-  dialog[open] {
-    opacity: 1;
-    @starting-style { opacity: 0; }
+  .app-dialog::backdrop{
+    background:transparent;transition:background-color .16s ease,display .16s allow-discrete,overlay .16s allow-discrete;
   }
-  @media (prefers-reduced-motion: no-preference) {
-    dialog[open] {
-      transform: translateY(0) scale(1);
-      @starting-style { transform: translateY(8px) scale(0.985); }
-    }
+  .app-dialog[open]::backdrop{
+    background:rgb(24 37 39 / 0.48);
+    @starting-style{background-color:transparent;}
   }
-  dialog::backdrop{
-    background-color:transparent;
-    transition-property:background-color,display,overlay;
-    transition-duration:0.2s;
-    transition-timing-function:cubic-bezier(0.22,1,0.36,1);
-    transition-behavior:allow-discrete;
+  .app-dialog>.dialog-content{
+    min-width:0;min-height:0;max-width:100%;
+    max-height:calc(100dvh - var(--dialog-clearance) - 2px);
+    padding:var(--dialog-padding);border-radius:inherit;
+    overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;
+    scrollbar-width:thin;scrollbar-color:var(--input) transparent;
+    scroll-padding-block:var(--dialog-padding);
   }
-  dialog[open]::backdrop{
-    background-color:rgb(24 37 39 / 0.48);
-    @starting-style { background-color: transparent; }
+  .dialog-content>.stack{gap:18px;}
+  .app-dialog #dialog-title{margin:0 48px 0 0;font-size:22px;line-height:1.35;font-weight:650;letter-spacing:-.025em;}
+  .app-dialog .between:has(>#dialog-title){padding-inline-end:48px;}
+  .app-dialog .between>#dialog-title{margin:0;}
+  @media(max-width:767px){
+    .app-dialog{--dialog-clearance:24px;--dialog-padding:20px;}
+    .app-dialog #dialog-title{font-size:20px;}
   }
-  @media (prefers-reduced-motion: reduce) {
-    dialog, dialog::backdrop { transition-duration: 0.08s; }
+  @media(max-width:355px){
+    .app-dialog{--dialog-clearance:20px;--dialog-padding:16px;}
   }
-  dialog #dialog-title{font-size:22px;letter-spacing:-.025em;padding-right:38px;}
-  dialog .dismiss{min-width:44px;min-height:44px;border-radius:11px;}
+  @media(prefers-reduced-motion:reduce){.app-dialog,.app-dialog::backdrop{transition:none;}}
   .warn,.error{padding:12px 15px;border-radius:var(--ds-radius-control);font-size:14px;line-height:1.5;overflow-wrap:anywhere;}
   .warn{background:var(--warning);color:var(--warning-foreground);border:1px solid color-mix(in srgb,var(--warning-foreground) 18%,transparent);}
   .error{background:var(--danger);color:var(--danger-foreground);border:1px solid color-mix(in srgb,var(--danger-foreground) 18%,transparent);}
   .empty{color:var(--muted);text-align:center;padding:28px 16px;line-height:1.5;}
-  @media(max-width:767px){input,select,textarea,.search input{font-size:16px;}.card{padding:16px;}dialog{padding:20px;max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);}dialog #dialog-title{font-size:20px;}}
+  @media(max-width:767px){input,select,textarea,.search input{font-size:16px;}.card{padding:16px;}}
   @media(forced-colors:active){select:not([multiple]):not([size]){appearance:auto;background-image:none;padding-inline-end:12px;}}
 }
 @layer design {
+  .app-dialog>.dismiss{
+    position:absolute;z-index:2;top:12px;right:12px;
+    width:44px;height:44px;min-width:44px;min-height:44px;padding:0;
+    color:var(--muted);background:var(--card);border:1px solid transparent;
+    border-radius:10px;box-shadow:none;
+  }
+  .app-dialog>.dismiss:hover{color:var(--ink);background:var(--soft);border-color:var(--line);}
+  .app-dialog>.dismiss:focus-visible{outline:2px solid var(--ring);outline-offset:-2px;}
+  .app-dialog>.dismiss svg{width:19px;height:19px;}
+  .app-dialog>.dismiss>span{padding:0;}
+  @media(max-width:767px){.app-dialog>.dismiss{top:8px;right:8px;}}
   /* Filters and view switchers: one shared visible selected state, no underline. */
   :is(.ds-filter-tabs,.catalog-tabs,.view-pick,.inspect-tabs,.tabs:not(.yard-filters)) {
     display:flex;align-items:center;flex-wrap:wrap;gap:4px;min-width:0;max-width:100%;padding:4px;

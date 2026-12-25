@@ -76,15 +76,6 @@ img {
   object-fit: cover;
   border-radius: 7px;
 }
-.dismiss {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  border: none;
-}
-#dialog-title {
-  margin: 0 40px 6px 0;
-}
 .stack {
   display: flex;
   flex-direction: column;
@@ -510,13 +501,8 @@ img {
   .grid {
     gap: 10px;
   }
-  .login section,
-  dialog {
+  .login section {
     padding: 24px 18px;
-  }
-  .dismiss {
-    top: 11px;
-    right: 9px;
   }
 }
 @media (max-width: 405px) {

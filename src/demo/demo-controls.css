@@ -7,13 +7,18 @@
 .demo-portal-banner{margin:12px auto;width:min(calc(100% - 24px),1080px)}
 .demo-portal-banner>a{display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;color:var(--primary);font-size:13px;font-weight:600;flex:none}
 .demo-portal-banner>a:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
-.demo-choice-fields,.demo-role-choice{display:grid;gap:5px;min-width:0}
-.demo-choice-fields{gap:8px}
+.demo-choice-fields,.demo-choice-group,.demo-role-choice{display:grid;gap:6px;min-width:0}
+.demo-choice-fields{gap:16px}
 .demo-choice-fields .ds-board-select-trigger{min-height:44px}
 .demo-control-label{font-size:14px;font-weight:600}
 .demo-role-choice .ds-filter-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:4px}
 .demo-role-choice .ds-filter-tabs>button{min-height:44px;justify-content:center}
-.demo-settings-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.app-dialog:has(.demo-settings){max-width:min(calc(100vw - var(--dialog-clearance)),520px)}
+.demo-settings-heading{display:grid;gap:7px;min-width:0}
+.demo-settings-heading>p{font-size:14px;line-height:1.5;color:var(--muted)}
+.demo-settings-note{font-size:13px;line-height:1.5;color:var(--muted);overflow-wrap:anywhere;margin:0}
+.demo-settings-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;align-items:center;border-top:1px solid var(--line);padding-top:18px}
+.demo-settings-actions>button{min-width:min(100%,94px);max-width:100%}
 .demo-entry-card form{display:grid}
 .demo-entry-note{font-size:13px;line-height:1.45;color:var(--muted);margin:0}
 .demo-entry-card .demo-indicator{display:block;margin:0 0 8px}

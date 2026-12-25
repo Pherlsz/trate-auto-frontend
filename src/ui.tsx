@@ -111,6 +111,7 @@ export function Dialog({children,close,focusKey}:{children:ReactNode;close:()=>v
   useEffect(() => {
     const el=ref.current;
     if(!el?.open)return;
+    el.querySelector<HTMLElement>('.dialog-content')?.scrollTo({top:0});
     function focusContent(){
       if(!el?.open)return;
       const firstField=[...el.querySelectorAll<HTMLElement>('input:not([type=hidden]):not([type=file]):not([disabled]):not([readonly]), select:not([disabled]), textarea:not([disabled]), [role=combobox]:not([aria-disabled=true])')].find(node=>node.getClientRects().length>0&&!node.closest('[inert]'));
@@ -134,11 +135,11 @@ export function Dialog({children,close,focusKey}:{children:ReactNode;close:()=>v
     return ()=>observer.disconnect();
   },[focusKey]);
   return (
-    <dialog ref={ref} onCancel={(e)=>{e.preventDefault();if(confirmLeaveDraft('dialog'))close();}} aria-labelledby="dialog-title">
+    <dialog ref={ref} className="app-dialog" onCancel={(e)=>{e.preventDefault();if(confirmLeaveDraft('dialog'))close();}} aria-labelledby="dialog-title">
       <Button type="button" variant="ghost" size="icon" className="icon dismiss" aria-label="Fechar" onClick={()=>{if(confirmLeaveDraft('dialog'))close();}}>
         <X aria-hidden/>
       </Button>
-      {children}
+      <div className="dialog-content">{children}</div>
       <div data-board-overlay-root className="ds-dialog-overlay-root" />
     </dialog>
   );

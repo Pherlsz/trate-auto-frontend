@@ -47,7 +47,7 @@
 .ds-board-select-trigger[data-disabled]{opacity:.65;cursor:not-allowed;background:var(--soft)}
 .ds-board-select-trigger [data-placeholder]{color:var(--muted)}
 /* Fixed portal host stays in the native top layer, outside the dialog scroll clip. */
-.ds-dialog-overlay-root{position:fixed;inset:0;z-index:200;pointer-events:none;overflow:visible;width:100vw;height:100dvh}
+.ds-dialog-overlay-root{position:fixed;inset:0;z-index:200;pointer-events:none;overflow:visible}
 .ds-dialog-overlay-root>*{pointer-events:auto}
 .ds-form-field label[data-label]{display:flex;flex-direction:row;justify-content:flex-start;align-items:center;gap:4px;text-align:left}
 .ds-form-field label[data-label] svg{flex:none;color:var(--danger-foreground)}

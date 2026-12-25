@@ -18,10 +18,14 @@ const roleLabel=(value:DemoRole)=>value==='admin'?'Gestão':'Técnico';
 
 export function DemoChoiceFields({value,onChange,disabled=false}:{value:DemoConfig;onChange:(next:DemoConfig)=>void;disabled?:boolean}){
  return <div className="demo-choice-fields">
-  <ChoiceSelect label="Cenário da oficina" value={value.scenario} disabled={disabled} onValueChange={next=>{const choice=scenarios.find(item=>item.value===next);if(choice)onChange({...value,scenario:choice.value});}} options={scenarios}/>
-  <p className="demo-field-note">{scenarios.find(item=>item.value===value.scenario)?.description}</p>
-  <div className="demo-role-choice"><span className="demo-control-label">Perfil de acesso</span><FilterTabs<DemoRole> label="Perfil de acesso" value={value.role} onValueChange={role=>{if(!disabled)onChange({...value,role})}} items={[{value:'admin',label:'Gestão',disabled},{value:'tech',label:'Técnico',disabled}]}/></div>
-  <p className="demo-field-note">{value.role==='admin'?'Acesso às telas de gestão e operação.':'Acesso à operação, sem financeiro ou controles de gestão.'}</p>
+  <div className="demo-choice-group">
+   <ChoiceSelect label="Cenário da oficina" value={value.scenario} disabled={disabled} onValueChange={next=>{const choice=scenarios.find(item=>item.value===next);if(choice)onChange({...value,scenario:choice.value});}} options={scenarios}/>
+   <p className="demo-field-note">{scenarios.find(item=>item.value===value.scenario)?.description}</p>
+  </div>
+  <div className="demo-choice-group">
+   <div className="demo-role-choice"><span className="demo-control-label">Perfil de acesso</span><FilterTabs<DemoRole> label="Perfil de acesso" value={value.role} onValueChange={role=>{if(!disabled)onChange({...value,role})}} items={[{value:'admin',label:'Gestão',disabled},{value:'tech',label:'Técnico',disabled}]}/></div>
+   <p className="demo-field-note">{value.role==='admin'?'Acesso às telas de gestão e operação.':'Acesso à operação, sem financeiro ou controles de gestão.'}</p>
+  </div>
  </div>;
 }
 export function DemoToolbar({config,onOpen}:{config:DemoConfig;onOpen:()=>void}){
@@ -34,10 +38,10 @@ export function DemoSettings({initial,onApply}:{initial:DemoConfig;onApply:(conf
  const [draft,setDraft]=useState(initial);
  const changed=draft.scenario!==initial.scenario||draft.role!==initial.role;
  return <div className="stack demo-settings">
-  <h2 id="dialog-title">Cenário e perfil</h2>
-  <p>Explore a mesma oficina por outro perfil ou comece outro cenário. As ações acontecem apenas nesta demonstração.</p>
+  <div className="demo-settings-heading"><h2 id="dialog-title">Cenário e perfil</h2>
+  <p>Experimente outro cenário de oficina ou troque o perfil de acesso.</p></div>
   <DemoChoiceFields value={draft} onChange={setDraft}/>
-  <p className="demo-field-note">Trocar de cenário ou recarregar substitui os dados simulados. Trocar apenas de perfil conserva as alterações desta página.</p>
+  <p className="demo-settings-note">Trocar o cenário ou recarregar a página substitui os dados simulados. Trocar apenas o perfil mantém as alterações.</p>
   <div className="demo-settings-actions"><Button variant="outline" onClick={()=>onApply(initial,true)}><RotateCcw size={16} aria-hidden/>Reiniciar demonstração</Button><Button disabled={!changed} onClick={()=>onApply(draft,false)}>Aplicar</Button></div>
  </div>;
 }
