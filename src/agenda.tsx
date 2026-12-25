@@ -10,8 +10,9 @@ import {reminderContactMethods,reminderContactLabels,type Job} from '../shared/d
 import {maintenanceReturnRows} from '../shared/maintenance-return.ts';
 import { useEffect,useState } from 'react';
 import {useNavigationDraft} from '@/components/ui/use-navigation-draft';
-import {parseDate} from '@internationalized/date';
-import { CalendarPlus, CalendarDays, ArrowRight, Clock3, ChevronLeft, ChevronRight, AlertTriangle, ClipboardList, Gauge } from 'lucide-react';
+import { AgendaCalendar, type CalendarArrival } from '@/components/application/agenda-calendar';
+import { civilDate, weekCells, type CalendarMode } from '@/lib/agenda-calendar';
+import { CalendarPlus, CalendarDays, ArrowRight, Clock3, ChevronRight, AlertTriangle, ClipboardList, Gauge } from 'lucide-react';
 import type { Appointment } from '../shared/agenda.ts';
 import {isPendingRecommendation,type Recommendation} from '../shared/recommendations.ts';
 import { Button } from '@/components/ui/button';
@@ -27,13 +28,14 @@ const actions = {
   rescheduled: 'Reagendado',
   arrived: 'Recebido',
 };
-function Booking({ a, cancel = false, onSaved, fromReturn, initialVehicleId, fromRecommendation }: { a?: Appointment; cancel?: boolean; onSaved?:(a:Appointment)=>void; fromReturn?:Job; initialVehicleId?:string; fromRecommendation?:Recommendation }) {
+function Booking({ a, cancel = false, onSaved, fromReturn, initialVehicleId, fromRecommendation, initialDay }: { a?: Appointment; cancel?: boolean; onSaved?:(a:Appointment)=>void; fromReturn?:Job; initialVehicleId?:string; fromRecommendation?:Recommendation; initialDay?:string }) {
   const { s, mutate, close, refresh } = useFlow();
   const [id] = useState(() => a?.id ?? crypto.randomUUID());
   const [q, set] = useState('');
   const initialSelected = a?.vehicleId ?? fromReturn?.vehicleId ?? initialVehicleId ?? '';
   const suggestedDate=fromReturn?.reminder?.date??(fromRecommendation?.status==='deferred'?fromRecommendation.history.at(-1)?.deferredUntil:undefined);
-  const initialDate = a?local(a.startsAt):suggestedDate&&suggestedDate>=businessToday()?suggestedDate:'';
+  const preferredDay = suggestedDate ?? initialDay;
+  const initialDate = a?local(a.startsAt):preferredDay&&preferredDay>=businessToday()?preferredDay:'';
   const initialReason = cancel?'':a?.reason??fromReturn?.reminder?.description??fromRecommendation?.description??'';
   const [selected, pick] = useState(initialSelected);
   const [appointmentDate,setAppointmentDate]=useState(initialDate);
@@ -135,12 +137,8 @@ function Booking({ a, cancel = false, onSaved, fromReturn, initialVehicleId, fro
     </Form>
   );
 }
-export type AgendaView='Semana'|'Dia'|'Pendentes'|'Atrasados'|'Retornos'|'Histórico'|'Recomendações';
+export type AgendaView=CalendarMode|'Pendentes'|'Atrasados'|'Retornos'|'Histórico'|'Recomendações';
 const dayOf=(a:Appointment)=>local(a.startsAt).slice(0,10);
-const civilDate=(day:string)=>new Date(day+'T12:00:00Z');
-const shiftDay=(day:string,days:number)=>parseDate(day).add({days}).toString();
-const monday=(day:string)=>shiftDay(day,-((civilDate(day).getUTCDay()+6)%7));
-const shortWeekday=new Intl.DateTimeFormat('pt-BR',{weekday:'short',timeZone:'UTC'});
 const dayFormatter=new Intl.DateTimeFormat('pt-BR',{weekday:'long',day:'2-digit',month:'long',year:'numeric',timeZone:'UTC'});
 const shortDate=new Intl.DateTimeFormat('pt-BR',{day:'2-digit',month:'short',timeZone:'UTC'});
 const lateAppointment=(a:Appointment)=>a.status==='scheduled'&&Date.parse(a.startsAt)<Date.now();
@@ -197,7 +195,7 @@ export function Agenda({initialView='Semana',initialVehicleId}:{initialView?:Age
   const [focusedAppointment,setFocusedAppointment]=useState<{id:string}>();
   const [missingVehicle,setMissingVehicle]=useState(false);
   useEffect(()=>setView(initialView),[initialView]);
-  const weekStart=monday(anchor),weekDays=Array.from({length:7},(_,i)=>shiftDay(weekStart,i)),weekEnd=weekDays[6];
+  const weekDays=weekCells(anchor).filter((day):day is string=>day!==null),weekStart=weekDays[0],weekEnd=weekDays.at(-1)!;
   const sorted=[...s.appointments].sort((a,b)=>Date.parse(a.startsAt)-Date.parse(b.startsAt));
   const pending=sorted.filter(a=>a.status==='scheduled'),late=pending.filter(lateAppointment),history=sorted.filter(a=>a.status!=='scheduled').reverse();
   const counts=new Map<string,number>(),timeCounts=new Map<string,number>();
@@ -205,12 +203,20 @@ export function Agenda({initialView='Semana',initialVehicleId}:{initialView?:Age
   const returnJobs=maintenanceReturnRows(s.jobs,s.vehicles,today);
   const returnData=view==='Retornos'?returnJobs.filter(({job,reminder,info})=>match(q,job.plate,job.model,owners.get(job.clientId)?.name??'',reminder.description,info.date??'',info.targetKm!==undefined?info.targetKm.toLocaleString('pt-BR')+' km':'',info.ownerChanged?'Proprietário alterado':'')):[];
   const recommendations=(s.recommendations??[]).filter(isPendingRecommendation);
-  const calendarMode=view==='Semana'||view==='Dia';
+  const calendarMode=view==='Semana'||view==='Dia'||view==='Mês';
   const next=pending.find(a=>Date.parse(a.startsAt)>=Date.now());
   const selected=view==='Semana'?pending.filter(a=>{const day=dayOf(a);return day>=weekStart&&day<=weekEnd;}):
-    view==='Dia'?pending.filter(a=>dayOf(a)===anchor):
+    (view==='Dia'||view==='Mês')?pending.filter(a=>dayOf(a)===anchor):
     view==='Pendentes'?pending:view==='Atrasados'?late:view==='Histórico'?history:[];
-  const data=selected.map(a=>{const v=vehiclesById.get(a.vehicleId),client=v?owners.get(v.clientId):undefined;return {a,v,client};}).filter(({a,v,client})=>match(q,v?.plate??'',v?.model??'',client?.name??'',a.reason));
+  const rowsFor = (appointments: Appointment[]) => appointments.map(a => {
+    const v = vehiclesById.get(a.vehicleId), client = v ? owners.get(v.clientId) : undefined;
+    return { a, v, client };
+  }).filter(({a,v,client}) => match(q,v?.plate??'',v?.model??'',client?.name??'',a.reason));
+  const data = rowsFor(selected);
+  const calendarArrivals: CalendarArrival[] = calendarMode ? rowsFor(pending).map(({a,v}) => ({
+    id: a.id, day: dayOf(a), time: local(a.startsAt).slice(11), model: v?.model ?? 'Veículo não localizado',
+    plate: v?.plate, late: lateAppointment(a),
+  })) : [];
   const dateGroups=new Map<string,typeof data>();
   for(const row of data){const day=dayOf(row.a),items=dateGroups.get(day)??[];items.push(row);dateGroups.set(day,items);}
   const reveal=(a:Appointment)=>{setAnchor(dayOf(a));setView(a.status==='scheduled'?'Dia':'Histórico');search('');setFocusedAppointment({id:a.id});};
@@ -236,32 +242,24 @@ export function Agenda({initialView='Semana',initialVehicleId}:{initialView?:Age
     });
     return ()=>cancelAnimationFrame(frame);
   },[focusedAppointment]);
-  const booking=(a?:Appointment,cancel=false)=>open(<Booking a={a} cancel={cancel} onSaved={reveal}/>);
+  const booking=(a?:Appointment,cancel=false,initialDay?:string)=>open(<Booking a={a} cancel={cancel} initialDay={initialDay} onSaved={reveal}/>);
   const bookReturn=(j:Job)=>{if(vehiclesById.get(j.vehicleId)?.clientId!==j.clientId)return;const existing=scheduledByVehicle.get(j.vehicleId);if(existing)reveal(existing);else open(<Booking fromReturn={j} onSaved={reveal}/>)};
-  const changeDay=(day:string)=>{if(day){setAnchor(day);if(!calendarMode)setView('Dia');}};
-  const rangeLabel=view==='Dia'?dayFormatter.format(civilDate(anchor)):shortDate.format(civilDate(weekStart))+(weekStart.slice(0,4)!==weekEnd.slice(0,4)?' '+weekStart.slice(0,4):'')+' – '+shortDate.format(civilDate(weekEnd))+' de '+weekEnd.slice(0,4);
-  const emptyTitle=q?'Nenhum resultado':view==='Atrasados'?'Nenhuma chegada atrasada':view==='Histórico'?'Sem histórico de agendamentos':view==='Dia'?'Nenhuma chegada nesta data':view==='Semana'?'Nenhuma chegada nesta semana':'Sem agendamentos pendentes';
+  const selectCalendarDay=(day:string)=>{setAnchor(day);if(view!=='Mês')setView('Dia');};
+  const emptyTitle=q?'Nenhum resultado':view==='Atrasados'?'Nenhuma chegada atrasada':view==='Histórico'?'Sem histórico de agendamentos':(view==='Dia'||view==='Mês')?'Nenhuma chegada nesta data':view==='Semana'?'Nenhuma chegada nesta semana':'Sem agendamentos pendentes';
   return <section className="agenda-page stack">
-    <div className="agenda-toolbar"><SearchBox q={q} set={search} placeholder="Placa, modelo ou cliente"/><Button onClick={()=>booking()}><CalendarPlus aria-hidden/> Novo agendamento</Button></div>
+    <div className="agenda-toolbar"><SearchBox q={q} set={search} placeholder="Placa, modelo ou cliente"/><Button onClick={()=>booking(undefined,false,calendarMode&&anchor>=today?anchor:undefined)}><CalendarPlus aria-hidden/> Novo agendamento</Button></div>
     {missingVehicle&&<p role="status">Veículo não localizado. Escolha um veículo cadastrado para agendar.</p>}
     <div className="agenda-overview" aria-label="Resumo da agenda">
       <div className="agenda-overview-item"><span>Chegadas hoje</span><strong>{counts.get(today)??0}</strong></div>
       {next&&<Button variant="outline" className="agenda-next" onClick={()=>reveal(next)}><span><small>Próxima chegada</small><strong>{shortDate.format(civilDate(dayOf(next)))} · {local(next.startsAt).slice(11)}</strong></span><ChevronRight size={17} aria-hidden="true"/></Button>}
     </div>
     <div className="agenda-calendar">
-      <div className="agenda-viewbar"><FilterTabs<AgendaView> className="agenda-calendar-mode" label="Visualização do calendário" items={[{value:'Semana',label:'Semana'},{value:'Dia',label:'Dia'}]} value={view} onValueChange={setView}/><FilterTabs<AgendaView> className="agenda-list-mode" label="Filtrar agendamentos e acompanhamentos" items={[{value:'Pendentes',label:'Pendentes',count:pending.length},{value:'Atrasados',label:'Atrasados',count:late.length},{value:'Retornos',label:'Retornos',count:returnJobs.length},{value:'Histórico',label:'Histórico',count:history.length},{value:'Recomendações',label:'Recomendações',count:recommendations.length}]} value={view} onValueChange={setView}/></div>
-      {calendarMode&&<>
-        <div className="agenda-calendar-toolbar">
-          <div className="agenda-calendar-navigation"><Button variant="outline" size="sm" aria-label={view==='Dia'?'Dia anterior':'Semana anterior'} onClick={()=>setAnchor(d=>shiftDay(d,view==='Dia'?-1:-7))}><ChevronLeft aria-hidden="true"/></Button><Button variant="outline" size="sm" onClick={()=>setAnchor(today)}>Hoje</Button><Button variant="outline" size="sm" aria-label={view==='Dia'?'Próximo dia':'Próxima semana'} onClick={()=>setAnchor(d=>shiftDay(d,view==='Dia'?1:7))}><ChevronRight aria-hidden="true"/></Button></div>
-          <strong className="agenda-range" aria-live="polite">{rangeLabel}</strong>
-          <DateTimeField label="Ir para data" value={anchor} onValueChange={changeDay} min="1900-01-01" max="9999-12-31"/>
-        </div>
-        <div className="agenda-week-strip" role="group" aria-label="Dias da semana">
-          {weekDays.map(day=>{const count=counts.get(day)??0,date=civilDate(day);return <Button key={day} variant="outline" className="agenda-week-day" aria-pressed={day===anchor} data-today={day===today||undefined} onClick={()=>{setAnchor(day);setView('Dia')}}><small>{shortWeekday.format(date).replace('.','')}</small>{' '}<strong>{day.slice(8)}</strong>{' '}<span className="agenda-day-count">{count}</span><span className="sr-only"> {count===1?'chegada agendada':'chegadas agendadas'} · {dayFormatter.format(date)}</span></Button>})}
-        </div>
-        <small className="agenda-timezone">Horários de Brasília · números indicam chegadas agendadas</small>
-      </>}
+      <div className="agenda-viewbar"><FilterTabs<AgendaView> className="agenda-calendar-mode" label="Visualização do calendário" items={[{value:'Dia',label:'Dia'},{value:'Semana',label:'Semana'},{value:'Mês',label:'Mês'}]} value={view} onValueChange={setView}/></div>
+      {calendarMode&&<AgendaCalendar mode={view as CalendarMode} anchor={anchor} today={today} arrivals={calendarArrivals}
+        onNavigate={setAnchor} onSelectDay={selectCalendarDay} onOpenArrival={id=>{const appointment=pending.find(a=>a.id===id);if(appointment)reveal(appointment);}}
+        onCreate={day=>booking(undefined,false,day)}/>}
     </div>
+    <div className="agenda-list-navigation"><FilterTabs<AgendaView> className="agenda-list-mode" label="Filtrar agendamentos e acompanhamentos" items={[{value:'Pendentes',label:'Pendentes',count:pending.length},{value:'Atrasados',label:'Atrasados',count:late.length},{value:'Retornos',label:'Retornos',count:returnJobs.length},{value:'Histórico',label:'Histórico',count:history.length},{value:'Recomendações',label:'Recomendações',count:recommendations.length}]} value={view} onValueChange={setView}/></div>
     {view==='Recomendações'?<RecommendationQueue rows={recommendations} query={q} index={index} today={today} reveal={reveal} clearSearch={()=>search('')}/>:view==='Retornos'?<section className="agenda-board" aria-label="Retornos de manutenção">
       <div className="agenda-results"><h2>Retornos de manutenção</h2><small role="status">{returnData.length} de {returnJobs.length} pendentes</small></div>
       <small className="agenda-timezone">Lembretes de OS não reservam horário. A quilometragem é avaliada apenas pela última leitura registrada, não pela leitura atual.</small>
@@ -290,14 +288,14 @@ export function Agenda({initialView='Semana',initialVehicleId}:{initialView?:Age
         <div className="agenda-actions">{!info.ownerChanged&&<><Button onClick={()=>bookReturn(j)}>{existing?'Conferir agendamento':'Agendar chegada'} <ArrowRight aria-hidden/></Button>{admin&&<Button variant="outline" onClick={()=>open(<RegisterReturnContact job={j}/>)}>Registrar contato</Button>}</>}<Button variant="outline" onClick={()=>go('ficha/'+j.id)}>Abrir OS</Button></div>
       </article>})}
     </section>:<section className="agenda-board" aria-label="Agendamentos">
-      <div className="agenda-results"><h2>{view==='Histórico'?'Histórico de visitas':view==='Pendentes'?'Próximas chegadas e pendências':view==='Atrasados'?'Chegadas em atraso':'Chegadas agendadas'}</h2><small role="status">{data.length} {data.length===1?'agendamento':'agendamentos'}{q?' encontrado(s)':''}</small></div>
+      <div className="agenda-results"><h2>{view==='Histórico'?'Histórico de visitas':view==='Pendentes'?'Próximas chegadas e pendências':view==='Atrasados'?'Chegadas em atraso':(view==='Dia'||view==='Mês')?'Chegadas em '+shortDate.format(civilDate(anchor)):'Chegadas agendadas'}</h2><small role="status">{data.length} {data.length===1?'agendamento':'agendamentos'}{q?' encontrado(s)':''}</small></div>
       {!data.length&&<EmptyState className="agenda-empty" heading="h3" icon={<CalendarDays aria-hidden/>} title={emptyTitle} description={q?'Confira a busca ou limpe o filtro.':view==='Histórico'?'Visitas recebidas e canceladas aparecem aqui.':view==='Atrasados'?undefined:'Você pode escolher outra data ou agendar uma visita.'}>
-        {q?<Button variant="outline" onClick={()=>search('')}>Limpar busca</Button>:calendarMode&&next&&dayOf(next)!==anchor?<Button variant="outline" onClick={()=>reveal(next)}>Ir para próxima chegada</Button>:view==='Histórico'||view==='Atrasados'?<Button variant="outline" onClick={()=>setView('Pendentes')}>Ver pendentes</Button>:<Button variant="outline" onClick={()=>booking()}>Agendar visita</Button>}
+        {q?<Button variant="outline" onClick={()=>search('')}>Limpar busca</Button>:calendarMode&&next&&dayOf(next)!==anchor?<Button variant="outline" onClick={()=>reveal(next)}>Ir para próxima chegada</Button>:view==='Histórico'||view==='Atrasados'?<Button variant="outline" onClick={()=>setView('Pendentes')}>Ver pendentes</Button>:<Button variant="outline" onClick={()=>booking(undefined,false,calendarMode&&anchor>=today?anchor:undefined)}>Agendar visita</Button>}
       </EmptyState>}
       {[...dateGroups.entries()].map(([day,rows])=><section className="agenda-day-entry" key={day} aria-label={dayFormatter.format(civilDate(day))}>
         <h3 className="agenda-day-label"><CalendarDays aria-hidden/>{day===today?'Hoje · ':''}{dayFormatter.format(civilDate(day))}<span>{rows.length}</span></h3>
         {rows.map(({a,v,client})=>{const late=lateAppointment(a),simultaneous=a.status==='scheduled'?timeCounts.get(local(a.startsAt))??0:0,activeJob=a.status==='scheduled'?visits.get(a.vehicleId)?.active:undefined;return <article className="booking agenda-booking" key={a.id} id={'agenda-appointment-'+a.id} tabIndex={-1} aria-label={'Agendamento '+(v?.plate??'')+' · '+label(a.startsAt)} data-late={late||undefined}>
-          <div className="agenda-booking-main"><div className="agenda-time"><Clock3 aria-hidden/><time dateTime={a.startsAt}>{label(a.startsAt)}</time></div><div className="agenda-car">{v?<VehicleIdentity v={v} client={client} art showPhone={false}/>:<strong>Veículo não localizado</strong>}</div><Badge variant={late?'destructive':'secondary'}>{late?'Em atraso':a.status==='scheduled'?'Agendado':a.status==='arrived'?'Recebido':'Cancelado'}</Badge></div>
+          <div className="agenda-booking-main"><div className="agenda-time"><Clock3 aria-hidden/><time dateTime={a.startsAt} aria-label={label(a.startsAt)}>{local(a.startsAt).slice(11)}</time></div><div className="agenda-car">{v?<VehicleIdentity v={v} client={client} art showPhone={false}/>:<strong>Veículo não localizado</strong>}</div><Badge variant={late?'destructive':'secondary'}>{late?'Em atraso':a.status==='scheduled'?'Agendado':a.status==='arrived'?'Recebido':'Cancelado'}</Badge></div>
           <p className="agenda-reason">{a.reason}</p>
           {simultaneous>1&&<small className="agenda-overlap">{simultaneous} chegadas agendadas neste horário</small>}
           {activeJob&&<small className="agenda-timezone">Este veículo já está no pátio. Receba a próxima visita após encerrar a ficha atual.</small>}
