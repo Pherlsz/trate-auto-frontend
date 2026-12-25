@@ -54,8 +54,6 @@
 .agenda-slot-add svg{width:14px;height:14px;flex:none}
 .agenda-slot-add:hover,.agenda-more-arrivals:hover{color:var(--primary);background:var(--soft)}
 .agenda-more-arrivals{background:var(--soft);color:var(--ink)}
-.agenda-week-compact .agenda-week-column{min-height:0}
-.agenda-week-compact .agenda-week-date{border-bottom:0}
 .agenda-weekday-heading{display:flex;align-items:center;justify-content:center;min-height:35px;border-inline-end:1px solid var(--line);border-bottom:1px solid var(--line);background:#fafbfb;color:var(--muted);font-size:12px;font-weight:600}
 .agenda-month-cell{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:7px;min-height:80px;padding:9px 10px;border-inline-end:1px solid var(--line);border-bottom:1px solid var(--line)}
 .agenda-month-grid>*:nth-last-child(-n+7){border-bottom:0}
@@ -78,7 +76,7 @@
  .agenda-slot-add span{display:none}
 }
 @media(max-width:767px){
- .agenda-week-column,.agenda-week-compact .agenda-week-column{min-height:0}
+ .agenda-week-column{min-height:0}
  .agenda-week-arrivals{display:none}
  .agenda-week-date{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-height:86px;padding:7px 2px;gap:3px;border-bottom:0}
  .agenda-cell-date{width:27px;height:27px;font-size:17px;border-radius:7px}
@@ -201,3 +199,23 @@
  .agenda-month-grid .agenda-month-cell .agenda-cell-head{align-items:center;justify-content:flex-start}
  .agenda-overview:has(.agenda-overview-item:only-child){width:100%}
 }
+/* A daily view has one selected civil date; the detailed arrival list follows. */
+.agenda-day-summary{
+ display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;padding:12px 0 0;border-top:1px solid var(--line);
+ color:var(--muted);font-size:13px;line-height:1.4
+}
+.agenda-day-summary>span{display:flex;align-items:center;gap:7px}
+.agenda-day-summary svg{width:17px;height:17px;color:var(--primary);flex:none}
+.agenda-day-summary .agenda-day-late{color:var(--danger-foreground);font-weight:600}
+.agenda-day-timezone{margin-inline-start:auto}
+/* This button is an entire segment of a summary card, not a floating CTA.
+   Suppress both the board's transform and the app's pressed scale. */
+.agenda-overview .agenda-next,
+.agenda-overview .agenda-next:is(:active,[data-pressed]){
+ transform:none!important;
+ transition:background-color 130ms ease,color 130ms ease;
+}
+.agenda-overview .agenda-next:hover{background:var(--soft)}
+.agenda-overview .agenda-next:is(:active,[data-pressed]){background:color-mix(in srgb,var(--pale) 82%,var(--primary))}
+.agenda-overview .agenda-next:focus-visible{outline:2px solid var(--ring);outline-offset:-3px}
+@media(max-width:767px){.agenda-day-summary{font-size:12px}.agenda-day-timezone{margin-inline-start:0}}

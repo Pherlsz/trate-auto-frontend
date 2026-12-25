@@ -18,7 +18,7 @@
   }
   button:hover,.btn:hover,.plain:hover{background:var(--soft);}
   @media (prefers-reduced-motion: no-preference) {
-    :is(button:not(.icon), .btn, [data-slot=button]):active:not(:disabled) {
+    :is(button:not(.icon), .btn, [data-slot=button]):active:not(:disabled):not([data-press-stable]) {
       scale: 0.985;
     }
   }

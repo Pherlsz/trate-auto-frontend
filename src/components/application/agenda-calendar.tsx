@@ -29,7 +29,8 @@ export function AgendaCalendar({ mode, anchor, today, arrivals, onNavigate, onSe
     items.push(arrival);
     byDay.set(arrival.day, items);
   }
-  const cells = mode === 'Mês' ? monthCells(anchor) : weekCells(anchor);
+  const cells = mode === 'Mês' ? monthCells(anchor) : mode === 'Semana' ? weekCells(anchor) : [];
+  const dailyArrivals = byDay.get(anchor) ?? [];
   const previous = stepCalendar(anchor, mode, -1);
   const next = stepCalendar(anchor, mode, 1);
   const noun = mode === 'Mês' ? 'mês' : mode === 'Semana' ? 'semana' : 'dia';
@@ -45,7 +46,13 @@ export function AgendaCalendar({ mode, anchor, today, arrivals, onNavigate, onSe
       <strong className="agenda-range" aria-live="polite">{calendarRangeLabel(anchor, mode)}</strong>
       <DateTimeField label="Ir para data" value={anchor} onValueChange={day => { if (day) onNavigate(day); }} min={agendaMinDay} max={agendaMaxDay} />
     </div>
-    {mode === 'Mês' ? (
+    {mode === 'Dia' ? (
+      <div className="agenda-day-summary" role="status">
+        <span><CalendarDays aria-hidden />{countLabel(dailyArrivals.length)} neste dia</span>
+        {dailyArrivals.some(item => item.late) && <span className="agenda-day-late">{dailyArrivals.filter(item => item.late).length} em atraso</span>}
+        <span className="agenda-day-timezone">Horários de Brasília</span>
+      </div>
+    ) : mode === 'Mês' ? (
       <div className="agenda-month-grid" role="group" aria-label="Calendário mensal">
         {weekdays.map(day => <div className="agenda-weekday-heading" key={day}>{day}</div>)}
         {cells.map((day, i) => {
@@ -62,7 +69,7 @@ export function AgendaCalendar({ mode, anchor, today, arrivals, onNavigate, onSe
         })}
       </div>
     ) : (
-      <div className={'agenda-week-grid' + (mode === 'Dia' ? ' agenda-week-compact' : '')} role="group" aria-label="Dias da semana">
+      <div className="agenda-week-grid" role="group" aria-label="Dias da semana">
         {cells.map((day, i) => {
           if (!day) return <div key={'blank-' + i} className="agenda-week-column agenda-calendar-blank" aria-hidden />;
           const items = byDay.get(day) ?? [];
@@ -72,7 +79,7 @@ export function AgendaCalendar({ mode, anchor, today, arrivals, onNavigate, onSe
               <span className="agenda-cell-date">{Number(day.slice(8))}</span>
               {items.length > 0 && <span className="agenda-cell-count" data-late={items.some(item => item.late) || undefined}>{items.length}</span>}
             </button>
-            {mode === 'Semana' && <div className="agenda-week-arrivals">
+            <div className="agenda-week-arrivals">
               {items.slice(0, 3).map(item => <button type="button" className="agenda-arrival-event" key={item.id} data-late={item.late || undefined}
                 aria-label={'Abrir agendamento ' + item.time + ', ' + item.model + (item.plate ? ', ' + item.plate : '') + (item.late ? ' · em atraso' : '')}
                 onClick={() => onOpenArrival(item.id)}>
@@ -82,11 +89,11 @@ export function AgendaCalendar({ mode, anchor, today, arrivals, onNavigate, onSe
               </button>)}
               {items.length > 3 && <button type="button" className="agenda-more-arrivals" onClick={() => onSelectDay(day)}>+{items.length - 3} chegadas</button>}
               {items.length === 0 && day >= today && <button type="button" className="agenda-slot-add" aria-label={'Agendar chegada em ' + fullCivilDate(day)} onClick={() => onCreate(day)}><Plus aria-hidden /> <span>Agendar</span></button>}
-            </div>}
+            </div>
           </div>;
         })}
       </div>
     )}
-    <div className="agenda-calendar-legend"><span><CalendarDays aria-hidden /> Chegadas agendadas</span><span><i aria-hidden /> Em atraso</span><span>Horários de Brasília</span></div>
+    {mode !== 'Dia' && <div className="agenda-calendar-legend"><span><CalendarDays aria-hidden /> Chegadas agendadas</span><span><i aria-hidden /> Em atraso</span><span>Horários de Brasília</span></div>}
   </>;
 }

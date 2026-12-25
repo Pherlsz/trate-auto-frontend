@@ -251,7 +251,7 @@ export function Agenda({initialView='Semana',initialVehicleId}:{initialView?:Age
     {missingVehicle&&<p role="status">Veículo não localizado. Escolha um veículo cadastrado para agendar.</p>}
     <div className="agenda-overview" aria-label="Resumo da agenda">
       <div className="agenda-overview-item"><span>Chegadas hoje</span><strong>{counts.get(today)??0}</strong></div>
-      {next&&<Button variant="outline" className="agenda-next" onClick={()=>reveal(next)}><span><small>Próxima chegada</small><strong>{shortDate.format(civilDate(dayOf(next)))} · {local(next.startsAt).slice(11)}</strong></span><ChevronRight size={17} aria-hidden="true"/></Button>}
+      {next&&<Button variant="outline" className="agenda-next" data-press-stable="true" onClick={()=>reveal(next)}><span><small>Próxima chegada</small><strong>{shortDate.format(civilDate(dayOf(next)))} · {local(next.startsAt).slice(11)}</strong></span><ChevronRight size={17} aria-hidden="true"/></Button>}
     </div>
     <div className="agenda-calendar">
       <div className="agenda-viewbar"><FilterTabs<AgendaView> className="agenda-calendar-mode" label="Visualização do calendário" items={[{value:'Dia',label:'Dia'},{value:'Semana',label:'Semana'},{value:'Mês',label:'Mês'}]} value={view} onValueChange={setView}/></div>
