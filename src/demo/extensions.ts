@@ -99,5 +99,3 @@ export function handleDemoExtension(ctx:DemoContext,route:string,data:unknown):u
  switch(path){case 'item':return saveItem(ctx,d);case 'post':return post(ctx,d);case 'expense-reversals':return reverse(ctx,d);case 'suppliers':return supplier(ctx,d);case 'purchase-orders':return purchase(ctx,d);case 'payables':return payable(ctx,d);case 'appointment':return appointment(ctx,d);case 'settings':return settings(ctx,d);case 'inspection-template':return template(ctx,d);case 'inspection':return inspection(ctx,d);case 'inspection-access':return inspectionAccess(ctx,d);case 'templates':return quoteTemplate(ctx,d);case 'recommendations':return recommendation(ctx,d);}
  if(path.startsWith('jobs/')&&d.action==='reverse')return reverse(ctx,d,path.slice(5));return undefined;
 }
-
-
