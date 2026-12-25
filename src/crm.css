@@ -122,12 +122,46 @@
 .catalog-view .catalog-context p{margin:0}
 .crm-catalog-empty{grid-column:1/-1}
 .crm-show-more{justify-self:center;align-self:center;width:min(100%,350px)}
-.crm-item-form{min-width:0}
-.crm-item-form .catalog-edit-section{padding-top:9px;gap:9px}
-.crm-item-form .catalog-edit-section h3{margin:0}
-.crm-item-form .catalog-quote-form{min-width:0}
+/* Catalog editor: compact essentials; technical identity and quote history are disclosures. */
+.crm-item-form{min-width:0;gap:20px}
+.crm-item-section{display:grid;gap:10px;min-width:0}
+.crm-item-section+.crm-item-section{border-top:1px solid var(--line);padding-top:18px}
+.crm-item-section h3,.crm-item-suppliers h3{margin:0;font-size:15px;font-weight:650;line-height:1.35}
+.crm-item-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;min-width:0;align-items:start}
+.crm-item-main-fields{grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:end}
+.crm-item-storage{grid-column:1/-1}
+@media(min-width:850px){.crm-item-stock-fields{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr)}.crm-item-stock-fields .crm-item-storage{grid-column:auto}}
+.crm-item-grid-full{grid-column:1/-1}
+.crm-item-grid>label,.crm-item-grid>.ds-form-field{min-width:0}
+.crm-item-grid label small{font-weight:400;font-size:12px;line-height:1.4}
+.crm-item-reference{display:grid;gap:6px;padding:12px;background:var(--soft);border-radius:9px;min-width:0}
+.crm-item-reference h4{margin:0;font-size:14px}
+.crm-item-disclosure{min-width:0;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.crm-item-disclosure>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;padding:12px 14px;min-height:56px;margin:0;color:var(--ink);border-radius:9px}
+.crm-item-disclosure>summary::-webkit-details-marker{display:none}
+.crm-item-disclosure>summary>span{display:grid;gap:3px;min-width:0}
+.crm-item-disclosure>summary b{font-size:14px;line-height:1.35;font-weight:650}
+.crm-item-disclosure>summary small{font-weight:400;font-size:12px;line-height:1.4}
+.crm-item-disclosure>summary>svg{flex:none;color:var(--muted)}
+.crm-item-disclosure>summary:hover{background:var(--soft)}
+.crm-item-disclosure>summary:focus-visible{outline-offset:-3px}
+.crm-item-disclosure[open]>summary{border-radius:9px 9px 0 0;border-bottom:1px solid var(--line)}
+.crm-item-disclosure[open]>summary>svg{rotate:180deg}
+.crm-item-disclosure-content{display:grid;gap:12px;padding:14px;min-width:0}
+.crm-item-suppliers{display:grid;gap:12px;min-width:0}
+.crm-item-suppliers-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;min-width:0}
+.crm-item-suppliers-head>div{display:grid;gap:4px;min-width:0;flex:1 1 180px}
+.crm-item-suppliers-head>button{min-height:44px;height:auto;white-space:normal;max-width:100%}
+.crm-item-suppliers-head>button:active:not(:disabled){transform:none}
+.crm-item-form .catalog-quote-form{min-width:0;gap:12px}
 .crm-item-form .catalog-quote-form .between{flex-wrap:wrap}
 .crm-item-form .catalog-quote-form button{min-height:44px}
+@media(max-width:560px){
+ .crm-item-main-fields{grid-template-columns:1fr}
+ .crm-item-grid{grid-template-columns:1fr}
+ .crm-item-suppliers-head>button{width:100%}
+ .crm-item-disclosure>summary,.crm-item-disclosure-content{padding:12px}
+}
 @media(max-width:767px){
  .crm-catalog-toolbar{align-items:stretch}
  .crm-catalog-toolbar>button{width:100%}

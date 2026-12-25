@@ -61,7 +61,7 @@ function EditVehicle({ clientId, vehicle }: { clientId: string; vehicle?: Vehicl
   return (
     <Form
       title={vehicle ? 'Editar veículo' : 'Novo veículo'}
-      submit="Salvar veículo"
+      submit="Salvar veículo" dialogSize="wide"
       run={async (d) => { draft.markSaving();setSubmitting(true); try { await mutate('car', { id: vehicle?.id, expectedRevision:vehicle?vehicle.revision??0:undefined, clientId, ...vehicleData(d) }); completed.current=true;draft.markClean();close(); } catch(error){if(dirty)draft.markDirty();else draft.markClean();throw error;} finally { setSubmitting(false); } }}
     >
       <div className="crm-summary"><b>Cliente: {owner?.name}</b><small>{vehicle?'Edite os dados atuais; fichas e leituras anteriores não serão alteradas.':'O veículo será vinculado a este cliente.'}</small>{history[0]&&<small>Última entrada: {history[0].km.toLocaleString('pt-BR')} km em {fmt(history[0].created)}</small>}</div>

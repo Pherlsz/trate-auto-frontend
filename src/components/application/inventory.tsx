@@ -1,6 +1,6 @@
 import '@/crm.css';
 import {useMemo,useRef,useState,useSyncExternalStore,type ReactNode} from 'react';
-import {Pencil,Plus,Package,Info,X,Search,ClipboardList,ArrowUpRight,Download} from 'lucide-react';
+import {Pencil,Plus,Package,Info,X,Search,ClipboardList,ArrowUpRight,Download,ChevronDown} from 'lucide-react';
 import {Button} from '@/components/ui/button';
 import {useNavigationDraft} from '@/components/ui/use-navigation-draft';
 import {DateTimeField} from '@/components/ui/date-time-field';
@@ -52,11 +52,14 @@ function EditItem({ item, reference, service }: { item?: Item; reference?:Catalo
   const initialService=service??item?.serviceReference;
   const locked=!!initial?.referenceId||!!initialService;
   const [quotes,setQuotes]=useState<OfferDraft[]>(()=>item?.supplierQuotes?.map(offerDraft)??[]);
+  const [quotesOpen,setQuotesOpen]=useState(false);
   function patchQuote(index:number,patch:Partial<OfferDraft>){markDirty();setQuotes(current=>current.map((q,i)=>i===index?{...q,...patch}:q));}
   return (
     <Form
       title={item&&reference?'Confirmar vínculo à referência':item&&service?'Confirmar vínculo ao serviço':item ? 'Editar item' : reference ? 'Cadastrar referência no estoque' : service?'Cadastrar serviço de referência':'Novo item'}
       submit="Salvar item"
+      dialogSize="wide"
+      dialogDescription={kind==='part'?'Cadastre a peça e os valores praticados pela oficina.':'Cadastre o serviço e os valores praticados pela oficina.'}
       run={async (d) => {
         const selling=itemMoney(d.price,'Venda',true),cost=itemMoney(d.cost,'Custo');
         const stock=kind==='part'?Number(d.stock):0;
@@ -87,62 +90,71 @@ function EditItem({ item, reference, service }: { item?: Item; reference?:Catalo
       }}
     >
       <div className="stack crm-item-form" inert={submitting} onChangeCapture={markDirty}>
-      {reference&&<p className="warn">{item?'Confirme a marca e o código do produto físico. O vínculo não altera o saldo, o custo ou a venda automaticamente.':'A identidade vem do catálogo do fabricante. Informe a venda, o custo de referência da oficina e o saldo físico. Nada será importado automaticamente.'}</p>}
-      {service&&<p className="warn">Serviço de referência. Informe preço de venda e custo da oficina; não há cobrança ou cadastro automático.</p>}
-      <ChoiceSelect label="Tipo" disabled={!!item||!!reference||!!service} value={kind} onValueChange={value=>{set(value as Item['kind']);markDirty();}} options={[{value:'part',label:'Peça'},{value:'service',label:'Serviço'}]}/>
-      <label>
-        Descrição
-        <input required minLength={2} maxLength={locked?300:100} name="name" readOnly={locked} defaultValue={reference?.name??initialService?.name??item?.name} />
-      </label>
-      {initialService&&<section className="catalog-edit-section"><h3>{initialService.categoryLabel}</h3><p>{initialService.description}</p>{initialService.sources.map(source=><small key={source.id}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a></small>)}</section>}
-      <section className="catalog-edit-section">
-        <h3>Estoque e preços da oficina</h3>
-        <div className="grid">
-          <label>Venda (R$)<input required name="price" inputMode="decimal" placeholder="0,00" defaultValue={item?price(item.price):''}/></label>
-          <label>Custo (R$)<input required name="cost" inputMode="decimal" placeholder="0,00" defaultValue={item?price(item.cost):reference||service?'':'0,00'}/></label>
-        </div>
-        {kind === 'part' && (
-          <label>
-            Saldo físico (un.)
-            <input required name="stock" type="number" inputMode="numeric" step="1" min="0" max="999999" value={stockDraft} onChange={e=>setStockDraft(e.target.value)} />
-          </label>
-        )}
-        {kind==='part'&&<label>Estoque mínimo (opcional)<input name="minStock" type="number" inputMode="numeric" min="0" max="999999" step="1" defaultValue={item?.minStock??''} placeholder="Sem mínimo definido"/><small>Quantidade que deseja manter após atender às ordens aprovadas. Deixe em branco para não definir um mínimo.</small></label>}
-        {kind==='part'&&<label>Localização no estoque (opcional)<input name="storageLocation" maxLength={80} defaultValue={item?.storageLocation??''} placeholder="Ex.: Estante B · Prateleira 2"/></label>}
-        {stockChange&&item&&<div className="crm-stock-adjust"><div><b>Ajuste de saldo físico</b><span>{item.stock} → {Number(stockDraft)} un. <strong className={Number(stockDraft)>item.stock?'crm-movement-positive':'crm-movement-negative'}>({Number(stockDraft)>item.stock?'+':''}{Number(stockDraft)-item.stock} un.)</strong></span></div><label>Motivo do ajuste<textarea name="stockReason" required minLength={2} maxLength={1200} placeholder="Ex.: contagem física ou entrada de fornecedor"/></label><small>O motivo será registrado junto à movimentação.</small></div>}
-        <small>Informe os valores da oficina e o saldo contado.</small>
-      </section>
-      {kind==='part'&&<section className="catalog-edit-section">
-        <h3>Identificação da peça</h3><small>Preencha só o que conhece. Marca e código ajudam a encontrar a peça certa depois.</small>
-        {locked?<label>Família<input value={displayFamily(initial?.family)} readOnly/></label>:<ChoiceSelect label="Família" name="family" onValueChange={markDirty} defaultValue={initial?.family??''} options={[
-          {value:'',label:'Sem família informada'},
-          ...(initial?.family&&!Object.hasOwn(catalogFamilies,initial.family)?[{value:initial.family,label:displayFamily(initial.family)}]:[]),
-          ...Object.entries(catalogFamilies).map(([value,label])=>({value,label}))
-        ]}/>}
-        <div className="grid">
-          <label>Marca<input name="brand" maxLength={120} defaultValue={initial?.brand} readOnly={locked}/></label>
-          <label>Código do fabricante (MPN)<input name="manufacturerCode" maxLength={120} defaultValue={initial?.manufacturerCode} readOnly={locked}/></label>
-        </div>
-        <label>SKU interno da oficina (opcional)<input name="localSku" maxLength={120} defaultValue={initial?.localSku}/></label>
-        {locked?<IdentityText identity={initial}/>:<small>Marca e código informados manualmente não recebem verificação automática.</small>}
-        <label>Aplicação informada (não verificada)<textarea name="applicationNote" maxLength={600} defaultValue={initial?.applicationNote} /></label>
-        {locked&&<ApplicationDetails identity={initial}/>}
-      </section>}
-      {kind==='part'&&<section className="catalog-edit-section">
-        <h3>Fornecedores e cotações (gestão)</h3>
-        <small>Cotações históricas ou atuais, separadas do preço de venda e do custo escolhido. Sem preenchimento automático.</small>
-        {quotes.map((q,i)=><div key={i} className="catalog-quote-form">
-          <div className="between"><b>Fornecedor {i+1}</b><Button variant="outline" type="button" onClick={()=>{markDirty();setQuotes(current=>current.filter((_,n)=>n!==i));}}>Remover cotação {i+1}</Button></div>
-          <label>Fornecedor {i+1}<input required maxLength={120} value={q.supplier} onChange={e=>patchQuote(i,{supplier:e.target.value})}/></label>
-          <label>SKU do fornecedor {i+1}<input maxLength={120} value={q.supplierSku} onChange={e=>patchQuote(i,{supplierSku:e.target.value})}/></label>
-          <div className="grid">
-            <label>Preço de compra cotado (R$) {i+1}<input inputMode="decimal" value={q.purchase} onChange={e=>patchQuote(i,{purchase:e.target.value})}/></label>
-            <DateTimeField label={"Data da cotação "+(i+1)} required={!!q.purchase.trim()} value={q.quotedAt} max={businessToday()} onValueChange={value=>patchQuote(i,{quotedAt:value})}/>
+        {reference&&<p className="warn">{item?'Confirme a marca e o código do produto físico. O vínculo não altera o saldo, o custo ou a venda automaticamente.':'A identidade vem do catálogo do fabricante. Informe a venda, o custo de referência da oficina e o saldo físico. Nada será importado automaticamente.'}</p>}
+        {service&&<p className="warn">Serviço de referência. Informe preço de venda e custo da oficina; não há cobrança ou cadastro automático.</p>}
+        <section className="crm-item-section" aria-labelledby="item-basic-title">
+          <h3 id="item-basic-title">Dados do item</h3>
+          <div className="crm-item-grid crm-item-main-fields">
+            <ChoiceSelect label="Tipo" disabled={!!item||!!reference||!!service} value={kind} onValueChange={value=>{set(value as Item['kind']);markDirty();}} options={[{value:'part',label:'Peça'},{value:'service',label:'Serviço'}]}/>
+            <label>Descrição<input required minLength={2} maxLength={locked?300:100} name="name" readOnly={locked} defaultValue={reference?.name??initialService?.name??item?.name} /></label>
           </div>
-          <label>Referência da cotação {i+1}<input maxLength={500} value={q.reference} onChange={e=>patchQuote(i,{reference:e.target.value})}/></label>
-        </div>)}
-        <Button variant="outline" type="button" disabled={quotes.length>=30} onClick={()=>{markDirty();setQuotes(current=>[...current,newOffer()]);}}><Plus/>Adicionar fornecedor/cotação</Button>
-      </section>}
+          {initialService&&<div className="crm-item-reference"><h4>{initialService.categoryLabel}</h4><p>{initialService.description}</p>{initialService.sources.map(source=><small key={source.id}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a></small>)}</div>}
+        </section>
+        <section className="crm-item-section" aria-labelledby="item-price-title">
+          <h3 id="item-price-title">Preços da oficina</h3>
+          <div className="crm-item-grid">
+            <label>Venda (R$)<input required name="price" inputMode="decimal" placeholder="0,00" defaultValue={item?price(item.price):''}/></label>
+            <label>Custo (R$)<input required name="cost" inputMode="decimal" placeholder="0,00" defaultValue={item?price(item.cost):reference||service?'':'0,00'}/></label>
+          </div>
+        </section>
+        {kind==='part'&&<section className="crm-item-section" aria-labelledby="item-stock-title">
+          <h3 id="item-stock-title">Estoque físico</h3>
+          <div className="crm-item-grid crm-item-stock-fields">
+            <label>Saldo físico (un.)<input required name="stock" type="number" inputMode="numeric" step="1" min="0" max="999999" value={stockDraft} onChange={e=>setStockDraft(e.target.value)} /></label>
+            <label>Estoque mínimo (opcional)<input name="minStock" type="number" inputMode="numeric" min="0" max="999999" step="1" defaultValue={item?.minStock??''} placeholder="Sem mínimo definido"/><small>Quantidade que deseja manter após atender às ordens aprovadas.</small></label>
+            <label className="crm-item-storage">Localização no estoque (opcional)<input name="storageLocation" maxLength={80} defaultValue={item?.storageLocation??''} placeholder="Ex.: Estante B · Prateleira 2"/></label>
+          </div>
+          {stockChange&&item&&<div className="crm-stock-adjust"><div><b>Ajuste de saldo físico</b><span>{item.stock} → {Number(stockDraft)} un. <strong className={Number(stockDraft)>item.stock?'crm-movement-positive':'crm-movement-negative'}>({Number(stockDraft)>item.stock?'+':''}{Number(stockDraft)-item.stock} un.)</strong></span></div><label>Motivo do ajuste<textarea name="stockReason" required minLength={2} maxLength={1200} placeholder="Ex.: contagem física ou entrada de fornecedor"/></label><small>O motivo será registrado junto à movimentação.</small></div>}
+        </section>}
+        {kind==='part'&&<details className="crm-item-disclosure" open={locked||undefined}>
+          <summary><span><b>Identificação da peça</b><small>{locked?'Referência documentada pelo fabricante':'Opcional · família, marca, código, SKU e aplicação'}</small></span><ChevronDown size={18} aria-hidden/></summary>
+          <div className="crm-item-disclosure-content">
+            <small>Preencha só o que conhece. Marca e código ajudam a encontrar a peça certa depois.</small>
+            <div className="crm-item-grid">
+              {locked?<label>Família<input value={displayFamily(initial?.family)} readOnly/></label>:<ChoiceSelect label="Família" name="family" onValueChange={markDirty} defaultValue={initial?.family??''} options={[
+                {value:'',label:'Sem família informada'},
+                ...(initial?.family&&!Object.hasOwn(catalogFamilies,initial.family)?[{value:initial.family,label:displayFamily(initial.family)}]:[]),
+                ...Object.entries(catalogFamilies).map(([value,label])=>({value,label}))
+              ]}/>}
+              <label>SKU interno da oficina (opcional)<input name="localSku" maxLength={120} defaultValue={initial?.localSku}/></label>
+              <label>Marca<input name="brand" maxLength={120} defaultValue={initial?.brand} readOnly={locked}/></label>
+              <label>Código do fabricante (MPN)<input name="manufacturerCode" maxLength={120} defaultValue={initial?.manufacturerCode} readOnly={locked}/></label>
+              <label className="crm-item-grid-full">Aplicação informada (não verificada)<textarea name="applicationNote" maxLength={600} defaultValue={initial?.applicationNote} /></label>
+            </div>
+            {locked?<><IdentityText identity={initial}/><ApplicationDetails identity={initial}/></>:<small>Marca e código informados manualmente não recebem verificação automática.</small>}
+          </div>
+        </details>}
+        {kind==='part'&&<section className="crm-item-suppliers" aria-labelledby="item-supplier-title">
+          <div className="crm-item-suppliers-head">
+            <div><h3 id="item-supplier-title">Fornecedores e cotações</h3><small>Opcional · preços de compra cotados, separados do custo e da venda.</small></div>
+            <Button variant="outline" type="button" data-press-stable disabled={quotes.length>=30} onClick={()=>{markDirty();setQuotes(current=>[...current,newOffer()]);setQuotesOpen(true);}}><Plus/>Adicionar fornecedor/cotação</Button>
+          </div>
+          {!!quotes.length&&<details className="crm-item-disclosure crm-item-quotes" open={quotesOpen} onToggle={e=>setQuotesOpen(e.currentTarget.open)}>
+            <summary><span><b>{quotes.length} {quotes.length===1?'cotação':'cotações'}</b><small>Histórico de preços registrados pela oficina</small></span><ChevronDown size={18} aria-hidden/></summary>
+            <div className="crm-item-disclosure-content">
+              {quotes.map((q,i)=><div key={i} className="catalog-quote-form">
+                <div className="between"><b>Fornecedor {i+1}</b><Button variant="outline" type="button" onClick={()=>{markDirty();setQuotes(current=>current.filter((_,n)=>n!==i));}}>Remover cotação {i+1}</Button></div>
+                <div className="crm-item-grid">
+                  <label>Fornecedor {i+1}<input required maxLength={120} value={q.supplier} onChange={e=>patchQuote(i,{supplier:e.target.value})}/></label>
+                  <label>SKU do fornecedor {i+1}<input maxLength={120} value={q.supplierSku} onChange={e=>patchQuote(i,{supplierSku:e.target.value})}/></label>
+                  <label>Preço de compra cotado (R$) {i+1}<input inputMode="decimal" value={q.purchase} onChange={e=>patchQuote(i,{purchase:e.target.value})}/></label>
+                  <DateTimeField label={"Data da cotação "+(i+1)} required={!!q.purchase.trim()} value={q.quotedAt} max={businessToday()} onValueChange={value=>patchQuote(i,{quotedAt:value})}/>
+                  <label className="crm-item-grid-full">Referência da cotação {i+1}<input maxLength={500} value={q.reference} onChange={e=>patchQuote(i,{reference:e.target.value})}/></label>
+                </div>
+              </div>)}
+            </div>
+          </details>}
+        </section>}
       </div>
     </Form>
   );

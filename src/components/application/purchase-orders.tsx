@@ -31,7 +31,7 @@ export function PurchaseOrderCreate({item,quantity=1}:{item?:Item;quantity?:numb
  const units=Number(qty),valid=admin&&(uncertain?!!attempt.current:!conflict&&!!selected&&validSupplierChoice(supplier,suppliers,true)&&Number.isInteger(units)&&units>=1&&units<=999999&&(!expectedDate||expectedDate>='1900-01-01'));
  const incomingByItem=useMemo(()=>purchaseOrderIncomingByItem(s.purchaseOrders??[]),[s.purchaseOrders]);
  const incoming=selected?incomingByItem.get(selected.id)??0:0;
- return <Form title="Registrar pedido de compra" submit={uncertain?"Repetir o mesmo registro":"Registrar pedido"} className="purchase-form" disabled={!valid||saving}
+ return <Form title="Registrar pedido de compra" dialogSize="wide" submit={uncertain?"Repetir o mesmo registro":"Registrar pedido"} className="purchase-form" disabled={!valid||saving}
   run={async()=>{
    if(!valid||lock.current)return;
    lock.current=true;guard.markSaving();setSaving(true);

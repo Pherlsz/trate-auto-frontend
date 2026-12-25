@@ -33,7 +33,7 @@ export function PaymentPlanEditor({job}:{job:Job}){
  const generatedAmounts=splitInstallmentAmounts(total,Number(count)),generatedDates=installmentDueDates(first,Number(count));
  function update(index:number,change:Partial<DraftRow>){guard.markDirty();setRows(v=>v.map((row,i)=>i===index?{...row,...change}:row));}
  function generate(){if(!generatedAmounts.length||generatedAmounts.length!==generatedDates.length)return;guard.markDirty();setRows(generatedAmounts.map((amount,i)=>draftRow({amount,due:generatedDates[i]})));}
- return <Form title={job.paymentPlan?'Editar programação de pagamento':'Programar pagamento'} submit="Salvar programação" disabled={!editable||!valid} run={async()=>{
+ return <Form title={job.paymentPlan?'Editar programação de pagamento':'Programar pagamento'} submit="Salvar programação" dialogSize="wide" disabled={!editable||!valid} run={async()=>{
    if(!editable||!valid)throw new Error('Confira as parcelas e o total autorizado.');
    guard.markSaving();setSaving(true);
    try{await mutate('jobs/'+job.id,{action:'paymentPlan',expectedRevision:revision,expectedTotal:total,installments:rows.map((r,i)=>({due:r.due,amount:amounts[i]}))});guard.markClean();close();}

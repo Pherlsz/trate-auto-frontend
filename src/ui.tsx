@@ -96,8 +96,12 @@ export function SearchBox({
       type="search" value={q} onChange={set} aria-label={ariaLabel} placeholder={placeholder} leadingIcon={Search}/>
   );
 }
+const DialogCloseContext=createContext<(()=>void)|null>(null);
+export type DialogSize='compact'|'standard'|'wide'|'expanded';
+
 export function Dialog({children,close,focusKey}:{children:ReactNode;close:()=>void;focusKey?:ReactNode}){
   const ref = useRef<HTMLDialogElement>(null);
+  const requestClose=()=>{if(confirmLeaveDraft('dialog'))close();}
   useEffect(() => {
     const el = ref.current!;
     const opener = document.activeElement instanceof HTMLElement ? document.activeElement : undefined;
@@ -112,6 +116,7 @@ export function Dialog({children,close,focusKey}:{children:ReactNode;close:()=>v
     const el=ref.current;
     if(!el?.open)return;
     el.querySelector<HTMLElement>('.dialog-content')?.scrollTo({top:0});
+    el.querySelector<HTMLElement>('.dialog-form-fields')?.scrollTo({top:0});
     function focusContent(){
       if(!el?.open)return;
       const firstField=[...el.querySelectorAll<HTMLElement>('input:not([type=hidden]):not([type=file]):not([disabled]):not([readonly]), select:not([disabled]), textarea:not([disabled]), [role=combobox]:not([aria-disabled=true])')].find(node=>node.getClientRects().length>0&&!node.closest('[inert]'));
@@ -135,11 +140,11 @@ export function Dialog({children,close,focusKey}:{children:ReactNode;close:()=>v
     return ()=>observer.disconnect();
   },[focusKey]);
   return (
-    <dialog ref={ref} className="app-dialog" onCancel={(e)=>{e.preventDefault();if(confirmLeaveDraft('dialog'))close();}} aria-labelledby="dialog-title">
-      <Button type="button" variant="ghost" size="icon" className="icon dismiss" aria-label="Fechar" onClick={()=>{if(confirmLeaveDraft('dialog'))close();}}>
+    <dialog ref={ref} className="app-dialog" onCancel={(e)=>{e.preventDefault();requestClose();}} aria-labelledby="dialog-title">
+      <Button type="button" variant="ghost" size="icon" className="icon dismiss" aria-label="Fechar" onClick={requestClose}>
         <X aria-hidden/>
       </Button>
-      <div className="dialog-content">{children}</div>
+      <div className="dialog-content"><DialogCloseContext.Provider value={requestClose}>{children}</DialogCloseContext.Provider></div>
       <div data-board-overlay-root className="ds-dialog-overlay-root" />
     </dialog>
   );
@@ -154,6 +159,8 @@ export function Form({
   destructive = false,
   className = '',
   disabled = false,
+  dialogSize = 'standard',
+  dialogDescription,
 }: {
   children?: ReactNode;
   title?: string;
@@ -164,16 +171,32 @@ export function Form({
   destructive?: boolean;
   className?: string;
   disabled?: boolean;
+  dialogSize?: DialogSize;
+  dialogDescription?: string;
 }) {
+  const closeDialog=useContext(DialogCloseContext);
+  const modal=!!closeDialog&&!!title;
   const [error, fail] = useState(''),
     [busy, set] = useState(false);
   const alertRef = useRef<HTMLParagraphElement>(null);
   const inFlight = useRef(false);
   useEffect(()=>{ if(error) alertRef.current?.focus(); }, [error]);
+  const feedback=error&&<p ref={alertRef} className="error" role="alert" tabIndex={-1}>{error}</p>;
+  const submitButton=<Button type="submit" data-press-stable={modal?true:undefined} variant={destructive?'destructive':secondary?'outline':'default'} className={destructive||secondary?'':'primary'} disabled={busy || disabled}>
+    {busy ? 'Salvando…' : submit}
+  </Button>;
   return (
     <form
-      className={'stack ' + className}
+      className={'stack ' + (modal?'dialog-form ':'') + className}
+      data-dialog-size={modal?dialogSize:undefined}
       aria-busy={busy}
+      onInvalidCapture={e=>{
+        // Optional disclosures retain their form data; reveal native invalid
+        // controls before the browser attempts to focus them.
+        if(e.target instanceof HTMLElement){
+          for(let details=e.target.closest('details');details;details=details.parentElement?.closest('details')??null)details.open=true;
+        }
+      }}
       onSubmit={async (e) => {
         e.preventDefault();
         if (inFlight.current || disabled) return;
@@ -199,16 +222,25 @@ export function Form({
         }
       }}
     >
-      {title && <TitleTag id="dialog-title">{title}</TitleTag>}
-      {children}
-      {error && (
-        <p ref={alertRef} className="error" role="alert" tabIndex={-1}>
-          {error}
-        </p>
-      )}
-      <Button type="submit" variant={destructive?'destructive':secondary?'outline':'default'} className={destructive||secondary?'':'primary'} disabled={busy || disabled}>
-        {busy ? 'Salvando…' : submit}
-      </Button>
+      {modal ? <>
+        <header className="dialog-form-header">
+          <TitleTag id="dialog-title">{title}</TitleTag>
+          {dialogDescription&&<p>{dialogDescription}</p>}
+        </header>
+        <div className="stack dialog-form-fields">
+          {feedback}
+          {children}
+        </div>
+        <footer className="dialog-form-footer">
+          <Button type="button" variant="outline" data-press-stable disabled={busy} onClick={()=>closeDialog?.()}>Cancelar</Button>
+          {submitButton}
+        </footer>
+      </> : <>
+        {title && <TitleTag id="dialog-title">{title}</TitleTag>}
+        {children}
+        {feedback}
+        {submitButton}
+      </>}
     </form>
   );
 }
