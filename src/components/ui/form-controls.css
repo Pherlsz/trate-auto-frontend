@@ -47,7 +47,7 @@
 .ds-board-select-trigger[data-disabled]{opacity:.65;cursor:not-allowed;background:var(--soft)}
 .ds-board-select-trigger [data-placeholder]{color:var(--muted)}
 /* Fixed portal host stays in the native top layer, outside the dialog scroll clip. */
-.ds-dialog-overlay-root{position:fixed;inset:0;z-index:200;pointer-events:none;overflow:visible;width:100vw;height:100dvh}
+.ds-dialog-overlay-root{position:fixed;inset:0;z-index:200;pointer-events:none;overflow:visible}
 .ds-dialog-overlay-root>*{pointer-events:auto}
 .ds-form-field label[data-label]{display:flex;flex-direction:row;justify-content:flex-start;align-items:center;gap:4px;text-align:left}
 .ds-form-field label[data-label] svg{flex:none;color:var(--danger-foreground)}
@@ -99,3 +99,7 @@
 
 /* Shared search uses BoardUI shell; neutralize historical absolute search-icon/input styles. */
 .ds-search .ds-search-field{min-height:44px;padding:3px 10px;}.ds-search .ds-search-field svg{position:static;transform:none;width:18px;height:18px;color:var(--muted);flex:none;}.ds-search .ds-search-field input:not([type=hidden]){padding:4px 4px 4px 7px;height:auto;min-width:0;min-height:32px;border:0;background:transparent;outline:none;box-shadow:none;}.ds-search .ds-search-field input:focus-visible{outline:none;box-shadow:none;}@media(max-width:767px){.ds-search .ds-search-field input:not([type=hidden]){font-size:16px;}}
+
+/* Native and BoardUI fields share one label rhythm inside modal forms. */
+.dialog-form-fields .ds-form-field label[data-label]{font-size:var(--ds-text-body);line-height:1.5;font-weight:600}
+.dialog-form-fields .ds-form-field,.dialog-form-fields .ds-board-select{gap:7px}

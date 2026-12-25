@@ -61,7 +61,7 @@
 .estimate-final-total{border-top:1px solid var(--line);padding-top:12px;font-weight:650}
 .estimate-final-total strong{font-size:22px;color:var(--primary);text-align:right}
 .estimate-editor>button[type=submit]{min-height:48px}
-dialog .estimate-workspace{grid-template-columns:1fr}
+/* Expanded dialog and standalone editor share the desktop columns. */
 @media(max-width:1099px){.estimate-workspace{grid-template-columns:1fr}}
 @media(max-width:600px){
  .estimate-summary-band{padding:12px;gap:8px}

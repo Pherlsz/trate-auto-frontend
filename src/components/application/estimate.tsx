@@ -139,7 +139,7 @@ export function Estimate({j,standalone}:{j:Job;standalone?:boolean}){
   const submitIssue=stale?'Reabra a ficha para salvar um orçamento atualizado.':serviceOpen?'Conclua ou feche o cadastro do serviço antes de salvar.':calculator!==null?'Aplique ou cancele o cálculo de mão de obra antes de salvar.':!lines.length?'Inclua uma peça ou serviço.':missing?'Remova o item indisponível antes de salvar.':onlyCustomerParts?'Inclua um serviço cobrado para salvar o orçamento.':!validValues||lines.length>50?'Confira quantidade e preço dos itens.':!validExternal?'Informe a descrição das peças do cliente (2 a 180 caracteres).':!validTotal||amount<=0?'Confira o desconto e o total positivo do orçamento.':'';
   const quickServiceAction=admin&&!serviceOpen?<Button variant={s.items.length?'outline':'default'} disabled={stale||calculator!==null||lines.length>=50} onClick={()=>{draft.markDirty();setServiceNotice('');setServiceOpen(true);}}><Plus size={16} aria-hidden/>Cadastrar serviço</Button>:null;
   const customerPartAction=<Button variant="outline" className="estimate-external-add" disabled={stale||serviceOpen||lines.length>=50} onClick={addExternal}><Plus size={16} aria-hidden/>Peça do cliente</Button>;
-  return <Form className="estimate-form estimate-editor" titleTag={standalone?'h1':'h2'} title={(additional?'Adicional v':'Orçamento v')+(base+1)}
+  return <Form className="estimate-form estimate-editor" dialogSize="expanded" titleTag={standalone?'h1':'h2'} title={(additional?'Adicional v':'Orçamento v')+(base+1)}
     submit={additional?'Salvar adicional':'Salvar orçamento'} disabled={!!submitIssue||saving||templateBusy||serviceBusy}
     run={async()=>{
       if(stale)throw new Error('O atendimento mudou. Reabra a ficha para elaborar outro orçamento.');

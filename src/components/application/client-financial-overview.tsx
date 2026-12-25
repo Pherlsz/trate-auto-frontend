@@ -2,7 +2,7 @@ import {useMemo,useState} from 'react';
 import {ChevronRight,Wallet} from 'lucide-react';
 import {Button} from '@/components/ui/button';
 import {useFlow,key} from '@/ui';
-import {financeToday,prettyDay} from '../../../shared/finance-v6.ts';
+import {financeToday,prettyDay} from '../../../shared/finance.ts';
 import {money} from '../../../shared/domain.ts';
 import {clientFinancialOverview} from '../../../shared/client-financial-overview.ts';
 import './client-financial-overview.css';

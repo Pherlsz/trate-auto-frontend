@@ -1,42 +1,24 @@
 import {safeSessionGet,safeSessionSet} from '@/lib/browser-storage';
 import {useState,useEffect,useRef,lazy,Suspense,Component,type ReactNode} from 'react';
 import { createRoot } from 'react-dom/client';
-import {
-  CarFront,
-  ArrowLeft,
-  CalendarDays,
-  Users,
-  Boxes,
-  Wallet,
-  Contact,
-  RefreshCw,
-  Plus,
-  LogOut,
-  Menu,
-  X,
-  Building2,
-  PanelLeftClose,
-  PanelLeftOpen,
-  Settings as SettingsIcon,
-  Search,
-  LockKeyhole,
-  BarChart3,
-} from 'lucide-react';
+import { ArrowLeft, RefreshCw, Plus, Menu, X, Search } from 'lucide-react';
 import './geist-extra.css';
 import './theme.css';
-import './shell-v9.css';
+import './app-shell.css';
 import { appName } from '../shared/domain.ts';
-document.title = appName+' | Gestão de oficinas';
+document.title = appName+' | Demonstração';
 import type {State,StateUnchanged} from '../shared/domain.ts';
 import { Context, api, ApiProblem, SessionEnd, Logo, go, Dialog, Empty } from './ui.tsx';
 import { FirstSteps } from './components/application/first-steps';
+import { OfficeNavigation, officePages } from './components/application/office-navigation';
+import {demoConfig,selectDemo} from './demo/api';
+import {DemoToolbar,DemoSettings,DemoPortalBanner,type DemoConfig} from './demo/demo-controls';
 import {defaultYardContext,type YardContext} from '@/lib/yard-context';
 import { Button } from '@/components/ui/button';
 import { listenGuardedHashRoute, confirmLeaveDraft, clearDraftNavigation } from './navigation-draft.ts';
 // The shell and session bootstrap stay eager. Login, password change, portal
 // and private screen modules load only after their route/state is reached.
 const Login=lazy(()=>import('./public.tsx').then(m=>({default:m.Login})));
-const ChangePassword=lazy(()=>import('@/components/application/change-password').then(m=>({default:m.ChangePassword})));
 const Customer=lazy(()=>import('./customer.tsx').then(m=>({default:m.Customer})));
 const Dashboard=lazy(()=>import('./dashboard.tsx').then(m=>({default:m.Dashboard})));
 const Agenda=lazy(()=>import('./agenda.tsx').then(m=>({default:m.Agenda})));
@@ -69,19 +51,10 @@ class RouteBoundary extends Component<{children:ReactNode;onClose?:()=>void},{fa
   </section>;
  }
 }
-const pages = [
-  { id: 'patio', name: 'Pátio', icon: CarFront },
-  { id: 'agenda', name: 'Agenda', icon: CalendarDays },
-  { id: 'clientes', name: 'Clientes e veículos', icon: Contact },
-  { id: 'catalogo', name: 'Peças e serviços', icon: Boxes },
-  { id: 'caixa', name: 'Financeiro', icon: Wallet, admin: true },
-  { id: 'relatorios', name: 'Indicadores', icon: BarChart3, admin: true },
-  { id: 'equipe', name: 'Equipe', icon: Users, admin: true },
-  { id: 'configuracoes', name: 'Configurações', icon: SettingsIcon, admin: true },
-];
 function Office({ route }: { route: string }) {
   const [page, id, version] = route.split('/');
   const [yardContext,setYardContext]=useState<YardContext>(defaultYardContext);
+  const [demoEpoch,setDemoEpoch]=useState(0);
   const actorId=useRef<string|undefined>(undefined);
   const [s, set] = useState<State | null>(),
     [error, fail] = useState(''),
@@ -113,7 +86,16 @@ function Office({ route }: { route: string }) {
     if (!menuOpen) return;
     const frame = requestAnimationFrame(() => (navRef.current?.querySelector<HTMLElement>('[aria-current=page]') ?? navRef.current?.querySelector<HTMLElement>('a[href]'))?.focus({preventScroll:true}));
     const escape = (e: KeyboardEvent) => {
-      if(e.key === 'Escape') { e.preventDefault(); closeMenu(); }
+      if (e.defaultPrevented || document.querySelector('.rail-account-popover')) return;
+      if (e.key === 'Escape') { e.preventDefault(); closeMenu(); return; }
+      if (e.key !== 'Tab') return;
+      const closeButton = mobileMenu.current;
+      const links = Array.from(navRef.current?.querySelectorAll<HTMLElement>('a[href], button:not([disabled])') ?? [])
+        .filter(element => element.tabIndex >= 0 && element.getClientRects().length > 0);
+      const first = closeButton ?? links[0];
+      const last = links.at(-1) ?? closeButton;
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last?.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first?.focus(); }
     };
     window.addEventListener('keydown', escape);
     return () => { cancelAnimationFrame(frame); window.removeEventListener('keydown', escape); };
@@ -153,19 +135,22 @@ function Office({ route }: { route: string }) {
     fail('');
   }
   const close = () => open(null);
-  function changedPassword(){
-    clearDraftNavigation();logout();setLoginNotice('Senha alterada. Entre novamente com a nova senha.');go('patio');
-  }
-  function expiredPasswordSession(){
-    clearDraftNavigation();logout();setLoginNotice('Sua sessão expirou. Entre novamente.');go('patio');
-  }
   async function signOut(){
     await api('logout',{});clearDraftNavigation();logout();go('patio');
   }
-  function openPasswordChange(){
+  function applyDemo(config:DemoConfig,reset:boolean){
+    const current=demoConfig(),changingScenario=config.scenario!==current.scenario;
+    if(!reset&&!changingScenario&&config.role===current.role)return;
     if(!confirmLeaveDraft())return;
-    if(menuOpen)closeMenu(false);
-    open(<ChangePassword onSuccess={changedPassword} onExpired={expiredPasswordSession}/>);
+    if((reset||changingScenario)&&!window.confirm(reset?'Reiniciar este cenário? As alterações simuladas desta aba serão descartadas.':'Trocar de cenário? Os dados simulados deste cenário serão substituídos.'))return;
+    try{selectDemo({...config,reset});}
+    catch{notify('Não foi possível alterar a demonstração.');return;}
+    ++session.current;++sequence.current;
+    signedOut.current=false;actorId.current=undefined;
+    referenceCache.current=undefined;stateVersion.current=undefined;stateStale.current=false;
+    clearDraftNavigation();close();toggle(false);notify('');fail('');
+    setYardContext(defaultYardContext);setDemoEpoch(value=>value+1);set(undefined);
+    go('patio');void refresh();
   }
   async function refresh() {
     const n = ++sequence.current;
@@ -287,15 +272,12 @@ function Office({ route }: { route: string }) {
       </div>
     );
   if (!s) return <RouteBoundary><Suspense fallback={<RouteLoading/>}><Login refresh={refresh} notice={loginNotice||undefined}/></Suspense></RouteBoundary>;
-  if(s.me.passwordChangeRequired)return <RouteBoundary key="required-password"><Suspense fallback={<RouteLoading/>}><ChangePassword required onSuccess={changedPassword} onExpired={expiredPasswordSession} onSignOut={signOut}/></Suspense></RouteBoundary>;
   const admin = s.me.role === 'admin';
   const job = s.jobs.find((j) => j.id === id);
   const appointment = s.appointments.find((a) => a.id === id);
   const title =
-    page === 'entrada' || page === 'chegada' ? 'Nova entrada' : page==='primeiros-passos'?'Configurar oficina':pages.find((p) => p.id === page)?.name;
-  const nav = pages.filter((p) => !p.admin || admin);
+    page === 'entrada' || page === 'chegada' ? 'Nova entrada' : page==='primeiros-passos'?'Configurar oficina':officePages.find((p) => p.id === page)?.name;
   const activePage = page === 'primeiros-passos'?'configuracoes':page === 'chegada' ? 'agenda' : ['ficha','entrada','inspecao','orcamento'].includes(page) ? 'patio' : page;
-  const navGroups = [{label:'Oficina', items:nav.filter(p=>!p.admin)},{label:'Gestão', items:nav.filter(p=>p.admin)}].filter(group=>group.items.length);
   const date = new Date().toLocaleDateString('pt-BR', {
     timeZone:'America/Sao_Paulo',
     weekday: 'long',
@@ -303,73 +285,35 @@ function Office({ route }: { route: string }) {
     month: 'long',
   });
   return (
-    <Context.Provider key={s.me.id} value={{ s, admin, refresh, mutate, open, close, notify }}>
-      <a className="skip-link" href="#main-content" onClick={e => { e.preventDefault(); document.getElementById('main-content')?.focus(); }}>Pular para o conteúdo</a>
+    <Context.Provider key={s.me.id+'-'+demoEpoch} value={{ s, admin, refresh, mutate, open, close, notify }}>
+      <a className="skip-link" tabIndex={menuOpen ? -1 : undefined} href="#main-content" onClick={e => { e.preventDefault(); document.getElementById('main-content')?.focus(); }}>Pular para o conteúdo</a>
       <div className={'office-shell' + (expanded ? ' rail-expanded' : '') + (menuOpen ? ' menu-open' : '')}>
       <div className="mobile no-print">
         <Logo />
         <div className="mobile-tools">
-          <Button variant="outline" size="icon" aria-label="Buscar na oficina" aria-keyshortcuts="Control+K Meta+K" className="mobile-search-button" onClick={openSearch}><Search aria-hidden/></Button>
+          <Button variant="outline" size="icon" aria-label="Buscar na oficina" aria-keyshortcuts="Control+K Meta+K" className="mobile-search-button" tabIndex={menuOpen ? -1 : undefined} onClick={openSearch}><Search aria-hidden/></Button>
           <Button ref={mobileMenu} type="button" variant="outline" className="mobile-menu-button" aria-label={menuOpen ? 'Fechar menu' : 'Menu'} aria-expanded={menuOpen} aria-controls="office-nav" onClick={() => menuOpen ? closeMenu() : toggle(true)}>
             {menuOpen ? <X aria-hidden/> : <Menu aria-hidden/>}<span>{menuOpen ? 'Fechar menu' : 'Menu'}</span>
           </Button>
         </div>
       </div>
       {menuOpen && <div className="office-nav-scrim no-print" aria-hidden="true" onClick={() => closeMenu()} />}
-      <nav ref={navRef} id="office-nav" aria-label="Menu principal" className={'rail no-print ' + (menuOpen ? 'show' : '')}>
-        <div className="rail-brand" title={appName}><Logo /><Button variant="ghost" size="icon" className="icon rail-toggle" aria-label={expanded ? 'Recolher navegação' : 'Expandir navegação'} aria-expanded={expanded} onClick={() => { expand(!expanded); safeSessionSet('office-rail', expanded ? 'collapsed' : 'expanded'); }}>{expanded ? <PanelLeftClose aria-hidden /> : <PanelLeftOpen aria-hidden />}</Button></div>
-        <div className="shop" title={s.shop}>
-          <Building2 size={18} aria-hidden />
-          <span>{s.shop}</span>
-        </div>
-        <Button variant="outline" className="rail-search" aria-label={expanded ? "Buscar Ctrl K" : "Buscar na oficina"} aria-keyshortcuts="Control+K Meta+K" onClick={openSearch}><Search aria-hidden/><span className="rail-search-label">Buscar</span>{' '}<kbd aria-hidden="true">Ctrl K</kbd></Button>
-        <div className="links">
-          {navGroups.map(group => (
-            <div className="rail-group" key={group.label} role="group" aria-label={group.label}>
-              <span className="rail-group-label" aria-hidden="true">{group.label}</span>
-              {group.items.map(({ id, name, icon: Icon }) => (
-                <a key={id} href={'#' + id} title={name} aria-label={name}
-                  aria-current={activePage === id ? 'page' : undefined}
-                  className={activePage === id ? 'active' : ''}
-                  onClick={() => {
-                    if (menuOpen) { closeMenu(false); if (route === id) requestAnimationFrame(() => document.getElementById('main-content')?.focus()); }
-                  }}>
-                  <Icon aria-hidden /><span>{name}</span>
-                </a>
-              ))}
-            </div>
-          ))}
-        </div>
-        <div className="profile">
-          <span className="avatar">
-            {s.me.name
-              .split(' ')
-              .map((n) => n[0])
-              .slice(0, 2)
-              .join('')}
-          </span>
-          <div className="grow">
-            <b>{s.me.name}</b>
-            <small>{admin ? 'Gestão' : 'Técnico'}</small>
-          </div>
-          <div className="profile-actions">
-          <Button variant="ghost" aria-label="Alterar senha" onClick={openPasswordChange}><LockKeyhole aria-hidden/><span>Senha</span></Button>
-          <Button variant="ghost" aria-label="Sair"
-            onClick={async () => {
-              if(!confirmLeaveDraft()) return;
-              try {
-                await signOut();
-              } catch {
-                fail('Não foi possível encerrar a sessão.');
-              }
-            }}
-          >
-            <LogOut aria-hidden/><span>Sair</span>
-          </Button>
-          </div>
-        </div>
-      </nav>
+      <OfficeNavigation
+        navRef={navRef} shop={s.shop} name={s.me.name} admin={admin}
+        expanded={expanded} mobileOpen={menuOpen} activePage={activePage}
+        onToggle={() => { expand(!expanded); safeSessionSet('office-rail', expanded ? 'collapsed' : 'expanded'); }}
+        onSearch={openSearch}
+        onNavigate={target => {
+          if (menuOpen) { closeMenu(false); if (route === target) requestAnimationFrame(() => document.getElementById('main-content')?.focus()); }
+        }}
+        onSignOut={async () => {
+          if(!confirmLeaveDraft()) return;
+          try { await signOut(); }
+          catch { fail('Não foi possível encerrar a sessão.'); }
+        }}
+      />
       <main id="main-content" tabIndex={-1} inert={menuOpen} className={'work stack page-' + page}>
+        <DemoToolbar config={demoConfig()} onOpen={()=>open(<DemoSettings initial={demoConfig()} onApply={applyDemo}/>)}/>
         {page !== 'inspecao' && (
           <header className="page-header between no-print">
             {page === 'ficha' ? (
@@ -450,7 +394,7 @@ function App() {
   const [route, set] = useState(location.hash.slice(1) || 'patio');
   useEffect(()=>listenGuardedHashRoute(set),[]);
   return route.startsWith('cliente/') ? (
-    <RouteBoundary key={route}><Suspense fallback={<div className="login"><RouteLoading/></div>}><Customer key={route} token={route.slice(8)} /></Suspense></RouteBoundary>
+    <RouteBoundary key={route}><Suspense fallback={<div className="login"><RouteLoading/></div>}><DemoPortalBanner/><Customer key={route} token={route.slice(8)} /></Suspense></RouteBoundary>
   ) : (
     <Office route={route} />
   );

@@ -1,4 +1,4 @@
-/* V5 — calm, task-first workshop UI. No backdrop effects behind working content. */
+/* Calm, task-first workshop UI. No backdrop effects behind working content. */
 :root {
   font-size:15px;
   line-height:1.5;
@@ -25,7 +25,7 @@ summary{min-height:34px;line-height:1.45;padding-block:8px}
 .yard-move-trigger:hover{background:var(--soft)}
 [data-drop-state='over']{background:var(--sidebar-active)}
 .delivery-zone{min-height:44px;border-radius:10px;}
-.board-nav{position:static;justify-content:flex-end;margin-bottom:8px;gap:5px;}.board-nav small{margin-right:auto;min-width:0;color:var(--muted);}.board-nav button{min-height:36px;width:36px;flex:none;}.board-mode:has(.board-nav) .yard-toolbar,.board-mode:has(.board-nav) .yard-toolbar .yard-filters{padding-right:0;}
+.board-nav{position:static;justify-content:flex-end;margin-bottom:8px;gap:5px;}.board-nav small{margin-right:auto;min-width:0;color:var(--muted);}.board-nav button{min-height:36px;width:36px;flex:none;}
 /* Ficha: context and next task are more important than decorative controls. */
 .vehicle-form-preview{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;}
 .vehicle-form-preview .illustration{width:180px;height:126px;max-width:42%;border-radius:0}
@@ -71,17 +71,8 @@ summary{min-height:34px;line-height:1.45;padding-block:8px}
   .catalog-item .item-illustration{width:56px;height:56px;}
   .catalog-context{padding:12px;}
   .card{padding:16px;}
-  dialog{padding:20px;max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);}
-  dialog #dialog-title{font-size:20px;}
   .public{padding:16px;}
 }
-@media(max-width:350px){
-}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important;}}
-@media print{}
-
-
-
 
 /* Drag grip is narrow, but preview is a readable card independent of grip geometry. */
 .yard-drag-overlay{width:100%;max-width:none;min-width:0;padding:12px 14px;border-radius:12px;box-shadow:0 8px 24px #18252726;background:var(--card);color:var(--ink);pointer-events:none;overflow-wrap:anywhere;line-height:1.4;}

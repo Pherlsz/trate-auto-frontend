@@ -1,3 +1,4 @@
+import {demoPhotoUrl} from './demo/api.ts';
 import {lazy,useState} from 'react';
 import './job-workflow.css';
 import {Button} from '@/components/ui/button';
@@ -249,7 +250,7 @@ export function Detail({ j }: Props) {
   const authorizedTotal=j.order||extraPending?approvedTotal(j):0;
   const nextMessage=extraPending?({approved:'Adicional pendente. Não inicie a execução até que o cliente responda ou a gestão retire o adicional.',working:'Continue apenas os itens já autorizados; não execute o adicional. Conclusão e entrega dependem da resposta do cliente ou da retirada do adicional.',ready:'Veículo pronto, mas o adicional ainda está pendente. Não entregue até a resposta do cliente ou a retirada do adicional.'} as Record<string,string>)[j.stage]??'Adicional aguarda resposta do cliente.':({
     intake:hasInspection?(admin?'Inspeção registrada. Prepare o orçamento para enviar ao cliente.':'Inspeção registrada. Aguarde a gestão preparar o orçamento.'):(admin?'Registre a inspeção de entrada e prepare o orçamento.':'Confira a entrada do veículo e registre o diagnóstico.'),
-    waiting:'Confira a proposta e compartilhe o link para o cliente aprovar.',
+    waiting:'Confira a proposta e abra o portal simulado para testar a aprovação.',
     refused:admin?'Confira a recusa do cliente e ajuste o orçamento, se necessário.':'Aguarde a gestão revisar o orçamento recusado.',
     approved:openIssue&&j.assigned&&j.due&&!lacksParts(j,s.items)?'Conferir pendência: '+operationalIssueLabels[openIssue.category]+'. Confirme se faz sentido iniciar a execução.':'Confira as peças e defina responsável e prazo.',
     working:pending?pending+' '+(pending===1?'item pendente':'itens pendentes')+' na OS.':'Todos os itens foram conferidos.',
@@ -314,11 +315,7 @@ export function Detail({ j }: Props) {
               ))}
               {j.issue && <p className="warn">{j.issue}</p>}
               <div className="row">
-                {j.photos.map((id) => (
-                  <a key={id} href={'/api/photos/' + id} target="_blank" rel="noopener">
-                    <img width="92" height="78" alt="Inspeção de entrada" src={'/api/photos/' + id} />
-                  </a>
-                ))}
+                {j.photos.map(id=>{const source=demoPhotoUrl(id);return source?<img key={id} width="92" height="78" alt="Inspeção de entrada" src={source}/>:<small key={id}>Foto não disponível nesta demonstração.</small>;})}
               </div>
             </details>
           </section>
@@ -441,7 +438,7 @@ export function Detail({ j }: Props) {
                     onClick={() => open(<Share j={j} q={q} />)}
                   >
                     <Link2 />
-                    Link do cliente
+                    Portal simulado
                   </Button>
                 )}
                 {q&&canRecordQuoteDecision(j,q)&&<Button variant="outline" onClick={()=>open(<QuoteDecisionDialog job={j} quote={q}/>)}>Registrar resposta do cliente</Button>}
@@ -450,7 +447,7 @@ export function Detail({ j }: Props) {
                     onClick={() =>
                       open(
                         <Form
-                          title="Revogar link"
+                          title="Revogar portal simulado"
                           destructive
                           submit="Confirmar revogação"
                           run={async () => {
@@ -458,12 +455,12 @@ export function Detail({ j }: Props) {
                             close();
                           }}
                         >
-                          <p>O cliente perderá o acesso imediatamente.</p>
+                          <p>O portal simulado ficará indisponível nesta janela.</p>
                         </Form>,
                       )
                     }
                   >
-                    Revogar link
+                    Revogar portal simulado
                   </Button>
                 )}
               </div>

@@ -1,0 +1,31 @@
+/* This preview-only boundary makes the simulation visible on every app route. */
+.demo-toolbar,.demo-portal-banner{display:flex;justify-content:space-between;align-items:center;gap:8px 12px;min-width:0;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft)}
+.demo-toolbar-copy,.demo-portal-banner>div{display:grid;gap:2px;min-width:0}
+.demo-indicator,.demo-portal-banner strong{font-size:13px;font-weight:700;color:var(--primary)}
+.demo-toolbar small,.demo-portal-banner small,.demo-field-note{font-size:12px;line-height:1.45;color:var(--muted);overflow-wrap:anywhere;margin:0}
+.demo-config-button,.demo-settings-reset button,.demo-portal-banner>a{min-height:44px;white-space:normal}
+.demo-portal-banner{margin:12px auto;width:min(calc(100% - 24px),1080px)}
+.demo-portal-banner>a{display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;color:var(--primary);font-size:13px;font-weight:600;flex:none}
+.demo-portal-banner>a:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.demo-choice-fields,.demo-choice-group,.demo-role-choice{display:grid;gap:6px;min-width:0}
+.demo-choice-fields{gap:16px}
+.demo-choice-fields .ds-board-select-trigger{min-height:44px}
+.demo-control-label{font-size:14px;font-weight:600}
+.demo-role-choice .ds-filter-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:4px}
+.demo-role-choice .ds-filter-tabs>button{min-height:44px;justify-content:center}
+.app-dialog:has(.demo-settings){max-width:min(calc(100vw - var(--dialog-clearance)),520px)}
+.demo-settings-note{font-size:13px;line-height:1.5;color:var(--muted);overflow-wrap:anywhere;margin:0}
+.demo-settings-reset{display:flex;justify-content:flex-start;align-items:center;border-top:1px solid var(--line);padding-top:16px}
+.demo-settings-reset>button{min-width:min(100%,94px);max-width:100%}
+.demo-entry-card form{display:grid}
+.demo-entry-note{font-size:13px;line-height:1.45;color:var(--muted);margin:0}
+.demo-entry-card .demo-indicator{display:block;margin:0 0 8px}
+@media(max-width:480px){
+ .demo-toolbar{align-items:center;padding:8px;gap:6px}
+ .demo-toolbar small{font-size:11px}
+ .demo-config-button{flex:none;padding:6px 8px;font-size:12px}
+ .demo-config-button>span{white-space:normal;max-width:65px}
+ .demo-settings-reset button{width:100%}
+ .demo-portal-banner{padding:8px;gap:6px}
+ .demo-portal-banner>a{font-size:12px}
+}

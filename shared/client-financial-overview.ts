@@ -1,5 +1,5 @@
 import {activeOrder,approvedTotal,type State} from './domain.ts';
-import {currentReceiptsAndReceivables,financeToday} from './finance-v6.ts';
+import {currentReceiptsAndReceivables,financeToday} from './finance.ts';
 
 type Input=Pick<State,'jobs'|'entries'>;
 export type ClientFinancialOverview={

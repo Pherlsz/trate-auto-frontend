@@ -14,7 +14,7 @@ import {ApiProblem,Form,useFlow,fmt,key,price} from '@/ui';
 import {ManagementSearch,matchesSearch} from '@/management-search';
 import {cents,money,type Entry} from '../../../shared/domain.ts';
 import {expenseCategories,expenseCategoryLabel,normalizeExpenseCategory,type ExpenseCategory} from '../../../shared/expense-category.ts';
-import {financeToday,prettyDay,shiftFinanceDay,validFinanceDay} from '../../../shared/finance-v6.ts';
+import {financeToday,prettyDay,shiftFinanceDay,validFinanceDay} from '../../../shared/finance.ts';
 import {projectPayable,projectPayables,type Payable,type PayableProjection} from '../../../shared/payables.ts';
 import {SupplierField,validSupplierChoice,supplierChoicePayload,type SupplierChoice} from './supplier-field';
 import './payables.css';

@@ -471,7 +471,7 @@ export function Demo() {
   const api = useRef<CarouselApi>(null);
   const ref = useRef<HTMLDivElement>(null);
   const go: Go = (destination) => {
-    visit(destination);
+    selectIndex(destination);
     // Don't leave keyboard focus inside the slide that is about to become inert.
     const track = ref.current?.querySelector<HTMLElement>('[data-carousel=track]');
     if (track?.contains(document.activeElement)) track.focus({ preventScroll: true });
@@ -483,7 +483,7 @@ export function Demo() {
       <div className="tablet-screen">
         <div className="tablet-toolbar">
           <div className="tablet-brand">
-            <span className="demo-indicator" aria-hidden />
+            <img src="/brand/trate-auto-favicon-64.png" width={20} height={20} alt="" />
             <span>Oficina de demonstração</span>
           </div>
           <span className="tablet-demo-label">Dados fictícios</span>
@@ -549,10 +549,7 @@ export function Demo() {
           <CarouselItem>{visited.has(4) && <Finance go={go} />}</CarouselItem>
         </Carousel>
         <div className="tablet-footer">
-          <p className="disclaimer">
-            <span className="demo-indicator" aria-hidden />
-            As alterações não são salvas
-          </p>
+          <p className="disclaimer">As alterações não são salvas</p>
           <span>Exemplos de cada recurso</span>
         </div>
       </div>

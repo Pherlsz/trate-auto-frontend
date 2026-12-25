@@ -71,8 +71,8 @@ function WorkflowFigure({ figure }: { figure: ReturnType<typeof readFigure> }) {
       alt={figure.alt}
       width={figure.width}
       height={figure.height}
-      loading="lazy"
-      fetchPriority="low"
+      loading="eager"
+      fetchPriority="auto"
       decoding="async"
     />
   );
@@ -165,12 +165,18 @@ document.querySelectorAll<HTMLElement>('[data-cta]').forEach((el) => {
 });
 
 // Motion observes each block once. Content is visible by default, including without JS.
+const revealSelector = '.journey h2, #workflow, .faq h2, .faq-list, .closing, [data-reveal]';
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.documentElement.classList.add('has-motion');
+  const threshold = window.innerHeight * 1.02;
+  document.querySelectorAll<HTMLElement>(revealSelector).forEach((element) => {
+    if (element.getBoundingClientRect().top < threshold) element.classList.add('revealed');
+  });
   inView(
-    '.journey h2, #workflow, .faq h2, .faq-list, .closing, [data-reveal]',
+    revealSelector,
     (element) => {
       element.classList.add('revealed');
     },
-    { margin: '0px 0px -5% 0px' },
+    { margin: '0px 0px -4% 0px' },
   );
 }

@@ -1,15 +1,15 @@
 import './job-actions.css';
 import {useState} from 'react';
-import {ArrowRight,Copy,ExternalLink,MessageCircle} from 'lucide-react';
+import {ArrowRight} from 'lucide-react';
 import {Button} from '@/components/ui/button';
-import {ButtonLink} from '@/components/base/buttons/button';
 import {ChoiceSelect} from '@/components/ui/choice-select';
 import {DateTimeField} from '@/components/ui/date-time-field';
 import {CustodyFields,custodyPayload} from './custody';
 import {OperationalIssueClosingNotice} from './operational-issue';
 import {useNavigationDraft} from '@/components/ui/use-navigation-draft';
+import {confirmLeaveDraft,clearDraftNavigation} from '@/navigation-draft';
 import type {CustodyPartyInput} from '../../../shared/custody.ts';
-import {Form,ApiProblem,go,useFlow,Plate,fmt,day,readCash,today} from '@/ui';
+import {Form,ApiProblem,go,useFlow,Plate,day,readCash,today} from '@/ui';
 import {balance,partLines,pendingExtra,paid,last,money,nextStage,type Job,type Quote,type Stage} from '../../../shared/domain.ts';
 import {allowedPhase,currentInspection,isCurrent} from '../../../shared/inspection.ts';
 import {executionSummary,lacksParts} from '../../../shared/execution.ts';
@@ -17,83 +17,17 @@ import {activeOperationalIssue,operationalIssueLabels} from '../../../shared/ope
 import {businessLocalDateTime,businessDateTimeToISO} from '../../../shared/business-date.ts';
 
 type Props={j:Job};
-export function Share({ j, q }: { j: Job; q: Quote }) {
-  const { s, mutate, close } = useFlow();
-  const [url, set] = useState(''),
-    [copy, label] = useState('Copiar link');
-  const client = s.clients.find((c) => c.id === j.clientId)!;
-  const active = j.expires && j.expires > Date.now();
-  const host=location.hostname.toLowerCase().replace(/\.$/,'');
-  const loopback=host==='localhost'||host.endsWith('.localhost')||/^127(?:\.\d{1,3}){3}$/.test(host)||host==='[::1]'||host==='::1';
-  return url ? (
-    <div className="stack">
-      <h2 id="dialog-title">Link do cliente</h2>
-      <p>
-        Válido por 7 dias. Quem receber o link poderá consultar o atendimento e responder ao orçamento.
-      </p>
-      <input aria-label="Link do cliente" readOnly onFocus={(e) => e.target.select()} value={url} />
-      <Button
-        className="primary"
-        onClick={async () => {
-          try {
-            await navigator.clipboard.writeText(url);
-            label('Copiado');
-          } catch {
-            label('Selecione e copie o campo acima');
-          }
-        }}
-      >
-        <Copy />
-        {copy}
-      </Button>
-      <ButtonLink variant="secondary" className="ds-button" target="_blank" rel="noreferrer" href={url}>
-        <ExternalLink />
-        Abrir portal
-      </ButtonLink>
-      {loopback ? (
-        <p className="warn">Endereço local: funciona apenas neste computador.</p>
-      ) : (
-        <>
-          <ButtonLink
-            variant="secondary" className="ds-button"
-            target="_blank"
-            rel="noreferrer"
-            href={'https://wa.me/55' + client.phone + '?text=' + encodeURIComponent('Acompanhe seu atendimento na ' + s.shop + ': ' + url)}
-          >
-            <MessageCircle />
-            Abrir WhatsApp
-          </ButtonLink>
-          <small>Confira o número antes de compartilhar. A abertura do WhatsApp repassa o link ao serviço. Nenhuma mensagem é enviada automaticamente.</small>
-        </>
-      )}
-    </div>
-  ) : (
-    <Form
-      title="Acesso do cliente"
-      submit={active ? 'Substituir link' : 'Gerar link'}
-      run={async () => {
-        const r = await mutate<{ token: string }>('jobs/' + j.id, {
-          action: 'share',
-          version: q.version,
-        });
-        set(location.origin + '/app/#cliente/' + r.token);
-      }}
-    >
-      <p>
-        {q.additional ? 'Adicional' : 'Orçamento'} v{q.version} · {money(q.total)}. O cliente vê valores,
-        etapas e previsão.
-      </p>
-      {active && (
-        <p className="warn">
-          Já existe um link válido até {fmt(new Date(j.expires!).toISOString())}. Gerar outro invalida o
-          anterior.
-        </p>
-      )}
-      <Button variant="outline" type="button" onClick={close}>
-        Cancelar
-      </Button>
-    </Form>
-  );
+export function Share({j,q}:{j:Job;q:Quote}){
+  const {mutate,close}=useFlow();
+  return <Form title="Portal simulado do cliente" submit="Abrir portal simulado" run={async()=>{
+    if(!confirmLeaveDraft())return;
+    const r=await mutate<{token:string}>('jobs/'+j.id,{action:'share',version:q.version});
+    clearDraftNavigation();close();go('cliente/'+r.token);
+  }}>
+    <p>{q.additional?'Adicional':'Orçamento'} v{q.version} · {money(q.total)}. Veja os valores, etapas e previsão pelo perfil do cliente.</p>
+    <p className="field-tip">O portal funciona nesta janela da demonstração, até reiniciar. Você poderá simular a resposta e voltar à oficina. Nenhuma mensagem ou link externo é enviado.</p>
+    <Button variant="outline" type="button" onClick={close}>Cancelar</Button>
+  </Form>;
 }
 export function Plan({ j }: Props) {
   const { s, mutate, close } = useFlow();
@@ -258,7 +192,7 @@ export function JobNextAction({j,detail=false,className='',partsShortage}:Props&
     action=admin?()=>go('orcamento/'+j.id):ficha;
   } else if (j.stage==='waiting') {
     if(detail&&!admin)return null;
-    label=admin&&(!j.expires||j.expires<Date.now())?'Gerar link do cliente':detail?'Link do cliente':'Ver proposta';
+    label=admin?'Portal simulado':'Ver proposta';
     action=admin&&(detail||!j.expires||j.expires<Date.now())?share:ficha;
     if(!quote&&detail)return null;
   } else if (j.stage==='approved'&&(!j.assigned||!j.due)) {

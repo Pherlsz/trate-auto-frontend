@@ -127,8 +127,11 @@ footer {
   top: 0;
   z-index: 3;
   background: var(--stage);
+  background: rgb(32 43 41 / 0.92);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
   color: var(--stage-text);
-  border-bottom: 1px solid var(--stage-line);
+  border-bottom: 1px solid rgb(255 255 255 / 0.1);
 }
 .mast nav {
   gap: clamp(17px, 2.3vw, 34px);
@@ -144,9 +147,9 @@ footer {
 .mast .enter {
   --control-bg: transparent;
   --control-fg: var(--stage-text);
-  --control-hover: #34423d;
-  --control-pressed: #151f1c;
-  --control-border: #879c94;
+  --control-hover: rgb(255 255 255 / 0.1);
+  --control-pressed: rgb(255 255 255 / 0.16);
+  --control-border: rgb(255 255 255 / 0.24);
   --control-focus: #fff;
   border-radius: 9px;
   min-height: 44px;
@@ -224,7 +227,8 @@ nav a:active,
   transition:
     background-color 0.15s,
     border-color 0.15s,
-    box-shadow 0.15s;
+    box-shadow 0.15s,
+    scale 0.12s ease-out;
 }
 /* BoardUI primary buttons include a gradient image and a hover pseudo-layer.
    Landing controls have their own complete color states: do not stack both. */
@@ -358,20 +362,22 @@ nav a:active,
   color: var(--green);
   background: var(--surface);
 }
-/* An original studio setting: a single horizon and soft reflected light. */
+/* Clean architectural studio backdrop: solid dark-to-canvas horizon seam. */
 .hero-stage {
   position: relative;
   isolation: isolate;
   overflow: clip;
-  background: linear-gradient(to bottom, var(--stage) 0 55%, var(--surface) 55%);
+  background: linear-gradient(to bottom, #1b2624 0%, var(--stage) 54%, var(--surface) 54%);
 }
 .hero-stage::before {
   content: '';
   position: absolute;
   z-index: -1;
-  inset: 0 0 45%;
+  top: 54%;
+  inset-inline: 0;
+  height: 1px;
   pointer-events: none;
-  background: radial-gradient(ellipse at 74% 28%, #32473f 0, transparent 68%);
+  background: var(--line);
 }
 .intro {
   max-width: 1160px;
@@ -422,11 +428,12 @@ nav a:active,
   isolation: isolate;
   border-radius: 16px;
   overflow: hidden;
-  border: 1px solid var(--stage-line);
+  border: 1px solid rgb(255 255 255 / 0.14);
+  box-shadow: 0 20px 44px -18px rgb(8 16 14 / 0.55);
   width: min(100%, 420px);
   justify-self: end;
   height: 300px;
-  background: #33423c;
+  background: #23302d;
 }
 .hero-scene picture, .hero-scene img {
   width: 100%;
@@ -435,13 +442,12 @@ nav a:active,
 .hero-scene img { object-fit: cover; object-position: 50% 46%; }
 .hero-scene figcaption {
   position: absolute;
-  left: 12px;
-  bottom: 12px;
-  padding: 6px 9px;
-  color: #fff;
-  background: #202b29e8;
+  inset: auto 0 0 0;
+  padding: 28px 14px 12px;
+  color: rgb(255 255 255 / 0.9);
+  background: linear-gradient(to top, rgb(18 26 24 / 0.88), transparent);
   font-size: 12px;
-  border-radius: 5px;
+  border-radius: 0;
 }
 .showcase {
   width: min(calc(100% - var(--pad) * 2), 1060px);
@@ -451,9 +457,7 @@ nav a:active,
   position: relative;
   isolation: isolate;
 }
-/* Device shell, with a metal edge, uniform glass bezel and tiny front camera.
-   A front-on landscape tablet keeps the live interface usable. On narrow
-   screens the shell follows the actual content instead of scaling a desktop. */
+/* Clean architectural display frame for the interactive product demo. */
 .tablet-device {
   position: relative;
   display: grid;
@@ -461,45 +465,20 @@ nav a:active,
   width: 100%;
   margin-inline: auto;
   aspect-ratio: 1.5;
-  padding: 17px;
-  border: 2px solid transparent;
-  border-radius: 32px;
-  background:
-    linear-gradient(#202625, #141a19) padding-box,
-    linear-gradient(142deg, #a4ada8, #47534d 26%, #303b37 58%, #84918a) border-box;
+  padding: 10px;
+  border: 1px solid rgb(255 255 255 / 0.14);
+  border-radius: 24px;
+  background: #1b2422;
   box-shadow:
-    0 2px 0 #37413b,
-    0 26px 55px -24px #143c2e55;
-}
-.tablet-device::before {
-  content: '';
-  position: absolute;
-  top: 6px;
-  left: 50%;
-  width: 8px;
-  height: 8px;
-  transform: translateX(-50%);
-  background: #101614;
-  border: 1px solid #52625a;
-  border-radius: 50%;
-  box-shadow: inset 1px 1px 1px #899b8b55;
-}
-.tablet-device::after {
-  content: '';
-  position: absolute;
-  right: -4px;
-  top: 20%;
-  width: 3px;
-  height: 35px;
-  border-radius: 3px 0 0 3px;
-  background: #64736a;
+    0 1px 2px rgb(16 32 28 / 0.08),
+    0 28px 64px -20px rgb(16 36 30 / 0.3);
 }
 .tablet-screen {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  border: 1px solid #111a16;
-  border-radius: 17px;
+  border: 1px solid rgb(255 255 255 / 0.08);
+  border-radius: 15px;
   background: var(--surface);
   overflow: hidden;
 }
@@ -520,10 +499,16 @@ nav a:active,
 .tablet-brand {
   display: flex;
   align-items: center;
-  gap: 7px;
+  gap: 8px;
   font-size: 15px;
   font-weight: 650;
   letter-spacing: -0.037em;
+}
+.tablet-brand img {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  object-fit: contain;
 }
 .tablet-demo-label,
 .tablet-footer {
@@ -610,13 +595,6 @@ nav a:active,
   align-items: center;
   gap: 6px;
 }
-.demo-indicator {
-  display: inline-block;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--green);
-}
 /* The static, no-JS product proof occupies the same shell as the live demo.
    Do not allow an image's intrinsic height to push the next section down. */
 .fallback.tablet-device {
@@ -647,6 +625,8 @@ nav a:active,
   min-width: 0;
   display: grid;
   align-items: stretch;
+  overflow: clip;
+  scroll-snap-stop: always;
 }
 .yard,
 .split {
@@ -696,7 +676,8 @@ nav a:active,
   transition:
     background 0.23s,
     box-shadow 0.2s,
-    border-color 0.23s;
+    border-color 0.23s,
+    scale 0.12s ease-out;
 }
 .car-pick[aria-pressed='true'] {
   background: #fff;
@@ -749,9 +730,9 @@ nav a:active,
 }
 .car-scene img {
   position: absolute;
-  width: 110%;
-  max-width: 110%;
-  height: 117%;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
   object-fit: contain;
   opacity: 0;
   pointer-events: none;
@@ -1026,12 +1007,14 @@ nav a:active,
   min-height: 48px;
   padding: 12px 18px;
 }
-.workflow-tabs [role='tab']:is(:hover, [data-hovered], :focus-visible) {
-  background: #eaf2ed;
-  border-radius: 8px 8px 0 0;
+.workflow-tabs [role='tab']:not([data-selected]):is(:hover, [data-hovered]) {
+  background: rgb(27 102 93 / 0.06);
+  border-radius: 8px;
+  color: var(--green);
 }
 .workflow-tabs [role='tab']:is(:active, [data-pressed]) {
-  background: #dcebe3;
+  background: rgb(27 102 93 / 0.12);
+  border-radius: 8px;
 }
 .workflow-tabs [role='tab'] span {
   font: 500 16px/1.3 var(--brand-body);
@@ -1039,9 +1022,12 @@ nav a:active,
 .workflow-tabs [role='tabpanel'],
 #workflow article {
   display: grid;
-  gap: clamp(24px, 6vw, 98px);
-  grid-template-columns: 0.82fr 1.18fr;
-  align-items: center;
+  gap: clamp(24px, 5vw, 76px);
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: start;
+}
+.workflow-copy {
+  padding-top: 8px;
 }
 #workflow article {
   display: block;
@@ -1077,7 +1063,7 @@ nav a:active,
   overflow: hidden;
   box-shadow: 0 8px 30px #113d3409;
   margin-inline: auto;
-  padding: clamp(12px, 1.5vw, 20px);
+  padding: clamp(10px, 1.3vw, 16px);
   background: #eef4f1;
 }
 .shot img {
@@ -1099,7 +1085,7 @@ nav a:active,
   transform: none;
 }
 .portal {
-  max-width: 360px;
+  max-width: 330px;
 }
 .shot picture,
 .story-screen picture {
@@ -1122,7 +1108,7 @@ nav a:active,
   max-width: 1010px;
 }
 .receivables-proof {
-  max-width: 620px;
+  max-width: 520px;
 }
 /* The wide board needs its whole width, while the other stages can use a split. */
 .workflow-tabs [role='tabpanel']:has(.service-proof) {
@@ -1158,6 +1144,9 @@ nav a:active,
 .faq h2 {
   text-wrap: balance;
   margin-top: 12px;
+  position: sticky;
+  top: calc(var(--mast-height) + 32px);
+  align-self: start;
 }
 .faq-list {
   min-width: 0;
@@ -1184,8 +1173,10 @@ nav a:active,
   background: #e6f1ea;
   color: var(--deep);
 }
-.faq-list :is(button, summary):is(:hover, :focus-visible, [aria-expanded='true']) span {
-  color: var(--green);
+.faq-list :is(button, summary):focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+  box-shadow: none;
 }
 .faq-list p {
   font-size: 16px;
@@ -1198,9 +1189,21 @@ nav a:active,
   gap: 28px;
   margin-bottom: 72px;
   background: var(--brand-soft);
-  padding: 40px;
+  padding: clamp(28px, 3.6vw, 44px);
   border: 1px solid var(--line);
   border-radius: var(--brand-radius);
+}
+.closing .transport-picture {
+  display: block;
+  flex: none;
+  width: 96px;
+  height: 96px;
+}
+.closing .transport-picture img {
+  display: block;
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
 }
 .closing > div:not(.closing-actions) {
   flex: 1;
@@ -1231,16 +1234,11 @@ footer nav a {
   .tablet-device {
     aspect-ratio: auto;
     min-height: 620px;
-    padding: 14px;
-    border-radius: 28px;
-  }
-  .tablet-device::before {
-    top: 4px;
-    width: 6px;
-    height: 6px;
+    padding: 8px;
+    border-radius: 22px;
   }
   .tablet-screen {
-    border-radius: 16px;
+    border-radius: 14px;
   }
   .yard {
     grid-template-columns: 1fr 40%;
@@ -1342,6 +1340,7 @@ footer nav a {
     max-width: 720px;
   }
   .faq h2 {
+    position: static;
     text-align: center;
     margin: 0 auto 22px;
   }
@@ -1351,8 +1350,10 @@ footer nav a {
     text-align: center;
     gap: 10px;
   }
+  .closing .transport-picture,
   .closing img {
     width: 80px;
+    height: 80px;
   }
   .yard,
   .split {
@@ -1419,20 +1420,11 @@ footer nav a {
   }
   .tablet-device {
     min-height: clamp(604px, calc(508px + 30vw), 725px);
-    padding: 9px;
-    border-radius: 21px;
-  }
-  .tablet-device::before {
-    top: 2px;
-    width: 5px;
-    height: 5px;
-  }
-  .tablet-device::after {
-    top: 15%;
-    height: 25px;
+    padding: 6px;
+    border-radius: 18px;
   }
   .tablet-screen {
-    border-radius: 11px;
+    border-radius: 12px;
   }
   .tablet-toolbar {
     min-height: 40px;
@@ -1804,36 +1796,42 @@ footer nav a {
   html {
     scroll-behavior: auto;
   }
-  *,
-  *::before,
-  *::after {
+  .car-scene img,
+  .digit > span,
+  .route-line span,
+  .route-car-track,
+  .module-icon,
+  .module-arrow,
+  [data-carousel='slide'] > :is(.yard, .split),
+  [data-reveal],
+  .journey h2,
+  #workflow,
+  .faq h2,
+  .faq-list,
+  .closing {
     animation: none !important;
     transition: none !important;
-    scroll-behavior: auto !important;
+  }
+  :is(.enter, .action, .car-pick):active {
+    scale: none !important;
   }
 }
 
 /* Entrance and interaction never change the dimensions measured by BoardUI. */
 @media (prefers-reduced-motion: no-preference) {
+  :is(.enter, .action, .car-pick):active:not(:disabled) {
+    scale: 0.985;
+  }
   @keyframes lift {
     from {
       translate: 0 var(--lift, 10px);
     }
   }
-  @keyframes park {
+  @keyframes fade-pull {
     from {
-      transform: translateX(0.18em) rotate(-2deg);
-    }
-    64% {
-      transform: translateX(0.025em) rotate(0.8deg);
-    }
-    84% {
-      transform: translateX(-0.006em) rotate(-0.35deg);
-    }
-  }
-  @keyframes pull-in {
-    from {
-      transform: translateX(8%) scale(0.97);
+      opacity: 0;
+      translate: 12px 0;
+      scale: 0.985;
     }
   }
   @keyframes confirm {
@@ -1859,20 +1857,11 @@ footer nav a {
   }
 
   .tablet-device {
-    --lift: 5px;
+    --lift: 6px;
     animation: lift 0.36s var(--ease);
   }
-  .car-scene img {
-    transition:
-      opacity 0.13s ease-out,
-      transform 0.34s var(--ease);
-  }
-  .car-scene img[data-current='false'] {
-    transform: translateX(-9%) scale(0.96);
-  }
   .car-scene img[data-current='true'] {
-    transition: none;
-    animation: pull-in 0.42s var(--ease);
+    animation: fade-pull 0.32s var(--ease);
   }
   .job-detail,
   .chosen,
@@ -1886,113 +1875,100 @@ footer nav a {
   .inspection-controls .action > span > span,
   .visit > span,
   .receipt p > span {
-    animation: lift 0.4s var(--ease) backwards;
+    animation: lift 0.38s var(--ease) backwards;
   }
   .job-detail .owner {
-    animation-delay: 0.045s;
+    animation-delay: 0.04s;
   }
   .job-detail p {
-    animation-delay: 0.08s;
+    animation-delay: 0.075s;
   }
   .job-detail strong {
-    animation-delay: 0.12s;
+    animation-delay: 0.11s;
   }
 
-  /* Keep neighboring slides readable while swiping. Only their contents move. */
+  /* Keep neighboring slides crisp while swiping. */
   [data-carousel='slide'] > :is(.yard, .split) {
     transition:
-      opacity 0.38s var(--ease),
-      scale 0.54s var(--ease);
+      opacity 0.32s var(--ease),
+      scale 0.38s var(--ease);
   }
   [data-active='false'] > :is(.yard, .split) {
-    opacity: 0.6;
-    scale: 0.96;
+    opacity: 0.88;
+    scale: 0.99;
   }
   [data-active='true'] .quote-car img,
   [data-active='true'] .ledger img {
-    animation: pull-in 0.65s var(--ease);
+    animation: fade-pull 0.45s var(--ease);
   }
   [data-active='true'] :is(.receipt, .history-info, .entries, .inspection-demo > div:last-child) {
-    --lift: 22px;
-    animation: lift 0.56s var(--ease);
+    --lift: 14px;
+    animation: lift 0.42s var(--ease);
   }
   [data-active='true'] .receipt > div:first-child,
   [data-active='true'] .receipt > div:nth-child(3),
   [data-active='true'] .total strong,
   [data-active='true'] .cash-row b,
   [data-active='true'] .entries > p strong {
-    animation: lift 0.42s var(--ease) backwards;
+    animation: lift 0.36s var(--ease) backwards;
   }
   [data-active='true'] .receipt > div:nth-child(3) {
-    animation-delay: 0.1s;
+    animation-delay: 0.08s;
   }
   [data-active='true'] .total strong {
-    animation-delay: 0.2s;
+    animation-delay: 0.16s;
   }
   .receipt p svg {
-    animation: confirm 0.4s var(--ease);
+    animation: confirm 0.38s var(--ease);
   }
   .digit > span {
-    transition: translate 0.48s cubic-bezier(0.28, 0.78, 0.19, 1);
+    transition: translate 0.44s cubic-bezier(0.28, 0.78, 0.19, 1);
   }
   .digit:nth-child(2) > span {
-    transition-delay: 0.045s;
+    transition-delay: 0.04s;
   }
   .digit:nth-child(3) > span {
-    transition-delay: 0.09s;
+    transition-delay: 0.08s;
   }
   .cash-row:nth-child(2) {
-    --offset: 0.1s;
+    --offset: 0.08s;
   }
   .cash-row:nth-child(3) {
-    --offset: 0.2s;
+    --offset: 0.16s;
   }
   [data-active='true'] .cash-row > div > span {
     transform-origin: left;
-    animation: extend 0.64s var(--ease) backwards;
+    animation: extend 0.56s var(--ease) backwards;
   }
   [data-active='true'] .cash-row :is(b, div > span) {
     animation-delay: var(--offset, 0s);
   }
   [data-active='true'] .entries > p strong {
-    animation-delay: 0.34s;
+    animation-delay: 0.24s;
   }
 
-  .journey h2.revealed,
-  .faq h2.revealed,
-  .closing.revealed,
-  #workflow.revealed [role='tablist'],
-  .faq-list.revealed > div > div {
-    --lift: 24px;
-    animation: lift 0.64s var(--ease) backwards;
+  /* Unified progressive-enhancement scroll reveals (visible without JS). */
+  html.has-motion :is([data-reveal], .journey h2, #workflow, .faq h2, .faq-list, .closing) {
+    transition:
+      opacity 0.48s var(--ease),
+      translate 0.48s var(--ease);
   }
-  .faq-list.revealed > div > div:nth-child(2) {
-    animation-delay: 0.065s;
+  html.has-motion :is([data-reveal], .journey h2, #workflow, .faq h2, .faq-list, .closing):not(.revealed) {
+    opacity: 0;
+    translate: 0 14px;
   }
-  .faq-list.revealed > div > div:nth-child(3) {
-    animation-delay: 0.13s;
-  }
-  .faq-list.revealed > div > div:nth-child(4) {
-    animation-delay: 0.195s;
-  }
-  .faq-list.revealed > div > div:nth-child(5) {
-    animation-delay: 0.26s;
-  }
-  .closing.revealed > img,
-  .closing.revealed > .transport-picture > img {
-    animation: park 0.8s 0.1s var(--ease) backwards;
-  }
-  .closing.revealed > .closing-actions {
-    animation: lift 0.48s 0.18s var(--ease) backwards;
+  html.has-motion :is([data-reveal], .journey h2, #workflow, .faq h2, .faq-list, .closing).revealed {
+    opacity: 1;
+    translate: 0 0;
   }
   .workflow-tabs[data-backward='true'] {
-    --side: -16px;
+    --side: -14px;
   }
   #workflow.revealed [role='tabpanel'] > * {
-    animation: tab-slide 0.48s var(--ease) backwards;
+    animation: tab-slide 0.36s var(--ease) backwards;
   }
   #workflow.revealed .shot {
-    animation-delay: 0.06s;
+    animation-delay: 0.04s;
   }
 
   :is(.mast,footer) nav a {
@@ -2039,11 +2015,12 @@ main {
   background: #fff;
 }
 .intro .intro-label {
-  color: var(--stage-muted);
-  font-size: 14px;
+  color: #9ec4b8;
+  font-size: 12.5px;
   font-weight: 600;
   margin: 0 0 12px;
-  letter-spacing: 0.015em;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 .section-intro {
   max-width: 760px;
@@ -2101,21 +2078,34 @@ main {
 .module-grid .module-link {
   background: #fff;
   display: grid;
-  grid-template-columns: 32px minmax(0,1fr) 18px;
+  grid-template-columns: 38px minmax(0,1fr) 18px;
   align-items: start;
-  gap: 12px;
-  padding: 24px 16px;
+  gap: 14px;
+  padding: 24px 18px;
   min-height: 112px;
   color: var(--ink);
-  transition: background-color .18s,color .18s;
+  transition: background-color 180ms var(--ease), color 180ms var(--ease);
   text-decoration: none;
 }
 .module-grid .module-link:focus-visible { outline-offset: -4px; }
-.module-grid .module-link:is(:hover,:focus-visible) { background: var(--surface); color: var(--green); }
-.module-link .module-icon { width: 24px; height: 24px; margin-top: 2px; color: var(--green); }
+.module-grid .module-link:is(:hover,:focus-visible) { background: var(--surface); color: var(--deep); }
+.module-link .module-icon {
+  width: 38px;
+  height: 38px;
+  padding: 8px;
+  border-radius: 10px;
+  background: var(--brand-soft);
+  color: var(--green);
+  transition: background-color 180ms var(--ease), color 180ms var(--ease);
+}
+.module-link:is(:hover,:focus-visible) .module-icon {
+  background: var(--green);
+  color: #fff;
+}
 .module-link .module-arrow { align-self: center; width: 17px; height: 17px; color: var(--green); }
 .module-link span { min-width: 0; }
-.module-link strong { font-weight: 630; font-size: 17px; line-height: 1.3; display: block; }
+.module-link strong { font-weight: 630; font-size: 17px; line-height: 1.3; display: block; transition: color 180ms var(--ease); }
+.module-link:is(:hover,:focus-visible) strong { color: var(--deep); }
 .module-link small { color: var(--muted); display:block; font-size: 14px; line-height: 1.45; font-weight: 420; margin-top: 5px; }
 .journey-heading {
   display: grid;
@@ -2221,6 +2211,7 @@ main {
   border-radius: var(--brand-radius);
   background: #fff;
   min-width: 0;
+  transition: border-color 200ms var(--ease);
 }
 .story-approval {
   grid-column: 1 / -1;
@@ -2389,10 +2380,10 @@ main {
 .parts-stage {
   display: grid;
   gap: 25px;
-  padding: clamp(22px, 3vw, 38px);
+  padding: clamp(22px, 3vw, 34px);
   border-radius: var(--brand-radius);
   border: 1px solid var(--line);
-  background: linear-gradient(148deg, var(--surface), var(--brand-soft));
+  background: var(--surface);
 }
 .parts-heading {
   display: flex;
@@ -2418,16 +2409,17 @@ main {
   min-width: 0;
   justify-items: center;
   text-align: center;
-  border-bottom: 1px solid #c7dad0;
-  padding: 5px 0 15px;
-  gap: 7px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 10px;
+  gap: 8px;
 }
 .part-example img {
   width: 100%;
   max-width: 126px;
   height: clamp(75px, 10vw, 116px);
   object-fit: contain;
-  filter: drop-shadow(0 9px 7px #28423b16);
 }
 .part-example span {
   font-size: 14px;
@@ -2438,21 +2430,25 @@ main {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 13px;
+  gap: 8px;
   flex-wrap: wrap;
-  font-size: 13px;
+  font-size: 12.5px;
   text-align: center;
   color: var(--green);
   font-weight: 600;
 }
+.parts-footer > span:nth-child(odd) {
+  padding: 4px 10px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
 .parts-footer > span:nth-child(even) {
   color: #6c9987;
-  font-size: 17px;
+  font-size: 15px;
 }
 .cash-feature {
-  background:
-    radial-gradient(ellipse at 88% 10%, var(--brand-primary) 0%, transparent 66%),
-    linear-gradient(135deg, #123f3b 0%, var(--brand-dark) 100%);
+  background: linear-gradient(180deg, #163733 0%, #112b28 100%);
   color: white;
   padding: clamp(52px, 6vw, 94px) 0;
   overflow: hidden;
@@ -2470,7 +2466,7 @@ main {
 }
 .cash-feature-heading h2 {
   font-size: clamp(42px, 4.6vw, 68px);
-  max-width: 13ch;
+  max-width: 16ch;
 }
 .cash-facts > p {
   color: #e2f0eb;
@@ -2510,10 +2506,10 @@ main {
 }
 .cash-feature-screen {
   padding: 7px;
-  border: 1px solid #a1b4ae;
+  border: 1px solid rgb(255 255 255 / 0.14);
   border-radius: 18px;
-  background: #263432;
-  box-shadow: 0 22px 42px #072e2b59;
+  background: #192624;
+  box-shadow: 0 24px 54px -16px rgb(4 16 14 / 0.55);
 }
 .cash-feature-screen img {
   display: block;
@@ -2759,52 +2755,6 @@ main {
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .section-intro.revealed,
-  .module-heading.revealed,
-  .journey-heading.revealed,
-  .cash-feature-heading.revealed,
-  .team-feature-intro.revealed,
-  .team-routines.revealed > div {
-    --lift: 20px;
-    animation: lift 0.68s var(--ease) backwards;
-  }
-  .module-grid.revealed .module-link > * {
-    --lift: 8px;
-    animation: lift .42s var(--ease) backwards;
-  }
-  .module-grid.revealed .module-link:nth-child(2n) > * { animation-delay:.06s; }
-  .module-grid.revealed .module-link:nth-child(3n) > * { animation-delay:.12s; }
   .module-arrow { transition: translate .2s var(--ease); }
-  .module-link:is(:hover,:focus-visible) .module-arrow { translate: 2px -2px; }
-  .feature-story.revealed .story-copy {
-    --lift: 18px;
-    animation: lift 0.66s var(--ease) backwards;
-  }
-  .feature-story.revealed .story-visual,
-  .cash-feature-visual.revealed {
-    --side: 22px;
-    animation: tab-slide 0.75s 0.08s var(--ease) backwards;
-  }
-  .story-history.revealed .story-visual,
-  .story-parts.revealed .story-visual {
-    --side: -22px;
-  }
-  .story-approval.revealed .approval-sequence li,
-  .story-parts.revealed .part-example {
-    animation: lift 0.53s 0.24s var(--ease) backwards;
-  }
-  .story-approval.revealed .approval-sequence li:nth-child(2),
-  .story-parts.revealed .part-example:nth-child(2) {
-    animation-delay: 0.34s;
-  }
-  .story-approval.revealed .approval-sequence li:nth-child(3),
-  .story-parts.revealed .part-example:nth-child(3) {
-    animation-delay: 0.44s;
-  }
-  .team-routines.revealed > div:nth-child(2) {
-    animation-delay: 0.08s;
-  }
-  .team-routines.revealed > div:nth-child(3) {
-    animation-delay: 0.16s;
-  }
+  .module-link:is(:hover,:focus-visible) .module-arrow { translate: 3px -3px; }
 }

@@ -1,6 +1,6 @@
 import {lazy,useMemo,useState,type ReactNode} from 'react';
 import {Download,Plus,ChevronRight,ArrowDownLeft,ArrowUpRight,Undo2,Wallet,ChevronDown,ArrowRight,ReceiptText} from 'lucide-react';
-import {firstDocumentedDay,financeToday,financeRangeFor,financeReport,financeTimestamp,prettyDay,ledgerCsvRows,reportCsvRows,cashTotals,ageReceivables,daysInRange,shiftFinanceDay,financeMovementLabels,isExpenseMovement,expenseCategoryKey,type ExpenseCategoryKey,type FinanceMovement,type FinancePreset,type FinanceRange,type FinanceReport} from '../shared/finance-v6.ts';
+import {firstDocumentedDay,financeToday,financeRangeFor,financeReport,financeTimestamp,prettyDay,ledgerCsvRows,reportCsvRows,cashTotals,ageReceivables,daysInRange,shiftFinanceDay,financeMovementLabels,isExpenseMovement,expenseCategoryKey,type ExpenseCategoryKey,type FinanceMovement,type FinancePreset,type FinanceRange,type FinanceReport} from '../shared/finance.ts';
 import {paymentSchedules,type paymentSchedule} from '../shared/payments.ts';
 import {isCorrectableExpense} from '../shared/expense-correction.ts';
 import {expenseCategories,expenseCategoryLabel,normalizeExpenseCategory} from '../shared/expense-category.ts';
@@ -17,7 +17,7 @@ import {Empty,useFlow,key,csv} from './ui.tsx';
 import {ManagementSearch,matchesSearch} from './management-search';
 import {ExpenseCorrection,Transaction} from './payment-actions';
 import {PayablesPanel,PayableDetails} from './components/application/payables';
-import './finance-v6.css';
+import './finance.css';
 
 const PaymentReceipt=lazy(()=>import('./components/application/payment-receipt.tsx').then(m=>({default:m.PaymentReceipt})));
 
