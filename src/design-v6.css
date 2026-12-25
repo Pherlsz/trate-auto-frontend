@@ -14,9 +14,14 @@
     display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:var(--ds-control-min);
     padding:9px 14px;border:1px solid var(--line);border-radius:var(--ds-radius-control);
     background:var(--card);color:var(--ink);font-size:var(--ds-text-body);font-weight:600;cursor:pointer;
-    text-decoration:none;transition:background .14s,border-color .14s,color .14s;
+    text-decoration:none;transition:background-color 140ms ease,border-color 140ms ease,color 140ms ease,box-shadow 140ms ease,scale 120ms ease-out;
   }
-  button:hover,.btn:hover,.plain:hover,.jobrow:hover{background:var(--soft);}
+  button:hover,.btn:hover,.plain:hover{background:var(--soft);}
+  @media (prefers-reduced-motion: no-preference) {
+    :is(button:not(.icon), .btn, [data-slot=button]):active:not(:disabled) {
+      scale: 0.985;
+    }
+  }
   button.primary,.primary{background:var(--primary);color:var(--primary-foreground);border-color:var(--primary);}
   button.primary:hover,.primary:hover{background:var(--action-hover);color:var(--primary-foreground);}
   button:disabled,.btn:disabled{cursor:not-allowed;opacity:.58;}
@@ -45,8 +50,41 @@
   ::selection{background:var(--sidebar-active);color:var(--ink);}
   .card,.panel,.metrics{background:var(--card);border:1px solid var(--line);border-radius:var(--ds-radius-surface);box-shadow:var(--ds-shadow);min-width:0;}
   .card{padding:20px;}.panel{overflow:hidden;}
-  dialog{color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:27px;width:100%;max-width:min(94vw,620px);max-height:calc(100dvh - 32px);box-shadow:0 18px 70px #17262926;}
-  dialog::backdrop{background:#18252780;}
+  dialog{
+    color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:27px;width:100%;max-width:min(94vw,620px);max-height:calc(100dvh - 32px);box-shadow:0 18px 70px #17262926;
+    opacity:0;
+    transition-property:opacity,transform,display,overlay;
+    transition-duration:0.2s;
+    transition-timing-function:cubic-bezier(0.22,1,0.36,1);
+    transition-behavior:allow-discrete;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    dialog { transform: translateY(8px) scale(0.985); }
+  }
+  dialog[open] {
+    opacity: 1;
+    @starting-style { opacity: 0; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    dialog[open] {
+      transform: translateY(0) scale(1);
+      @starting-style { transform: translateY(8px) scale(0.985); }
+    }
+  }
+  dialog::backdrop{
+    background-color:transparent;
+    transition-property:background-color,display,overlay;
+    transition-duration:0.2s;
+    transition-timing-function:cubic-bezier(0.22,1,0.36,1);
+    transition-behavior:allow-discrete;
+  }
+  dialog[open]::backdrop{
+    background-color:rgb(24 37 39 / 0.48);
+    @starting-style { background-color: transparent; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    dialog, dialog::backdrop { transition-duration: 0.08s; }
+  }
   dialog #dialog-title{font-size:22px;letter-spacing:-.025em;padding-right:38px;}
   dialog .dismiss{min-width:44px;min-height:44px;border-radius:11px;}
   .warn,.error{padding:12px 15px;border-radius:var(--ds-radius-control);font-size:14px;line-height:1.5;overflow-wrap:anywhere;}
@@ -117,8 +155,11 @@
     .yard-move-trigger,.ticket-top [data-yard-grip]{min-height:44px;}
     .ds-menu-item{min-height:44px;}
   }
-  @media(max-width:350px){}
-  @media(prefers-reduced-motion:reduce){button,select,input,textarea{transition:none!important;}}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    button,.btn,select,input,textarea,.view-pick>span[aria-hidden],.ds-filter-tabs>span[aria-hidden],.inspect-tabs+[aria-hidden],.yard-move-popover{transition-property:background-color,border-color,color,box-shadow!important;animation:none!important;}
+    :is(button,.btn,[data-slot=button]):active{scale:none!important;}
+  }
 }
 
 /* BoardUI components carry their upstream names and interaction engine. These
