@@ -3,6 +3,7 @@ import {ArrowLeft,RotateCcw,SlidersHorizontal} from 'lucide-react';
 import {Button} from '@/components/ui/button';
 import {ChoiceSelect} from '@/components/ui/choice-select';
 import {FilterTabs} from '@/components/ui/filter-tabs';
+import {Form} from '@/ui';
 import type {DemoScenario,DemoRole} from './api';
 import './demo-controls.css';
 
@@ -37,13 +38,13 @@ export function DemoToolbar({config,onOpen}:{config:DemoConfig;onOpen:()=>void})
 export function DemoSettings({initial,onApply}:{initial:DemoConfig;onApply:(config:DemoConfig,reset:boolean)=>void}){
  const [draft,setDraft]=useState(initial);
  const changed=draft.scenario!==initial.scenario||draft.role!==initial.role;
- return <div className="stack demo-settings">
-  <div className="demo-settings-heading"><h2 id="dialog-title">Cenário e perfil</h2>
-  <p>Experimente outro cenário de oficina ou troque o perfil de acesso.</p></div>
+ return <Form className="demo-settings" dialogSize="standard" title="Cenário e perfil"
+  dialogDescription="Experimente outro cenário de oficina ou troque o perfil de acesso."
+  submit="Aplicar" disabled={!changed} run={async()=>onApply(draft,false)}>
   <DemoChoiceFields value={draft} onChange={setDraft}/>
   <p className="demo-settings-note">Trocar o cenário ou recarregar a página substitui os dados simulados. Trocar apenas o perfil mantém as alterações.</p>
-  <div className="demo-settings-actions"><Button variant="outline" onClick={()=>onApply(initial,true)}><RotateCcw size={16} aria-hidden/>Reiniciar demonstração</Button><Button disabled={!changed} onClick={()=>onApply(draft,false)}>Aplicar</Button></div>
- </div>;
+  <div className="demo-settings-reset"><Button type="button" variant="outline" data-press-stable onClick={()=>onApply(initial,true)}><RotateCcw size={16} aria-hidden/>Reiniciar demonstração</Button></div>
+ </Form>;
 }
 export function DemoPortalBanner(){
  return <aside className="demo-portal-banner no-print" aria-label="Portal de demonstração"><div><strong>Demonstração</strong><small>Portal com dados fictícios</small></div><a href="/app/#patio" className="ds-button" aria-label="Voltar à demonstração da oficina"><ArrowLeft size={16} aria-hidden/>Voltar à oficina</a></aside>;
