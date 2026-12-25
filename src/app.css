@@ -978,7 +978,7 @@ img {
   width: 48%;
 }
 
-/* V3: shell and layout. One canonical semantic palette in theme.css. */
+/* Shell and layout. One canonical semantic palette in theme.css. */
 :root {font-family:var(--brand-body);font-size:87.5%;line-height:var(--ds-leading-readable,1.5);font-synthesis:none;color:var(--ink);background:var(--canvas);}
 body {margin:0; min-width:0;background:var(--canvas);}
 h1,h2,h3,.brand strong,.sum strong,.metrics strong {font-family:inherit;letter-spacing:-.025em;font-weight:600;line-height:1.25;}
@@ -1146,7 +1146,7 @@ dialog .estimate-form>button.primary:last-child{align-self:stretch;}
 
 .illustration{object-fit:contain;max-width:100%;flex:none}.item-illustration{width:48px;height:48px}
 
-/* V4 catalog: verified references and local sale/inventory are deliberately separate. */
+/* Catalog: verified references and local sale/inventory are deliberately separate. */
 .catalog-item{justify-content:flex-start;align-items:stretch;gap:9px;overflow-wrap:anywhere}
 .catalog-item h3{line-height:1.25}
 .catalog-art{display:flex;align-items:center;gap:9px;max-width:100%;min-width:0}

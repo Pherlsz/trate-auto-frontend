@@ -1,4 +1,4 @@
-/* V6 design system: shared primitives. Feature-specific layout stays in app.css/ux-v5.css.
+/* Design system: shared primitives. Feature-specific layout stays in app.css/workspace-layout.css.
    The design layer follows Tailwind utilities to make component states deterministic. */
 @layer base {
   :root {

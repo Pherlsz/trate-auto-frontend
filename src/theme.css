@@ -4,13 +4,13 @@
 @import 'tw-animate-css';
 @import './boardui/theme.css';
 @import './boardui/typography.css';
-@import './design-v6.css';
+@import './design-system.css';
 @import './app.css' layer(base);
-@import './ux-v5.css' layer(base);
+@import './workspace-layout.css' layer(base);
 @source "./**/*.tsx";
 :root {
   color-scheme:light;
-  /* Box Instrumental: neutral work surfaces, graphite navigation in shell-v9,
+  /* Box Instrumental: neutral work surfaces, graphite navigation in app-shell,
      petrol reserved for action, focus and selected states. Public brand.css remains separate. */
   --canvas:#F4F5F6; --background:var(--canvas); --card:#FFFFFF; --foreground:#20262B;
   --primary:#17665E; --primary-foreground:#FFFFFF;

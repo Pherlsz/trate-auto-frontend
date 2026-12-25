@@ -2,7 +2,7 @@ import {BUSINESS_TIME_ZONE,businessToday} from '../shared/business-date.ts';
 import {resolveVisualAsset} from '../shared/visual-reference.ts';
 import {vehicleIllustrationCandidates} from '../shared/illustration-selection.ts';
 import {VehicleArt,hasIllustration} from './illustrations.tsx';
-import './dashboard-v9.css';
+import './dashboard.css';
 import {YardDndProvider,YardDropZone,YardGrip,MoveMenu,type YardMove} from './components/yard-dnd.tsx';
 import {getMoveIntent,getYardMoves} from '../shared/yard-move.ts';
 import {ProgressDialog,JobNextAction} from '@/components/application/job-actions';
@@ -17,7 +17,7 @@ import {searchWords} from '@/lib/search-text';
 import {defaultYardContext,noRefinements,type YardContext,type Scope} from '@/lib/yard-context';
 import {Button} from '@/components/ui/button';
 import {EmptyState} from '@/components/ui/empty-state';
-import {currentOpenReceivables} from '../shared/finance-v6.ts';
+import {currentOpenReceivables} from '../shared/finance.ts';
 import {ArrowRight,Columns3,List,ChevronLeft,ChevronRight,GripVertical,Clock3,Download,Inbox,CalendarDays,CarFront,AlertTriangle,UserRound,Wallet,CheckCircle2,Hourglass,History,X,PackageX,SlidersHorizontal} from 'lucide-react';
 import {useState,useEffect,useRef,useMemo,useSyncExternalStore, type ReactNode} from 'react';
 import {money,type Job,type Stage,last,stages,balance,displayedTotal,pendingExtra} from '../shared/domain.ts';
@@ -346,7 +346,7 @@ export function Dashboard({context,onContextChange}:{context?:YardContext;onCont
   const returns=maintenanceReturnRows(s.jobs,s.vehicles,today);
 
   return <>
-    <section className="yard-v9" data-role={admin?'management':'technical'}>
+    <section className="yard-dashboard" data-role={admin?'management':'technical'}>
       <YardCockpit groups={groups} scope={scope} select={selectScope} attentionCount={attentionCount} counts={stageCounts} todayCount={todayCount} receivables={admin?currentOpenReceivables(s).total:0} admin={admin}/>
       <section className="yard-workspace" aria-label="Fila de atendimentos">
         <header className="yard-workspace-head">

@@ -7,7 +7,7 @@ import {Chip} from '@/components/base/badges/chip';
 import {stages,terminalVehicleStages,type Job} from '../shared/domain.ts';
 import {Empty,useFlow,fmt,key} from './ui.tsx';
 import {ManagementSearch,matchesSearch} from './management-search';
-import './finance-v6.css';
+import './finance.css';
 
 const roleLabel={admin:'Gestão',tech:'Técnico'} as const;
 const roleDescription={admin:'Acessa caixa, preços, equipe e links de aprovação, além da operação.',tech:'Atua na recepção, inspeções, execução e entrega. Consulta orçamentos, sem acessar caixa ou custos internos.'} as const;

@@ -1,6 +1,6 @@
 import {useRef,useState} from 'react';
 import {methods,balance,money,similarPayment,cents,type Job,type Entry} from '../shared/domain.ts';
-import {prettyDay} from '../shared/finance-v6.ts';
+import {prettyDay} from '../shared/finance.ts';
 import {paymentSchedule} from '../shared/payments.ts';
 import {isCorrectableExpense} from '../shared/expense-correction.ts';
 import {expenseCategories,expenseCategoryLabel,normalizeExpenseCategory,type ExpenseCategory} from '../shared/expense-category.ts';
@@ -11,7 +11,7 @@ import {Checkbox} from './components/ui/checkbox';
 import {useNavigationDraft} from './components/ui/use-navigation-draft';
 import {isAmbiguousMutationFailure} from '@/lib/mutation-failure';
 import {ApiProblem,Form,useFlow,fmt,key,price,readCash} from './ui.tsx';
-import './finance-v6.css';
+import './finance.css';
 
 export function Reverse({ entry }: { entry: Entry }) {
   const { mutate, close } = useFlow();

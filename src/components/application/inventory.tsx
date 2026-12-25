@@ -1,4 +1,4 @@
-import '@/crm-v6.css';
+import '@/crm.css';
 import {useMemo,useRef,useState,useSyncExternalStore,type ReactNode} from 'react';
 import {Pencil,Plus,Package,Info,X,Search,ClipboardList,ArrowUpRight,Download} from 'lucide-react';
 import {Button} from '@/components/ui/button';

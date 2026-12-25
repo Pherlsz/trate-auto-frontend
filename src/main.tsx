@@ -23,7 +23,7 @@ import {
 } from 'lucide-react';
 import './geist-extra.css';
 import './theme.css';
-import './shell-v9.css';
+import './app-shell.css';
 import { appName } from '../shared/domain.ts';
 document.title = appName+' | Demonstração';
 import type {State,StateUnchanged} from '../shared/domain.ts';

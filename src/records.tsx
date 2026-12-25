@@ -1,5 +1,5 @@
 import {isPendingRecommendation} from '../shared/recommendations.ts';
-import './crm-v6.css';
+import './crm.css';
 import {Button} from '@/components/ui/button';
 import {Badge as StatusBadge} from '@/components/ui/badge';
 import {useNavigationDraft} from '@/components/ui/use-navigation-draft';

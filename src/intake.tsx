@@ -1,4 +1,4 @@
-import './crm-v6.css';
+import './crm.css';
 import {Button} from '@/components/ui/button';
 import {useNavigationDraft} from '@/components/ui/use-navigation-draft';
 import {asPhoto,validatePhoto} from './photo-input';

@@ -7,7 +7,7 @@ import { LinkButton } from '@/components/base/buttons/link-button';
 import { ChoiceSelect } from '@/components/ui/choice-select';
 import { regions, type Region } from '../shared/inspection.ts';
 import { width, height, views, type View } from './car-map-zones';
-import './car-map-v9.css';
+import './car-map.css';
 
 const keys = Object.keys(views) as View[];
 const labels = {

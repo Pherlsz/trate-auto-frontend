@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowRight, CircleAlert, LoaderCircle } from 'lucide-react';
 import { AuthMediaCarousel } from '@/components/application/auth/auth-media-carousel';
 import { LinkButton } from '@/components/base/buttons/link-button';
 import { Button as BoardButton } from '@/components/base/buttons/button';
-import './login-v7.css';
+import './login.css';
 import { appName } from '../shared/domain.ts';
 import { Logo } from './ui.tsx';
 import { Button } from '@/components/ui/button';

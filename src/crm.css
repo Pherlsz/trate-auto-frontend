@@ -1,4 +1,4 @@
-/* V6: data reuse and clear workshop handoff, scoped to CRM. */
+/* Data reuse and clear workshop handoff, scoped to CRM. */
 .crm-contact-match,.crm-alert{display:flex;flex-direction:column;min-width:0;gap:6px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--soft);overflow-wrap:anywhere}
 .crm-contact-match small{display:block;color:var(--muted)}
 .crm-contact-match{grid-column:1/-1;background:var(--info);border-color:var(--line);color:var(--ink)}
