@@ -1,7 +1,7 @@
 {
   "name": "trate-auto-demo",
   "version": "1.0.0",
-  "description": "Demonstração frontend isolada do Trate Auto",
+  "description": "Interface web de gestão para oficinas mecânicas",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "tsc && vite build",
