@@ -1,4 +1,5 @@
 import {printDocument} from '@/lib/print-document';
+import {demoFetch} from './demo/api.ts';
 import {confirmLeaveDraft} from './navigation-draft.ts';
 import {laborDurationLabel} from '../shared/shop-settings.ts';
 import {encodeCsv,type CsvCell} from '../shared/csv.ts';
@@ -29,7 +30,7 @@ export class ApiProblem extends Error {
   }
 }
 export async function api<T = unknown>(route: string, data?: unknown, referenceVersion?:string,stateVersion?:string,signal?:AbortSignal): Promise<T> {
-  const r = await fetch(
+  const r = await demoFetch(
     '/api/' + route,
     data === undefined
       ? (route==='state'?{signal,headers:{...(referenceVersion?{'X-Trate-Reference-Version':referenceVersion}:{}),...(stateVersion?{'X-Trate-State-Version':stateVersion}:{})}}:{signal})

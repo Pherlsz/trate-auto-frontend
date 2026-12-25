@@ -2,6 +2,7 @@ import {useEffect,useState} from 'react';
 import {ArrowLeft,ArrowRight} from 'lucide-react';
 import {Button} from '@/components/ui/button';
 import {useFlow} from '@/ui';
+import {demoPhotoUrl} from '../../demo/api.ts';
 
 export type InspectionPhotoSource=File|string;
 export function InspectionPhoto({ photo, alt = 'Foto da avaria', preview = false, onDimensions }: { photo: InspectionPhotoSource; alt?: string; preview?: boolean; onDimensions?: (width:number,height:number)=>void }) {
@@ -10,7 +11,7 @@ export function InspectionPhoto({ photo, alt = 'Foto da avaria', preview = false
   useEffect(() => {
     setUnavailable(false);
     if (typeof photo === 'string') {
-      set('/api/photos/' + photo);
+      const source=demoPhotoUrl(photo);set(source??'');if(!source)setUnavailable(true);
       return;
     }
     const src = URL.createObjectURL(photo);
