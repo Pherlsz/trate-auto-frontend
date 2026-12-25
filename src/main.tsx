@@ -86,6 +86,7 @@ function Office({ route }: { route: string }) {
     if (!menuOpen) return;
     const frame = requestAnimationFrame(() => (navRef.current?.querySelector<HTMLElement>('[aria-current=page]') ?? navRef.current?.querySelector<HTMLElement>('a[href]'))?.focus({preventScroll:true}));
     const escape = (e: KeyboardEvent) => {
+      if (e.defaultPrevented || document.querySelector('.rail-account-popover')) return;
       if (e.key === 'Escape') { e.preventDefault(); closeMenu(); return; }
       if (e.key !== 'Tab') return;
       const closeButton = mobileMenu.current;
